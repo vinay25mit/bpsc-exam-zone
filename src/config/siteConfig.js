@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
   analytics: {
     counterNamespace: 'bpsc-exam-zone-global-v1',
     // Optional: Paste your free Google Analytics 4 ID (e.g. 'G-XXXXXXXXXX')
-    googleAnalyticsId: '',
+    googleAnalyticsId: 'G-9DDEY4XX5B',
     // Optional: Paste your free GoatCounter subdomain code
     goatCounterCode: '',
   },
