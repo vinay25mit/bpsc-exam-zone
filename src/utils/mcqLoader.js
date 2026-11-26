@@ -117,8 +117,8 @@ export async function buildDailyChallengeSet(manifest, { useDailySeed = true, co
     id: useDailySeed ? `daily-challenge-${todayKey}` : `random-challenge-${Date.now()}`,
     isDailyChallenge: useDailySeed,
     title: useDailySeed
-      ? `Daily 20-MCQ Challenge (${todayKey}) · BPSC & SSC Mix`
-      : 'Quick 20-MCQ Random Mix · BPSC, Lucent & 2026 CA',
+      ? `Daily 20-MCQ Challenge (${todayKey}) · All-Subject Mix`
+      : 'Quick 20-MCQ Random Practice Mix · GS & Current Affairs',
     subject: 'Mixed Exam Booster',
     categoryLabel: useDailySeed ? 'Daily Challenge' : 'Random Mix',
     questionCount: combined.length,
@@ -126,9 +126,11 @@ export async function buildDailyChallengeSet(manifest, { useDailySeed = true, co
     meta: {
       id: 'daily-20-challenge',
       title: useDailySeed ? `Daily 20-MCQ Challenge (${todayKey})` : 'Random 20-MCQ Mix',
+      sectionName: 'Daily Booster',
+      chapterName: 'All-Subject Mixed Test',
       category: 'daily',
       categoryLabel: 'Daily Challenge',
-      subject: '2026 CA + Lucent GK + BPSC Chapters',
+      subject: 'GS, Bihar Special & Current Affairs 2026',
       questionCount: combined.length,
     },
   };
