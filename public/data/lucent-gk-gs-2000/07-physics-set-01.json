@@ -1,0 +1,271 @@
+{
+  "title": "Lucent GK: Physics (भौतिक विज्ञान) · Set 1/8",
+  "subject": "Lucent Physics",
+  "topic": "Physics",
+  "playlistName": "Lucent GK - Physics (भौतिक विज्ञान)",
+  "setNumber": 1,
+  "totalSets": 8,
+  "source": "Lucent GK/GS",
+  "questions": [
+    {
+      "question": "कार्य (Work) और ऊर्जा का SI मात्रक क्या है ?",
+      "options": {
+        "A": "वाट",
+        "B": "जूल",
+        "C": "न्यूटन",
+        "D": "पास्कल"
+      },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "कार्य और ऊर्जा दोनों का SI मात्रक जूल (Joule) होता है। 1 जूल = 1 न्यूटन × 1 मीटर।"
+    },
+    {
+      "question": "प्रकाश वर्ष (Light Year) निम्नलिखित में से किसकी इकाई है ?",
+      "options": {
+        "A": "समय की",
+        "B": "प्रकाश की तीव्रता की",
+        "C": "दूरी की",
+        "D": "द्रव्यमान की"
+      },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "प्रकाश वर्ष खगोलीय दूरी की इकाई है, जो निर्वात में प्रकाश द्वारा एक वर्ष में तय की गई दूरी (9.46 × 10¹⁵ मीटर) के बराबर होती है।"
+    },
+    {
+      "question": "खगोलीय दूरी मापने की सबसे बड़ी इकाई कौन-सी है ?",
+      "options": {
+        "A": "पारसेक",
+        "B": "प्रकाश वर्ष",
+        "C": "खगोलीय इकाई",
+        "D": "नॉटिकल मील"
+      },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "पारसेक (Parsec) दूरी मापने की सबसे बड़ी इकाई है। 1 पारसेक लगभग 3.26 प्रकाश वर्ष या 3.08 × 10¹⁶ मीटर के बराबर होता है।"
+    },
+    {
+      "question": "बल (Force) का SI मात्रक क्या है ?",
+      "options": {
+        "A": "डाइन",
+        "B": "जूल",
+        "C": "वाट",
+        "D": "न्यूटन"
+      },
+      "correctAnswer": "D",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "बल का SI मात्रक न्यूटन (Newton) है, जबकि CGS पद्धति में इसका मात्रक डाइन होता है (1 न्यूटन = 10⁵ डाइन)।"
+    },
+    {
+      "question": "विद्युत धारा (Electric Current) का SI मात्रक क्या है ?",
+      "options": {
+        "A": "वोल्ट",
+        "B": "ओम",
+        "C": "एम्पियर",
+        "D": "कूलॉम"
+      },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "विद्युत धारा सात मूल SI राशियों में से एक है, जिसका मात्रक एम्पियर (Ampere) होता है।"
+    },
+    {
+      "question": "ज्योति तीव्रता (Luminous Intensity) का SI मात्रक क्या है ?",
+      "options": {
+        "A": "कैंडेला",
+        "B": "ल्यूमेन",
+        "C": "लक्स",
+        "D": "वेबर"
+      },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "ज्योति तीव्रता का SI मात्रक कैंडेला (cd) है, जबकि ज्योति फ्लक्स का मात्रक ल्यूमेन होता है।"
+    },
+    {
+      "question": "दाब (Pressure) का SI मात्रक क्या है ?",
+      "options": {
+        "A": "बार",
+        "B": "टॉर",
+        "C": "न्यूटन",
+        "D": "पास्कल"
+      },
+      "correctAnswer": "D",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "दाब का SI मात्रक पास्कल (Pascal) है, जो 1 न्यूटन प्रति वर्ग मीटर (N/m²) के बराबर होता है।"
+    },
+    {
+      "question": "आवृत्ति (Frequency) का SI मात्रक क्या है ?",
+      "options": {
+        "A": "डेसिबल",
+        "B": "हर्ट्ज़",
+        "C": "रेडियन",
+        "D": "टेस्ला"
+      },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "प्रति सेकंड होने वाले कंपनों की संख्या को आवृत्ति कहते हैं और इसका SI मात्रक हर्ट्ज़ (Hz) है।"
+    },
+    {
+      "question": "लेंस की क्षमता (Power of Lens) का SI मात्रक क्या है ?",
+      "options": {
+        "A": "डायोप्टर",
+        "B": "मीटर",
+        "C": "वाट",
+        "D": "कैंडेला"
+      },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "लेंस की क्षमता फोकस दूरी (मीटर में) के व्युत्क्रम के बराबर होती है और इसका SI मात्रक डायोप्टर (D) है।"
+    },
+    {
+      "question": "निम्नलिखित में से कौन-सी एक सदिश राशि (Vector Quantity) है ?",
+      "options": {
+        "A": "द्रव्यमान",
+        "B": "समय",
+        "C": "चाल",
+        "D": "संवेग"
+      },
+      "correctAnswer": "D",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "संवेग (Momentum) में परिमाण और दिशा दोनों होते हैं, इसलिए यह सदिश राशि है; जबकि द्रव्यमान, समय और चाल अदिश राशियाँ हैं।"
+    },
+    {
+      "question": "निम्नलिखित में से कौन-सी एक अदिश राशि (Scalar Quantity) है ?",
+      "options": {
+        "A": "वेग",
+        "B": "ऊर्जा",
+        "C": "बल",
+        "D": "त्वरण"
+      },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "ऊर्जा में केवल परिमाण होता है, दिशा नहीं, इसलिए यह अदिश राशि है। वेग, बल और त्वरण सदिश राशियाँ हैं।"
+    },
+    {
+      "question": "वायुमंडलीय दाब (Atmospheric Pressure) मापने के लिए किस यंत्र का प्रयोग किया जाता है ?",
+      "options": {
+        "A": "हाइग्रोमीटर",
+        "B": "मैनोमीटर",
+        "C": "बैरोमीटर",
+        "D": "अमीटर"
+      },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "वायुमंडलीय दाब को बैरोमीटर द्वारा मापा जाता है, जिसका आविष्कार ई. टॉरीसेली ने किया था।"
+    },
+    {
+      "question": "वायुमंडल की आपेक्षिक आर्द्रता (Relative Humidity) किस यंत्र से मापी जाती है ?",
+      "options": {
+        "A": "हाइड्रोमीटर",
+        "B": "थर्मामीटर",
+        "C": "लैक्टोमीटर",
+        "D": "हाइग्रोमीटर"
+      },
+      "correctAnswer": "D",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "हाइग्रोमीटर से वायुमंडल की आर्द्रता मापी जाती है, जबकि हाइड्रोमीटर से द्रवों का आपेक्षिक घनत्व मापा जाता है।"
+    },
+    {
+      "question": "दूध की शुद्धता (Purity of Milk) मापने के लिए किस यंत्र का उपयोग होता है ?",
+      "options": {
+        "A": "लैक्टोमीटर",
+        "B": "स्पेक्ट्रोमीटर",
+        "C": "ब्यूटायरोमीटर",
+        "D": "कैलोरीमीटर"
+      },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "लैक्टोमीटर दूध के आपेक्षिक घनत्व के आधार पर उसकी शुद्धता की जाँच करता है।"
+    },
+    {
+      "question": "भूकंप की तरंगों एवं तीव्रता को रिकॉर्ड करने वाला यंत्र कौन-सा है ?",
+      "options": {
+        "A": "क्रेस्कोग्राफ",
+        "B": "पॉलीग्राफ",
+        "C": "सिस्मोग्राफ",
+        "D": "कार्डियोग्राफ"
+      },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "भूकंपीय तरंगों का अंकन सिस्मोग्राफ द्वारा किया जाता है और भूकंप का परिमाण रिक्टर पैमाने पर मापा जाता है।"
+    },
+    {
+      "question": "समुद्र की गहराई मापने के लिए किस यंत्र का उपयोग किया जाता है ?",
+      "options": {
+        "A": "अल्टीमीटर",
+        "B": "फैदोमीटर",
+        "C": "सोनार",
+        "D": "पेरिस्कोप"
+      },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "फैदोमीटर का उपयोग समुद्र की गहराई मापने में होता है (1 फैदम = 6 फीट)।"
+    },
+    {
+      "question": "सूर्य तथा भट्ठियों जैसे अत्यंत उच्च तापमान को मापने के लिए किस यंत्र का प्रयोग किया जाता है ?",
+      "options": {
+        "A": "पायरोमीटर",
+        "B": "बोलोमीटर",
+        "C": "कैलोरीमीटर",
+        "D": "क्लिनिकल थर्मामीटर"
+      },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "पायरोमीटर (पूर्ण विकिरण उत्तापमापी) द्वारा 800 डिग्री सेल्सियस से अधिक के उच्च तापमान को दूर से ही मापा जाता है।"
+    },
+    {
+      "question": "वायु (पवन) की गति एवं शक्ति मापने के लिए किस यंत्र का प्रयोग किया जाता है ?",
+      "options": {
+        "A": "ओडोमीटर",
+        "B": "टैकोमीटर",
+        "C": "एनीमोमीटर",
+        "D": "स्पीडोमीटर"
+      },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "एनीमोमीटर से बहती हुई हवा का वेग और बल मापा जाता है।"
+    },
+    {
+      "question": "मानव शरीर का रक्तचाप (Blood Pressure) मापने वाला यंत्र कौन-सा है ?",
+      "options": {
+        "A": "स्टेथोस्कोप",
+        "B": "ईसीजी",
+        "C": "ऑडियोमीटर",
+        "D": "स्फिग्मोमैनोमीटर"
+      },
+      "correctAnswer": "D",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "स्फिग्मोमैनोमीटर से धमनियों का रक्तचाप मापा जाता है; सामान्य मानव रक्तचाप 120/80 mmHg होता है।"
+    },
+    {
+      "question": "एक अश्वशक्ति (1 Horsepower) कितने वाट के बराबर होती है ?",
+      "options": {
+        "A": "736 वाट",
+        "B": "746 वाट",
+        "C": "786 वाट",
+        "D": "1000 वाट"
+      },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Lucent Physics · Set 1 🎯",
+      "hindiExplanation": "मशीनों की शक्ति को प्रायः अश्वशक्ति (HP) में व्यक्त किया जाता है, जहाँ 1 अश्वशक्ति = 746 वाट होती है।"
+    }
+  ]
+}

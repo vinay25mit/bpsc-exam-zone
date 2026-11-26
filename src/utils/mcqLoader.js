@@ -1,0 +1,135 @@
+import { getTodayKey } from './analytics';
+
+let manifestPromise = null;
+const setCache = new Map();
+
+function resolveDataUrl(relativePath) {
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  const cleanPath = String(relativePath || '').replace(/^\/+/, '');
+  return `${normalizedBase}${cleanPath}`;
+}
+
+export async function loadManifest() {
+  if (!manifestPromise) {
+    manifestPromise = fetch(resolveDataUrl('data/manifest.json'))
+      .then((res) => {
+        if (!res.ok) throw new Error(`Failed to load MCQ manifest (HTTP ${res.status})`);
+        return res.json();
+      })
+      .catch((err) => {
+        manifestPromise = null;
+        throw err;
+      });
+  }
+  return manifestPromise;
+}
+
+export async function loadQuestionSet(setMeta) {
+  if (!setMeta?.path) throw new Error('Invalid set path');
+  if (setCache.has(setMeta.id)) {
+    return setCache.get(setMeta.id);
+  }
+  const res = await fetch(resolveDataUrl(setMeta.path));
+  if (!res.ok) throw new Error(`Failed to load set "${setMeta.title}" (HTTP ${res.status})`);
+  const data = await res.json();
+  const normalized = {
+    ...data,
+    meta: setMeta,
+    questions: (data.questions || []).map((q, idx) => ({
+      ...q,
+      _uid: `${setMeta.id}-q${idx + 1}`,
+      _sourceSetTitle: setMeta.title,
+      _sourceCategory: setMeta.categoryLabel,
+      _sourceSubject: setMeta.subject,
+    })),
+  };
+  setCache.set(setMeta.id, normalized);
+  return normalized;
+}
+
+// Mulberry32 deterministic PRNG for Daily Challenge seed
+function createRng(seedStr) {
+  let h = 2166136261 >>> 0;
+  for (let i = 0; i < seedStr.length; i += 1) {
+    h ^= seedStr.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  let a = h >>> 0;
+  return function next() {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function shuffleWithRng(arr, rng = Math.random) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rng() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+/**
+ * Generates a balanced 20-MCQ Challenge pulling across Current Affairs, Lucent GK/GS, and BPSC Chapters.
+ * When `useDailySeed` is true, every student gets the exact same "Daily 20 Challenge" for today's date.
+ */
+export async function buildDailyChallengeSet(manifest, { useDailySeed = true, count = 20 } = {}) {
+  const todayKey = getTodayKey();
+  const rng = useDailySeed ? createRng(`bpsc-daily-${todayKey}`) : Math.random;
+
+  const byCategory = {
+    'current-affairs': manifest.sets.filter((s) => s.category === 'current-affairs'),
+    lucent: manifest.sets.filter((s) => s.category === 'lucent'),
+    chapters: manifest.sets.filter((s) => s.category === 'chapters'),
+  };
+
+  // Pick 2 CA sets, 3 Lucent sets, 2 Chapter sets -> lazy fetch only 7 small JSONs
+  const chosenSets = [
+    ...shuffleWithRng(byCategory['current-affairs'], rng).slice(0, 2),
+    ...shuffleWithRng(byCategory.lucent, rng).slice(0, 3),
+    ...shuffleWithRng(byCategory.chapters, rng).slice(0, 2),
+  ];
+
+  const loaded = await Promise.all(chosenSets.map((meta) => loadQuestionSet(meta)));
+
+  // Take balanced slices: 7 CA + 7 Lucent + 6 Chapters = 20 questions
+  const caPool = shuffleWithRng(
+    loaded.filter((d) => d.meta.category === 'current-affairs').flatMap((d) => d.questions),
+    rng,
+  ).slice(0, 7);
+  const lucentPool = shuffleWithRng(
+    loaded.filter((d) => d.meta.category === 'lucent').flatMap((d) => d.questions),
+    rng,
+  ).slice(0, 7);
+  const chapterPool = shuffleWithRng(
+    loaded.filter((d) => d.meta.category === 'chapters').flatMap((d) => d.questions),
+    rng,
+  ).slice(0, 6);
+
+  const combined = shuffleWithRng([...caPool, ...lucentPool, ...chapterPool], rng).slice(0, count);
+
+  return {
+    id: useDailySeed ? `daily-challenge-${todayKey}` : `random-challenge-${Date.now()}`,
+    isDailyChallenge: useDailySeed,
+    title: useDailySeed
+      ? `Daily 20-MCQ Challenge (${todayKey}) · BPSC & SSC Mix`
+      : 'Quick 20-MCQ Random Mix · BPSC, Lucent & 2026 CA',
+    subject: 'Mixed Exam Booster',
+    categoryLabel: useDailySeed ? 'Daily Challenge' : 'Random Mix',
+    questionCount: combined.length,
+    questions: combined,
+    meta: {
+      id: 'daily-20-challenge',
+      title: useDailySeed ? `Daily 20-MCQ Challenge (${todayKey})` : 'Random 20-MCQ Mix',
+      category: 'daily',
+      categoryLabel: 'Daily Challenge',
+      subject: '2026 CA + Lucent GK + BPSC Chapters',
+      questionCount: combined.length,
+    },
+  };
+}
