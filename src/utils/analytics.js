@@ -1,6 +1,7 @@
 import { SITE_CONFIG } from '../config/siteConfig';
 
-const COUNTER_API_BASE = 'https://api.counterapi.dev/v1';
+const ABACUS_API_BASE = 'https://abacus.jasoncameron.dev';
+const MILES_API_BASE = 'https://countapi.mileshilliard.com/api/v1';
 
 export function getTodayKey() {
   const d = new Date();
@@ -20,16 +21,41 @@ function safeCounterKey(key) {
     .slice(0, 64);
 }
 
+async function fetchWithTimeout(url, timeoutMs = 6500) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, { cache: 'no-store', signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function hitCounter(key, increment = true) {
   const ns = safeNamespace();
   const cleanKey = safeCounterKey(key);
-  const url = increment
-    ? `${COUNTER_API_BASE}/${encodeURIComponent(ns)}/${encodeURIComponent(cleanKey)}/up`
-    : `${COUNTER_API_BASE}/${encodeURIComponent(ns)}/${encodeURIComponent(cleanKey)}`;
-  const res = await fetch(url, { cache: 'no-store' });
+
+  try {
+    const endpoint = increment ? 'hit' : 'get';
+    const url = `${ABACUS_API_BASE}/${endpoint}/${encodeURIComponent(ns)}/${encodeURIComponent(cleanKey)}`;
+    const res = await fetchWithTimeout(url, 6500);
+    if (!increment && res.status === 404) return 0;
+    if (res.ok) {
+      const data = await res.json();
+      return Number(data?.value ?? data?.count ?? 0) || 0;
+    }
+  } catch {
+    // Fall through to backup counter
+  }
+
+  const combinedKey = `${ns}_${cleanKey}`.replace(/[^a-z0-9_-]/gi, '_');
+  const backupEndpoint = increment ? 'hit' : 'get';
+  const backupUrl = `${MILES_API_BASE}/${backupEndpoint}/${encodeURIComponent(combinedKey)}`;
+  const res = await fetchWithTimeout(backupUrl, 6500);
+  if (!increment && res.status === 404) return 0;
   if (!res.ok) throw new Error(`Counter HTTP ${res.status}`);
   const data = await res.json();
-  return Number(data?.count ?? data?.value ?? 0) || 0;
+  return Number(data?.value ?? data?.count ?? 0) || 0;
 }
 
 /**
@@ -63,24 +89,26 @@ export function initExternalAnalytics() {
 }
 
 /**
- * Tracks a real online website visit (deduplicated per browser session so refreshes don't spam counts),
+ * Tracks a real online website visit (30-second anti-spam cooldown in sessionStorage),
  * plus tracks Today's global visits and returns live counts.
  */
 export async function trackSiteVisit() {
   const todayKey = `day-${getTodayKey()}`;
-  const sessionKey = `bez_visited_${getTodayKey()}`;
-  const alreadyCounted = sessionStorage.getItem(sessionKey) === '1';
+  const tsKey = 'bez_last_visit_ts';
+  const now = Date.now();
+  const lastTs = Number(sessionStorage.getItem(tsKey) || '0');
+  const recentlyCounted = lastTs > 0 && now - lastTs < 30_000;
 
-  const localTotal = Number(localStorage.getItem('bez_local_total_visits') || '0') + (alreadyCounted ? 0 : 1);
-  if (!alreadyCounted) {
+  const localTotal = Number(localStorage.getItem('bez_local_total_visits') || '0') + (recentlyCounted ? 0 : 1);
+  if (!recentlyCounted) {
     localStorage.setItem('bez_local_total_visits', String(localTotal));
-    sessionStorage.setItem(sessionKey, '1');
+    sessionStorage.setItem(tsKey, String(now));
   }
 
   try {
     const [totalVisits, todayVisits] = await Promise.all([
-      hitCounter('total-visits', !alreadyCounted),
-      hitCounter(todayKey, !alreadyCounted),
+      hitCounter('total-visits', !recentlyCounted),
+      hitCounter(todayKey, !recentlyCounted),
     ]);
     return { totalVisits, todayVisits, online: true };
   } catch {

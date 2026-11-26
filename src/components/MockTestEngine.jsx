@@ -8,6 +8,8 @@ import {
   CheckCircle2,
   Clock,
   Flag,
+  Languages,
+  Loader2,
   MessageCircle,
   Play,
   Printer,
@@ -20,6 +22,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { shuffleWithRng } from '../utils/mcqLoader';
+import { getCachedEnglishQuestion, translateQuestionToEnglish } from '../utils/translator';
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D'];
 const SLICE_OPTIONS = [10, 20, 25, 50];
@@ -48,6 +51,9 @@ export default function MockTestEngine({
   // 'setup' | 'active' | 'result'
   const [phase, setPhase] = useState(autoStartMode ? 'active' : 'setup');
   const [mode, setMode] = useState(autoStartMode || 'practice');
+  const [questionLang, setQuestionLang] = useState(() => localStorage.getItem('bez_q_lang') || 'hi'); // 'hi' | 'en'
+  const [enTranslations, setEnTranslations] = useState({});
+  const [translatingIdx, setTranslatingIdx] = useState(false);
   const [negativeMarking, setNegativeMarking] = useState(true);
   const [sliceCount, setSliceCount] = useState(() => (totalAvailable > 50 ? 25 : totalAvailable));
   const [shuffleOn, setShuffleOn] = useState(Boolean(dataset?.isDailyChallenge));
@@ -198,6 +204,82 @@ export default function MockTestEngine({
   const currentAnswer = answers[currentIdx];
   const isRevealed = mode === 'practice' && Boolean(currentAnswer);
 
+  const setLanguagePref = (lang) => {
+    setQuestionLang(lang);
+    try { localStorage.setItem('bez_q_lang', lang); } catch { /* ignore */ }
+  };
+
+  // Auto-translate active question + prefetch next 2 questions whenever English medium is selected
+  useEffect(() => {
+    if (questionLang !== 'en' || phase === 'setup' || !questions.length) return undefined;
+    let active = true;
+
+    const ensureTranslated = async (idx, isCurrent = false) => {
+      const q = questions[idx];
+      if (!q) return;
+      const uid = q._uid || `idx-${idx}`;
+      if (enTranslations[uid]) return;
+      const cached = getCachedEnglishQuestion(q);
+      if (cached) {
+        if (active) setEnTranslations((prev) => ({ ...prev, [uid]: cached }));
+        return;
+      }
+      if (isCurrent && active) setTranslatingIdx(true);
+      try {
+        const res = await translateQuestionToEnglish(q);
+        if (active && res) {
+          setEnTranslations((prev) => ({ ...prev, [uid]: res }));
+        }
+      } finally {
+        if (isCurrent && active) setTranslatingIdx(false);
+      }
+    };
+
+    (async () => {
+      if (phase === 'active') {
+        await ensureTranslated(currentIdx, true);
+        // Prefetch next 2 questions smoothly in background
+        ensureTranslated(currentIdx + 1, false);
+        ensureTranslated(currentIdx + 2, false);
+      } else if (phase === 'result') {
+        for (let i = 0; i < Math.min(questions.length, 25); i += 1) {
+          if (!active) break;
+          await ensureTranslated(i, false);
+        }
+      }
+    })();
+
+    return () => { active = false; };
+  }, [questionLang, phase, currentIdx, questions]);
+
+  const getDisplayQuestion = (q, idx) => {
+    if (!q) return null;
+    if (questionLang !== 'en') {
+      return {
+        question: q.question,
+        options: q.options || {},
+        explanation: q.hindiExplanation || '',
+        isEnglishReady: false,
+      };
+    }
+    const uid = q._uid || `idx-${idx}`;
+    const tr = enTranslations[uid] || getCachedEnglishQuestion(q);
+    if (tr) {
+      return {
+        question: tr.question,
+        options: tr.options || q.options || {},
+        explanation: tr.explanation || q.hindiExplanation || '',
+        isEnglishReady: true,
+      };
+    }
+    return {
+      question: q.question,
+      options: q.options || {},
+      explanation: q.hindiExplanation || '',
+      isEnglishReady: false,
+    };
+  };
+
   const selectOption = (optKey) => {
     if (!currentQuestion) return;
     if (mode === 'practice' && answers[currentIdx]) return;
@@ -297,13 +379,45 @@ export default function MockTestEngine({
             </div>
             <div className="ez-kpi-box">
               <span>Medium</span>
-              <strong>Hindi (हिन्दी)</strong>
+              <strong>{questionLang === 'en' ? 'English' : 'हिन्दी (Hindi)'}</strong>
+            </div>
+          </div>
+
+          {/* Language Selection Before Test */}
+          <div className="ez-setup-section">
+            <label className="ez-label" style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
+              <Languages size={16} color="#2563eb" />
+              1. Question Language / प्रश्न की भाषा चुनें
+            </label>
+            <div className="ez-mode-grid">
+              <button
+                type="button"
+                className={`ez-mode-card${questionLang === 'hi' ? ' active' : ''}`}
+                onClick={() => setLanguagePref('hi')}
+              >
+                <div className="ez-mode-title">
+                  <Languages size={17} />
+                  <strong>हिन्दी (Hindi Medium)</strong>
+                </div>
+                <p>Original verified Hindi questions, options &amp; explanations — ideal for BPSC, Bihar SI &amp; Hindi-medium SSC.</p>
+              </button>
+              <button
+                type="button"
+                className={`ez-mode-card${questionLang === 'en' ? ' active' : ''}`}
+                onClick={() => setLanguagePref('en')}
+              >
+                <div className="ez-mode-title">
+                  <Languages size={17} />
+                  <strong>English Medium</strong>
+                </div>
+                <p>Instant bilingual English translation of every question, option &amp; explanation (switchable anytime mid-test!).</p>
+              </button>
             </div>
           </div>
 
           {/* Mode Selection */}
           <div className="ez-setup-section">
-            <label className="ez-label">1. Select Test Mode</label>
+            <label className="ez-label">2. Select Test Mode</label>
             <div className="ez-mode-grid">
               <button
                 type="button"
@@ -332,7 +446,7 @@ export default function MockTestEngine({
 
           {/* Question Count & Options */}
           <div className="ez-setup-section">
-            <label className="ez-label">2. Question Count &amp; Preferences</label>
+            <label className="ez-label">3. Question Count &amp; Preferences</label>
             <div className="ez-slice-bar">
               {validSlices.map((n) => (
                 <button
@@ -384,7 +498,8 @@ export default function MockTestEngine({
    * 2. ACTIVE CBT EXAM SCREEN (70% Question Canvas + 30% Sticky Palette Sidebar)
    * ============================================================================ */
   if (phase === 'active' && currentQuestion) {
-    const sharePromptText = `❓ Doubt from ${dataset?.title} (Q${currentIdx + 1}): "${currentQuestion.question}" — Options: (A) ${currentQuestion.options?.A} (B) ${currentQuestion.options?.B} (C) ${currentQuestion.options?.C} (D) ${currentQuestion.options?.D}. Can someone explain the correct answer?`;
+    const displayQ = getDisplayQuestion(currentQuestion, currentIdx);
+    const sharePromptText = `❓ Doubt from ${dataset?.title} (Q${currentIdx + 1}): "${displayQ.question}" — Options: (A) ${displayQ.options?.A} (B) ${displayQ.options?.B} (C) ${displayQ.options?.C} (D) ${displayQ.options?.D}. Can someone explain the correct answer?`;
 
     return (
       <div className="ez-cbt-shell">
@@ -401,6 +516,12 @@ export default function MockTestEngine({
           </div>
 
           <div className="ez-cbt-top-right">
+            <div className="ez-font-ctrl" role="group" aria-label="Question language">
+              <Languages size={13} />
+              <button type="button" className={questionLang === 'hi' ? 'active' : ''} onClick={() => setLanguagePref('hi')}>हिन्दी</button>
+              <button type="button" className={questionLang === 'en' ? 'active' : ''} onClick={() => setLanguagePref('en')}>EN</button>
+            </div>
+
             <div className="ez-font-ctrl" role="group" aria-label="Text size">
               <Type size={13} />
               <button type="button" className={fontSizeLevel === 0 ? 'active' : ''} onClick={() => setFontSizeLevel(0)}>A-</button>
@@ -477,12 +598,17 @@ export default function MockTestEngine({
             </div>
 
             <div className="ez-q-stem">
-              {currentQuestion.question}
+              {translatingIdx && questionLang === 'en' && !displayQ.isEnglishReady && (
+                <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.78rem', color: 'var(--primary)', marginBottom: 6 }}>
+                  <Loader2 size={13} className="ez-spin" /> Translating to English…
+                </div>
+              )}
+              <div>{displayQ.question}</div>
             </div>
 
             <div className="ez-options-list">
               {OPTION_KEYS.map((key) => {
-                const text = currentQuestion.options?.[key];
+                const text = displayQ.options?.[key];
                 if (!text) return null;
                 const isSelected = currentAnswer === key;
                 const isCorrect = currentQuestion.correctAnswer === key;
@@ -514,13 +640,13 @@ export default function MockTestEngine({
               <div className={`ez-explanation-box ${currentAnswer === currentQuestion.correctAnswer ? 'ok' : 'err'}`}>
                 <div className="ez-exp-head">
                   {currentAnswer === currentQuestion.correctAnswer ? (
-                    <><CheckCircle2 size={17} /> <strong>सही उत्तर! (Option {currentQuestion.correctAnswer})</strong></>
+                    <><CheckCircle2 size={17} /> <strong>{questionLang === 'en' ? `Correct! (Option ${currentQuestion.correctAnswer})` : `सही उत्तर! (Option ${currentQuestion.correctAnswer})`}</strong></>
                   ) : (
-                    <><AlertCircle size={17} /> <strong>सही उत्तर: Option {currentQuestion.correctAnswer}</strong></>
+                    <><AlertCircle size={17} /> <strong>{questionLang === 'en' ? `Correct Answer: Option ${currentQuestion.correctAnswer}` : `सही उत्तर: Option ${currentQuestion.correctAnswer}`}</strong></>
                   )}
                 </div>
-                {currentQuestion.hindiExplanation && (
-                  <p className="ez-exp-body">{currentQuestion.hindiExplanation}</p>
+                {displayQ.explanation && (
+                  <p className="ez-exp-body">{displayQ.explanation}</p>
                 )}
               </div>
             )}
@@ -724,40 +850,48 @@ export default function MockTestEngine({
       <div className="ez-card">
         <div className="ez-review-head no-print">
           <h2>Detailed Solutions &amp; Review ({filteredReview.length})</h2>
-          <div className="ez-slice-bar">
-            {[
-              { id: 'all', label: `All (${questions.length})` },
-              { id: 'wrong', label: `Wrong (${summary.wrong})` },
-              { id: 'skipped', label: `Skipped (${summary.skipped})` },
-              { id: 'correct', label: `Correct (${summary.correct})` },
-              { id: 'flagged', label: `Marked (${summary.markedCount})` },
-            ].map((tab) => (
-              <button
-                key={tab.id}
-                type="button"
-                className={`ez-chip-btn${reviewFilter === tab.id ? ' active' : ''}`}
-                onClick={() => setReviewFilter(tab.id)}
-              >
-                {tab.label}
-              </button>
-            ))}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+            <div className="ez-font-ctrl" role="group" aria-label="Review language">
+              <Languages size={13} />
+              <button type="button" className={questionLang === 'hi' ? 'active' : ''} onClick={() => setLanguagePref('hi')}>हिन्दी</button>
+              <button type="button" className={questionLang === 'en' ? 'active' : ''} onClick={() => setLanguagePref('en')}>EN</button>
+            </div>
+            <div className="ez-slice-bar">
+              {[
+                { id: 'all', label: `All (${questions.length})` },
+                { id: 'wrong', label: `Wrong (${summary.wrong})` },
+                { id: 'skipped', label: `Skipped (${summary.skipped})` },
+                { id: 'correct', label: `Correct (${summary.correct})` },
+                { id: 'flagged', label: `Marked (${summary.markedCount})` },
+              ].map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  className={`ez-chip-btn${reviewFilter === tab.id ? ' active' : ''}`}
+                  onClick={() => setReviewFilter(tab.id)}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
 
         <div className="ez-review-list">
           {filteredReview.map(({ q, idx, ans }) => {
             const isCorrect = ans === q.correctAnswer;
+            const dq = getDisplayQuestion(q, idx);
             return (
               <div key={idx} className="ez-review-item">
                 <div className="ez-review-q-top">
-                  <strong>Q{idx + 1}. {q.question}</strong>
+                  <strong>Q{idx + 1}. {dq.question}</strong>
                   <span className={`ez-status-pill ${!ans ? 'skip' : isCorrect ? 'ok' : 'err'}`}>
                     {!ans ? 'Skipped' : isCorrect ? 'Correct (+1)' : `Wrong (${summary.applyNeg ? '-0.33' : '0'})`}
                   </span>
                 </div>
                 <div className="ez-review-opts">
                   {OPTION_KEYS.map((k) => {
-                    const txt = q.options?.[k];
+                    const txt = dq.options?.[k];
                     if (!txt) return null;
                     const cls = k === q.correctAnswer ? 'ok' : ans === k ? 'err' : '';
                     return (
@@ -767,9 +901,9 @@ export default function MockTestEngine({
                     );
                   })}
                 </div>
-                {q.hindiExplanation && (
+                {dq.explanation && (
                   <div className="ez-review-exp">
-                    <strong>व्याख्या:</strong> {q.hindiExplanation}
+                    <strong>{questionLang === 'en' ? 'Explanation:' : 'व्याख्या:'}</strong> {dq.explanation}
                   </div>
                 )}
               </div>
