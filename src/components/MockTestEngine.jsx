@@ -19,8 +19,10 @@ import {
   Target,
   Type,
   XCircle,
+  Youtube,
   Zap,
 } from 'lucide-react';
+import { SITE_CONFIG } from '../config/siteConfig';
 import { shuffleWithRng } from '../utils/mcqLoader';
 import { getCachedEnglishQuestion, translateQuestionToEnglish } from '../utils/translator';
 
@@ -844,6 +846,27 @@ export default function MockTestEngine({
             </p>
           )}
         </div>
+      </div>
+
+      {/* Organic Free Video Revision & YouTube Subscribe Strip */}
+      <div className="ez-card ez-result-yt-banner no-print">
+        <div className="ez-result-yt-left">
+          <span className="ez-icon-pill red">
+            <Youtube size={19} />
+          </span>
+          <div>
+            <strong>Daily Free Hindi MCQ Videos &amp; 1-Min Shorts Revisions</strong>
+            <span>Join aspirants preparing for 71st/72nd BPSC, Bihar SI &amp; SSC on {SITE_CONFIG.youtube.handle}</span>
+          </div>
+        </div>
+        <a
+          href={SITE_CONFIG.youtube.subscribeUrl || SITE_CONFIG.youtube.url}
+          target="_blank"
+          rel="noreferrer"
+          className="ez-btn ez-btn-danger ez-btn-sm"
+        >
+          <Youtube size={15} /> Subscribe Free
+        </a>
       </div>
 
       {/* Solution Review */}

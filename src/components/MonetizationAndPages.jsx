@@ -38,10 +38,12 @@ export function YouTubeAndPdfPromoSection() {
         </div>
         <p className="ez-muted-copy">{youtube.description}</p>
         <div className="ez-promo-actions">
-          <a href={youtube.url} target="_blank" rel="noreferrer" className="ez-btn ez-btn-danger">
-            <Youtube size={16} /> Watch on YouTube
+          <a href={youtube.subscribeUrl || youtube.url} target="_blank" rel="noreferrer" className="ez-btn ez-btn-danger">
+            <Youtube size={16} /> Subscribe Free on YouTube
           </a>
-          <span className="ez-mono-tag">{youtube.handle}</span>
+          <a href={youtube.url} target="_blank" rel="noreferrer" className="ez-btn ez-btn-outline ez-btn-sm">
+            {youtube.handle}
+          </a>
         </div>
       </div>
 

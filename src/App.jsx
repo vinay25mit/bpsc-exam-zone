@@ -281,7 +281,7 @@ export default function App() {
     });
 
   return (
-    <div className="ez-app">
+    <div className={`ez-app${route.view === 'chat' ? ' is-chat-view' : ''}`}>
       {/* STICKY PROFESSIONAL EXAM PORTAL NAVBAR */}
       <header className="ez-navbar no-print">
         <div className="ez-nav-inner">

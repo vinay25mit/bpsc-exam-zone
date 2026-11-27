@@ -5,8 +5,10 @@ export const SITE_CONFIG = {
   contactEmail: 'contact@bpscexamzone.example',
   youtube: {
     handle: '@BPSC_SSC_Govt_Exam_Zone',
+    channelId: 'UCBeNJQba6dM9_CJu-kh3WcA',
     channelName: 'BPSC & SSC Govt Exam Zone',
     url: 'https://www.youtube.com/@BPSC_SSC_Govt_Exam_Zone',
+    subscribeUrl: 'https://www.youtube.com/channel/UCBeNJQba6dM9_CJu-kh3WcA?sub_confirmation=1',
     description:
       'Watch daily Hindi MCQ quizzes, 2026 monthly Current Affairs marathons, and chapter-wise video revisions.',
   },

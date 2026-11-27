@@ -134,6 +134,7 @@ export default function LiveAspirantChat({
   // Security states
   const [blockedUsers, setBlockedUsers] = useState(loadBlockedUsers);
   const [showBlockedPanel, setShowBlockedPanel] = useState(false);
+  const [showMobileRoster, setShowMobileRoster] = useState(false);
   const [securityNotice, setSecurityNotice] = useState('');
   const [slowModeUntil, setSlowModeUntil] = useState(0);
   const [slowModeLeft, setSlowModeLeft] = useState(0);
@@ -142,7 +143,7 @@ export default function LiveAspirantChat({
   const roomRef = useRef(roomId);
   const profileRef = useRef(profile);
   const blockedIdsRef = useRef(new Set(blockedUsers.map((b) => b.id)));
-  const messagesEndRef = useRef(null);
+  const messagesContainerRef = useRef(null);
   const inputRef = useRef(null);
   const lastTypingEmitRef = useRef(0);
   const sentHistoryRef = useRef([]);
@@ -364,7 +365,12 @@ export default function LiveAspirantChat({
 
   useEffect(() => {
     if (isOpen || mode === 'page') {
-      messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+      const box = messagesContainerRef.current;
+      if (box) {
+        requestAnimationFrame(() => {
+          box.scrollTop = box.scrollHeight;
+        });
+      }
     }
   }, [activeMessages.length, isOpen, mode, roomId]);
 
@@ -494,9 +500,9 @@ export default function LiveAspirantChat({
       <div className="ez-chat-header">
         <div className="ez-chat-title">
           <span className="ez-chat-room-badge" aria-hidden="true">
-            <Hash size={17} />
+            <Hash size={16} />
           </span>
-          <div style={{ minWidth: 0 }}>
+          <div className="ez-chat-title-copy">
             <div className="ez-chat-title-row">
               <strong>{activeRoom.name}</strong>
               <span className="ez-chat-hindi-tag">{activeRoom.hindi}</span>
@@ -504,13 +510,21 @@ export default function LiveAspirantChat({
             <div className="ez-chat-conn">
               {connStatus === 'connected' ? (
                 <>
-                  <Wifi size={12} color="#10b981" />
-                  <span>{totalOnline} Online · Browser-Only Cache</span>
+                  <Wifi size={11} color="#10b981" />
+                  <button
+                    type="button"
+                    className="ez-conn-roster-btn"
+                    onClick={() => setShowMobileRoster((v) => !v)}
+                    title="View online aspirants"
+                  >
+                    {totalOnline} Online
+                  </button>
+                  <span className="ez-conn-cache-label">· Browser Cache Only</span>
                 </>
               ) : (
                 <>
-                  <WifiOff size={12} color="#f59e0b" />
-                  <span>Connecting to live room…</span>
+                  <WifiOff size={11} color="#f59e0b" />
+                  <span>Connecting…</span>
                 </>
               )}
             </div>
@@ -518,6 +532,15 @@ export default function LiveAspirantChat({
         </div>
 
         <div className="ez-chat-head-actions">
+          <button
+            type="button"
+            className="ez-icon-btn ez-chat-sm-btn"
+            onClick={() => rollRandomName(true)}
+            title="Assign a new random scholar name"
+            aria-label="Roll random display name"
+          >
+            <Dices size={14} />
+          </button>
           {activeMessages.length > 0 && (
             <button
               type="button"
@@ -560,6 +583,26 @@ export default function LiveAspirantChat({
           )}
         </div>
       </div>
+
+      {/* Expandable Mobile Online Scholars Drawer */}
+      {showMobileRoster && (
+        <div className="ez-mobile-roster-bar">
+          <div className="ez-mobile-roster-head">
+            <span><Users size={13} /> Online Now ({totalOnline})</span>
+            <button type="button" onClick={() => setShowMobileRoster(false)} aria-label="Close online list">
+              <X size={14} />
+            </button>
+          </div>
+          <div className="ez-mobile-roster-chips">
+            {activeRoster.slice(0, 14).map((peer) => (
+              <span key={peer.id} className="ez-roster-chip">
+                <span className="ez-id-dot" style={{ background: peer.color }} />
+                {peer.name}{peer.isMe ? ' (You)' : ''}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
 
       {/* Inline Randomize / Edit Identity Bar */}
       {editingProfile && (
@@ -636,14 +679,14 @@ export default function LiveAspirantChat({
       )}
 
       {/* Messages Feed */}
-      <div className="ez-chat-messages">
+      <div className="ez-chat-messages" ref={messagesContainerRef}>
         {activeMessages.length === 0 ? (
           <div className="ez-chat-empty">
             <span className="ez-chat-empty-icon">
-              <MessageCircle size={26} />
+              <MessageCircle size={24} />
             </span>
             <strong>Welcome to #{activeRoom.name}</strong>
-            <p>{activeRoom.desc}. Messages are live &amp; ephemeral — stored only in your browser cache, never on any server.</p>
+            <p>{activeRoom.desc}. Messages stay only in your browser cache — never stored on any server.</p>
             <div className="ez-quick-prompts">
               {[
                 'नमस्ते साथियों! आज कौन सा विषय Revise कर रहे हैं?',
@@ -678,7 +721,6 @@ export default function LiveAspirantChat({
                     <div className="ez-msg-meta">
                       <strong>{isMine ? `${profile.name} (You)` : m.senderName}</strong>
                       {m.senderExam && <span className="ez-msg-exam">{m.senderExam}</span>}
-                      <span className="ez-msg-time">{timeStr}</span>
                     </div>
                   )}
                   {m.replyTo && (
@@ -688,35 +730,39 @@ export default function LiveAspirantChat({
                     </div>
                   )}
                   <div className="ez-msg-text">{m.text}</div>
-                  <div className="ez-msg-actions">
-                    <button
-                      type="button"
-                      className="ez-msg-act-btn"
-                      onClick={() => {
-                        setReplyingTo({ id: m.id, name: isMine ? profile.name : m.senderName, text: m.text });
-                        inputRef.current?.focus();
-                      }}
-                      title="Reply to message"
-                    >
-                      <CornerUpLeft size={11} />
-                    </button>
-                    {!isMine && (
+                  <div className="ez-msg-foot">
+                    <span className="ez-msg-time">{timeStr}</span>
+                    <div className="ez-msg-actions">
                       <button
                         type="button"
-                        className="ez-msg-act-btn danger"
-                        onClick={() => blockSender(m.senderId, m.senderName)}
-                        title={`Mute & block ${m.senderName}`}
+                        className="ez-msg-act-btn"
+                        onClick={() => {
+                          setReplyingTo({ id: m.id, name: isMine ? profile.name : m.senderName, text: m.text });
+                          inputRef.current?.focus();
+                        }}
+                        title="Reply to message"
+                        aria-label="Reply to message"
                       >
-                        <Ban size={11} />
+                        <CornerUpLeft size={11} />
                       </button>
-                    )}
+                      {!isMine && (
+                        <button
+                          type="button"
+                          className="ez-msg-act-btn danger"
+                          onClick={() => blockSender(m.senderId, m.senderName)}
+                          title={`Mute & block ${m.senderName}`}
+                          aria-label={`Mute and block ${m.senderName}`}
+                        >
+                          <Ban size={11} />
+                        </button>
+                      )}
+                    </div>
                   </div>
                 </div>
               </div>
             );
           })
         )}
-        <div ref={messagesEndRef} />
       </div>
 
       {/* Typing Indicator */}
