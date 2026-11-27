@@ -177,15 +177,21 @@ export default function App() {
   }, [route.view, route.id, syllabus, manifest]);
 
   useEffect(() => {
+    let nextTitle = `${SITE_CONFIG.name} — Free Chapter-Wise Hindi/English Mock Tests & Live Chat`;
+    let nextDesc = 'Prepare for 71st/72nd BPSC, Bihar Daroga (SI), BSSC, SSC CGL/CHSL & Railway exams with official-pattern bilingual Hindi/English CBT mock tests across all 12 subjects.';
     if ((route.view === 'test' || route.view === 'daily') && activeDataset) {
-      document.title = `${activeDataset.title} | ${SITE_CONFIG.name}`;
+      nextTitle = `${activeDataset.title} | ${SITE_CONFIG.name}`;
+      nextDesc = `Attempt ${activeDataset.title} free online CBT mock test in Hindi & English with detailed explanations and instant accuracy scorecard.`;
     } else if (route.view === 'live') {
-      document.title = `Live Group Mock Test & Leaderboard | ${SITE_CONFIG.name}`;
+      nextTitle = `Live Group Mock Test & Leaderboard | ${SITE_CONFIG.name}`;
+      nextDesc = 'Create a free live group test room, share your 6-digit code, compete with BPSC & SSC aspirants in real time, and view instant rankings.';
     } else if (route.view === 'chat') {
-      document.title = `Live Aspirant Study Chat | ${SITE_CONFIG.name}`;
-    } else {
-      document.title = `${SITE_CONFIG.name} — Free Chapter-Wise Hindi Mock Tests & Live Chat`;
+      nextTitle = `Live Aspirant Study Chat | ${SITE_CONFIG.name}`;
+      nextDesc = 'Join the free zero-server-storage live study lounge for 71st/72nd BPSC, Bihar SI, BSSC & SSC aspirants.';
     }
+    document.title = nextTitle;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', nextDesc);
   }, [route.view, activeDataset]);
 
   const openHome = () => {

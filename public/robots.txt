@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://bpsc-exam-zone.pages.dev/sitemap.xml
