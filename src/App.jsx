@@ -50,6 +50,7 @@ import {
 import MockTestEngine from './components/MockTestEngine';
 import LiveAspirantChat from './components/LiveAspirantChat';
 import LiveGroupBattle from './components/LiveGroupBattle';
+import InstallAppBanner from './components/InstallAppBanner';
 import {
   AffiliateBooksSection,
   LegalPage,
@@ -292,9 +293,13 @@ export default function App() {
       <header className="ez-navbar no-print">
         <div className="ez-nav-inner">
           <button type="button" className="ez-brand" onClick={openHome}>
-            <span className="ez-brand-mark">
-              <GraduationCap size={21} />
-            </span>
+            <img
+              src="/icons/adhikariprep-192.png"
+              alt="AdhikariPrep"
+              width={36}
+              height={36}
+              style={{ borderRadius: '10px', flexShrink: 0 }}
+            />
             <span>
               <span className="ez-brand-name">{SITE_CONFIG.name}</span>
               <span className="ez-brand-sub">BPSC · Bihar SI · BSSC · SSC CBT Portal</span>
@@ -441,6 +446,9 @@ export default function App() {
                 </div>
               </div>
             </section>
+
+            {/* FREE ADHIKARIPREP ANDROID APP INSTALL & APK BANNER */}
+            <InstallAppBanner />
 
             {/* RECENTLY ATTEMPTED STRIP */}
             {recentIds.length > 0 && syllabus && (

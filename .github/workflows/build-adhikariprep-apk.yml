@@ -1,0 +1,84 @@
+name: Build & Publish Free AdhikariPrep Android APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android-app/**'
+      - '.github/workflows/build-adhikariprep-apk.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Prepare Release Keystore
+        run: |
+          mkdir -p android-app/keystore
+          if [ -n "${{ secrets.ADHIKARI_KEYSTORE_BASE64 }}" ]; then
+            echo "${{ secrets.ADHIKARI_KEYSTORE_BASE64 }}" | base64 -d > android-app/keystore/adhikariprep.jks
+          else
+            keytool -genkeypair -v \
+              -keystore android-app/keystore/adhikariprep.jks \
+              -storetype PKCS12 \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -alias adhikariprep \
+              -storepass AdhikariPrep2026 \
+              -keypass AdhikariPrep2026 \
+              -dname "CN=AdhikariPrep, OU=BPSC Exam Zone, O=AdhikariPrep Education, L=Patna, ST=Bihar, C=IN"
+          fi
+
+      - name: Build Signed Release APK
+        working-directory: android-app
+        env:
+          ADHIKARI_KEYSTORE_PATH: ${{ github.workspace }}/android-app/keystore/adhikariprep.jks
+          ADHIKARI_KEYSTORE_PASS: ${{ secrets.ADHIKARI_KEYSTORE_PASS || 'AdhikariPrep2026' }}
+          ADHIKARI_KEY_ALIAS: ${{ secrets.ADHIKARI_KEY_ALIAS || 'adhikariprep' }}
+          ADHIKARI_KEY_PASS: ${{ secrets.ADHIKARI_KEY_PASS || 'AdhikariPrep2026' }}
+        run: |
+          gradle assembleRelease --no-daemon --stacktrace
+          cp app/build/outputs/apk/release/app-release.apk ${{ github.workspace }}/AdhikariPrep-release.apk
+          ls -lh ${{ github.workspace }}/AdhikariPrep-release.apk
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AdhikariPrep-Android-APK
+          path: AdhikariPrep-release.apk
+
+      - name: Publish Free Direct Download Release on GitHub
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: AdhikariPrep v1.0.0 — Free Android App (BPSC & SSC Exam Zone)
+          body: |
+            ## AdhikariPrep (v1.0.0) — 100% Free Android App
+            Official Android app for **BPSC & SSC Exam Zone** (`https://bpsc-exam-zone.pages.dev/`).
+
+            - **71st / 72nd BPSC, Bihar Daroga (SI), BSSC, SSC CGL/CHSL & Railway** bilingual Hindi & English CBT Mock Tests
+            - Official **-0.33 Negative Marking** Exam Mode + Detailed Explanations
+            - **Live Group Mock Contests** with Real-Time Leaderboard
+            - **Live Aspirant Study Chat** + Daily 20-MCQ Challenge
+            - Tiny ~2.5 MB APK · Zero Login Required · 100% Free Forever
+
+            ### Direct Download
+            Tap **`AdhikariPrep-release.apk`** below to install on any Android 6+ phone.
+          files: AdhikariPrep-release.apk
+          make_latest: true

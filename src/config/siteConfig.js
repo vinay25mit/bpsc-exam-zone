@@ -1,8 +1,16 @@
 export const SITE_CONFIG = {
-  name: 'BPSC & SSC Exam Zone',
-  shortName: 'Exam Zone',
+  name: 'AdhikariPrep · BPSC Exam Zone',
+  shortName: 'AdhikariPrep',
   tagline: 'Official-Pattern Bilingual CBT Mock Tests · All 12 Subjects, Live Group Contests & Study Lounge',
   contactEmail: 'contact@bpscexamzone.example',
+  app: {
+    name: 'AdhikariPrep',
+    packageId: 'com.adhikariprep.app',
+    version: '1.0.0',
+    apkDownloadUrl: 'https://github.com/vinay25mit/bpsc-exam-zone/releases/latest/download/AdhikariPrep-release.apk',
+    releasesPageUrl: 'https://github.com/vinay25mit/bpsc-exam-zone/releases/latest',
+    privacyPolicyUrl: '/privacy-policy.html',
+  },
   youtube: {
     handle: '@BPSC_SSC_Govt_Exam_Zone',
     channelId: 'UCBeNJQba6dM9_CJu-kh3WcA',
