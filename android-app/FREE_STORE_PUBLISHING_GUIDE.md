@@ -5,10 +5,8 @@ Everything below is ready to copy-paste into **zero-cost (₹0)** Android App St
 ---
 
 ## 1. Your Free Signed APK & Live Assets (Already Published Automatically!)
-- **Direct Free APK Download (GitHub Releases CDN — ₹0 forever):**
-  `https://github.com/vinay25mit/bpsc-exam-zone/releases/latest/download/AdhikariPrep-release.apk`
-- **All Releases Page:**
-  `https://github.com/vinay25mit/bpsc-exam-zone/releases`
+- **Public Direct Free APK Download (Cloudflare Pages CDN — ₹0 forever, works for all students with zero login!):**
+  `https://bpsc-exam-zone.pages.dev/AdhikariPrep-release.apk`
 - **Live Website + 1-Tap PWA Install:**
   `https://bpsc-exam-zone.pages.dev/`
 - **App Icon (512×512 PNG — ready for all app stores):**

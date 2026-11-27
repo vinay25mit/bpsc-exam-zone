@@ -108,8 +108,7 @@ export default function InstallAppBanner() {
         )}
         <a
           href={SITE_CONFIG.app.apkDownloadUrl}
-          target="_blank"
-          rel="noreferrer"
+          download="AdhikariPrep.apk"
           style={{
             display: 'inline-flex',
             alignItems: 'center',

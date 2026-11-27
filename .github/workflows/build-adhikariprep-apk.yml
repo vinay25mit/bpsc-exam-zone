@@ -63,7 +63,18 @@ jobs:
           name: AdhikariPrep-Android-APK
           path: AdhikariPrep-release.apk
 
-      - name: Publish Free Direct Download Release on GitHub
+      - name: Publish Signed APK to Public Website CDN (Cloudflare Pages)
+        run: |
+          cp AdhikariPrep-release.apk public/AdhikariPrep-release.apk
+          git config user.name "AdhikariPrep Release Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/AdhikariPrep-release.apk
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish signed AdhikariPrep-release.apk to public CDN [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.0
@@ -71,14 +82,6 @@ jobs:
           body: |
             ## AdhikariPrep (v1.0.0) — 100% Free Android App
             Official Android app for **BPSC & SSC Exam Zone** (`https://bpsc-exam-zone.pages.dev/`).
-
-            - **71st / 72nd BPSC, Bihar Daroga (SI), BSSC, SSC CGL/CHSL & Railway** bilingual Hindi & English CBT Mock Tests
-            - Official **-0.33 Negative Marking** Exam Mode + Detailed Explanations
-            - **Live Group Mock Contests** with Real-Time Leaderboard
-            - **Live Aspirant Study Chat** + Daily 20-MCQ Challenge
-            - Tiny ~2.5 MB APK · Zero Login Required · 100% Free Forever
-
-            ### Direct Download
-            Tap **`AdhikariPrep-release.apk`** below to install on any Android 6+ phone.
+            Public direct APK URL: `https://bpsc-exam-zone.pages.dev/AdhikariPrep-release.apk`
           files: AdhikariPrep-release.apk
           make_latest: true

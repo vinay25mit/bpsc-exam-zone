@@ -7,8 +7,7 @@ export const SITE_CONFIG = {
     name: 'AdhikariPrep',
     packageId: 'com.adhikariprep.app',
     version: '1.0.0',
-    apkDownloadUrl: 'https://github.com/vinay25mit/bpsc-exam-zone/releases/latest/download/AdhikariPrep-release.apk',
-    releasesPageUrl: 'https://github.com/vinay25mit/bpsc-exam-zone/releases/latest',
+    apkDownloadUrl: 'https://bpsc-exam-zone.pages.dev/AdhikariPrep-release.apk',
     privacyPolicyUrl: '/privacy-policy.html',
   },
   youtube: {
