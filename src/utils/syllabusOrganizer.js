@@ -1,7 +1,7 @@
 /**
- * Clean, user-friendly Exam Syllabus Organizer.
- * Strips internal/non-user-friendly tags ("Lucent", raw filenames, source noise)
- * and organizes all 141 MCQ sets (5,250 MCQs) into official Exam Sections -> Chapters -> Numbered Tests.
+ * Clean, user-friendly BPSC & Govt Exam Syllabus Organizer.
+ * Strips internal/non-user-friendly tags and organizes all MCQ sets into
+ * 12 complete official Exam Sections -> Chapters -> Numbered Practice Tests.
  */
 
 export const EXAM_SECTIONS = [
@@ -10,17 +10,17 @@ export const EXAM_SECTIONS = [
     name: 'History',
     hindiName: 'इतिहास',
     icon: 'Landmark',
-    accent: '#d97706',
-    softBg: 'rgba(217, 119, 6, 0.1)',
-    description: 'Ancient, Medieval & Modern Indian History and Freedom Struggle',
+    accent: '#c2410c',
+    softBg: 'rgba(194, 65, 12, 0.11)',
+    description: 'Ancient, Medieval & Modern Indian History and National Movement',
   },
   {
     id: 'polity',
     name: 'Indian Polity',
     hindiName: 'भारतीय राजव्यवस्था',
     icon: 'Scale',
-    accent: '#2563eb',
-    softBg: 'rgba(37, 99, 235, 0.1)',
+    accent: '#1d4ed8',
+    softBg: 'rgba(29, 78, 216, 0.11)',
     description: 'Constitution, Fundamental Rights, Parliament, Judiciary & Panchayati Raj',
   },
   {
@@ -28,8 +28,8 @@ export const EXAM_SECTIONS = [
     name: 'Geography',
     hindiName: 'भूगोल',
     icon: 'Globe2',
-    accent: '#059669',
-    softBg: 'rgba(5, 150, 105, 0.1)',
+    accent: '#047857',
+    softBg: 'rgba(4, 120, 87, 0.11)',
     description: 'Indian Physical Geography, Rivers, Climate & World Geography',
   },
   {
@@ -37,8 +37,8 @@ export const EXAM_SECTIONS = [
     name: 'General Science',
     hindiName: 'सामान्य विज्ञान',
     icon: 'FlaskConical',
-    accent: '#7c3aed',
-    softBg: 'rgba(124, 58, 237, 0.1)',
+    accent: '#6d28d9',
+    softBg: 'rgba(109, 40, 217, 0.11)',
     description: 'Biology, Physics & Chemistry high-yield exam concepts',
   },
   {
@@ -46,34 +46,79 @@ export const EXAM_SECTIONS = [
     name: 'Indian Economy',
     hindiName: 'भारतीय अर्थव्यवस्था',
     icon: 'TrendingUp',
-    accent: '#0284c7',
-    softBg: 'rgba(2, 132, 199, 0.1)',
-    description: 'Banking, RBI, Budget, Five-Year Plans, Inflation & Economic Indicators',
+    accent: '#0369a1',
+    softBg: 'rgba(3, 105, 161, 0.11)',
+    description: 'Banking, RBI, Union & Bihar Budget, Planning & Economic Indicators',
   },
   {
     id: 'bihar-static',
     name: 'Bihar Special & GK',
     hindiName: 'बिहार विशेष एवं स्टैटिक GK',
     icon: 'MapPin',
-    accent: '#ea580c',
-    softBg: 'rgba(234, 88, 12, 0.1)',
-    description: 'Bihar History, Geography, Art & Culture, Awards, Books & Static GK',
+    accent: '#b45309',
+    softBg: 'rgba(180, 83, 9, 0.11)',
+    description: 'Bihar History, Geography, Art & Culture, Heritage & Static GK',
   },
   {
     id: 'current-affairs',
     name: 'Current Affairs 2026',
     hindiName: 'समसामयिकी 2026',
     icon: 'Newspaper',
-    accent: '#dc2626',
-    softBg: 'rgba(220, 38, 38, 0.1)',
+    accent: '#b91c1c',
+    softBg: 'rgba(185, 28, 28, 0.11)',
     description: 'Monthly 2026 National, International & Bihar Current Affairs Tests',
+  },
+  {
+    id: 'quant',
+    name: 'Quantitative Aptitude',
+    hindiName: 'गणित एवं संख्यात्मक योग्यता',
+    icon: 'Calculator',
+    accent: '#0e7490',
+    softBg: 'rgba(14, 116, 144, 0.11)',
+    description: 'BPSC Prelims Maths, Percentage, Profit-Loss, Time-Work, Algebra & Mensuration',
+  },
+  {
+    id: 'reasoning',
+    name: 'Reasoning & Mental Ability',
+    hindiName: 'तर्कशक्ति एवं मानसिक योग्यता',
+    icon: 'Brain',
+    accent: '#4338ca',
+    softBg: 'rgba(67, 56, 202, 0.11)',
+    description: 'Series, Coding-Decoding, Blood Relations, Syllogism, Clock & Calendar',
+  },
+  {
+    id: 'environment',
+    name: 'Environment & Ecology',
+    hindiName: 'पर्यावरण एवं पारिस्थितिकी',
+    icon: 'Leaf',
+    accent: '#15803d',
+    softBg: 'rgba(21, 128, 61, 0.11)',
+    description: 'Ecosystems, Biodiversity, National Parks, Ramsar Sites & Climate Treaties',
+  },
+  {
+    id: 'hindi',
+    name: 'General Hindi',
+    hindiName: 'सामान्य हिन्दी व्याकरण',
+    icon: 'Languages',
+    accent: '#be185d',
+    softBg: 'rgba(190, 24, 93, 0.11)',
+    description: 'BPSC Mains Qualifying & Bihar SI Hindi: संधि, समास, अलंकार, मुहावरे व वर्तनी',
+  },
+  {
+    id: 'english-computer',
+    name: 'English & Computer',
+    hindiName: 'अंग्रेज़ी एवं कंप्यूटर ज्ञान',
+    icon: 'Laptop',
+    accent: '#0284c7',
+    softBg: 'rgba(2, 132, 199, 0.11)',
+    description: 'SSC English Grammar, Vocabulary, Idioms, MS Office, Networking & Cyber Security',
   },
 ];
 
 const SECTION_BY_ID = Object.fromEntries(EXAM_SECTIONS.map((s) => [s.id, s]));
 
 /**
- * Strips non-user-friendly words like "Lucent", "Top 200 BPSC", "Set X/Y", "MCQs", etc.
+ * Strips non-user-friendly source/filename noise cleanly.
  */
 export function cleanTestTitle(rawTitle = '', fallback = 'Practice Test') {
   let clean = String(rawTitle || fallback)
@@ -91,7 +136,6 @@ export function cleanTestTitle(rawTitle = '', fallback = 'Practice Test') {
     .replace(/\s{2,}/g, ' ')
     .trim();
 
-  // Remove empty brackets left over after stripping
   clean = clean.replace(/\(\s*\)|\[\s*\]/g, '').replace(/\s{2,}/g, ' ').trim();
   return clean || fallback;
 }
@@ -124,16 +168,50 @@ function resolveSectionAndChapter(rawSet) {
       chapterHindi = 'अक्टूबर – नवंबर 2026';
       chapterOrder = 4;
     }
-    return {
-      sectionId: 'current-affairs',
-      chapterId,
-      chapterName,
-      chapterHindi,
-      chapterOrder,
-    };
+    return { sectionId: 'current-affairs', chapterId, chapterName, chapterHindi, chapterOrder };
   }
 
-  // 2. History
+  // 2. Quantitative Aptitude
+  if (topicLow.includes('quant') || topicLow.includes('maths') || topicLow.includes('arithmetic')) {
+    if (topicLow.includes('algebra') || topicLow.includes('number')) {
+      return { sectionId: 'quant', chapterId: 'quant-adv', chapterName: 'Time-Work, Speed, Number System & Algebra', chapterHindi: 'समय-कार्य, चाल-दूरी व बीजगणित', chapterOrder: 2 };
+    }
+    return { sectionId: 'quant', chapterId: 'quant-arith', chapterName: 'Arithmetic: Percentage, Profit-Loss & Interest', chapterHindi: 'अंकगणित: प्रतिशत, लाभ-हानि व ब्याज', chapterOrder: 1 };
+  }
+
+  // 3. Reasoning & Mental Ability
+  if (topicLow.includes('reasoning') || topicLow.includes('mental')) {
+    if (topicLow.includes('syllogism') || topicLow.includes('calendar')) {
+      return { sectionId: 'reasoning', chapterId: 'reas-logic', chapterName: 'Analogy, Syllogism, Clock & Calendar', chapterHindi: 'सादृश्यता, न्याय निगमन, घड़ी व कैलेंडर', chapterOrder: 2 };
+    }
+    return { sectionId: 'reasoning', chapterId: 'reas-verbal', chapterName: 'Series, Coding, Blood Relations & Direction', chapterHindi: 'श्रृंखला, कोडिंग, रक्त संबंध व दिशा', chapterOrder: 1 };
+  }
+
+  // 4. Environment & Ecology
+  if (topicLow.includes('environment') || topicLow.includes('ecology')) {
+    if (topicLow.includes('climate') || topicLow.includes('treat')) {
+      return { sectionId: 'environment', chapterId: 'env-climate', chapterName: 'Climate Change, Pollution & Treaties', chapterHindi: 'जलवायु परिवर्तन, प्रदूषण व संधियाँ', chapterOrder: 2 };
+    }
+    return { sectionId: 'environment', chapterId: 'env-bio', chapterName: 'Ecosystems, Biodiversity & National Parks', chapterHindi: 'पारिस्थितिकी, जैव विविधता व उद्यान', chapterOrder: 1 };
+  }
+
+  // 5. General Hindi
+  if (topicLow.includes('general hindi') || topicLow.includes('hindi grammar') || topicLow.includes('hindi vocab')) {
+    if (topicLow.includes('vocab')) {
+      return { sectionId: 'hindi', chapterId: 'hindi-vocab', chapterName: 'पर्यायवाची, विलोम, मुहावरे एवं वर्तनी', chapterHindi: 'शब्द भंडार एवं शुद्ध वर्तनी', chapterOrder: 2 };
+    }
+    return { sectionId: 'hindi', chapterId: 'hindi-gram', chapterName: 'संधि, समास, उपसर्ग-प्रत्यय, रस एवं अलंकार', chapterHindi: 'हिन्दी व्याकरण एवं काव्यशास्त्र', chapterOrder: 1 };
+  }
+
+  // 6. General English & Computer Awareness
+  if (topicLow.includes('computer')) {
+    return { sectionId: 'english-computer', chapterId: 'comp-core', chapterName: 'Computer Fundamentals, MS Office & Cyber Security', chapterHindi: 'कंप्यूटर ज्ञान, नेटवर्किंग व सुरक्षा', chapterOrder: 2 };
+  }
+  if (topicLow.includes('english')) {
+    return { sectionId: 'english-computer', chapterId: 'eng-core', chapterName: 'English Grammar, Idioms & Vocabulary', chapterHindi: 'सामान्य अंग्रेज़ी व्याकरण एवं शब्दावली', chapterOrder: 1 };
+  }
+
+  // 7. History
   if (topicLow.includes('ancient')) {
     return { sectionId: 'history', chapterId: 'hist-ancient', chapterName: 'Ancient Indian History', chapterHindi: 'प्राचीन भारत का इतिहास', chapterOrder: 1 };
   }
@@ -147,7 +225,7 @@ function resolveSectionAndChapter(rawSet) {
     return { sectionId: 'history', chapterId: 'hist-master', chapterName: 'History Revision Chapters', chapterHindi: 'इतिहास संपूर्ण अध्याय', chapterOrder: 4 };
   }
 
-  // 3. Polity
+  // 8. Polity
   if (topicLow.includes('polity')) {
     if (cat === 'chapters') {
       return { sectionId: 'polity', chapterId: 'polity-full', chapterName: 'Polity Full-Length Chapters', chapterHindi: 'राजव्यवस्था संपूर्ण अध्याय', chapterOrder: 2 };
@@ -155,7 +233,7 @@ function resolveSectionAndChapter(rawSet) {
     return { sectionId: 'polity', chapterId: 'polity-core', chapterName: 'Constitution & Governance', chapterHindi: 'भारतीय संविधान एवं शासन', chapterOrder: 1 };
   }
 
-  // 4. Geography
+  // 9. Geography
   if (topicLow.includes('world geography')) {
     return { sectionId: 'geography', chapterId: 'geo-world', chapterName: 'World Geography', chapterHindi: 'विश्व का भूगोल', chapterOrder: 2 };
   }
@@ -166,7 +244,7 @@ function resolveSectionAndChapter(rawSet) {
     return { sectionId: 'geography', chapterId: 'geo-master', chapterName: 'Geography Full Chapters', chapterHindi: 'भूगोल संपूर्ण अध्याय', chapterOrder: 3 };
   }
 
-  // 5. General Science
+  // 10. General Science
   if (topicLow.includes('biology')) {
     return { sectionId: 'science', chapterId: 'sci-bio', chapterName: 'Biology', chapterHindi: 'जीव विज्ञान', chapterOrder: 1 };
   }
@@ -177,7 +255,7 @@ function resolveSectionAndChapter(rawSet) {
     return { sectionId: 'science', chapterId: 'sci-chem', chapterName: 'Chemistry', chapterHindi: 'रसायन विज्ञान', chapterOrder: 3 };
   }
 
-  // 6. Indian Economy
+  // 11. Indian Economy
   if (topicLow.includes('econom')) {
     if (cat === 'chapters') {
       return { sectionId: 'economy', chapterId: 'eco-full', chapterName: 'Economy Master Chapters', chapterHindi: 'अर्थव्यवस्था संपूर्ण अध्याय', chapterOrder: 2 };
@@ -185,7 +263,7 @@ function resolveSectionAndChapter(rawSet) {
     return { sectionId: 'economy', chapterId: 'eco-core', chapterName: 'Indian Economy & Banking', chapterHindi: 'भारतीय अर्थव्यवस्था एवं बैंकिंग', chapterOrder: 1 };
   }
 
-  // 7. Bihar Special, Art & Culture, Static GK
+  // 12. Bihar Special, Art & Culture, Static GK
   if (topicLow.includes('bihar')) {
     return { sectionId: 'bihar-static', chapterId: 'bihar-special', chapterName: 'Bihar Special GK', chapterHindi: 'बिहार विशेष सामान्य ज्ञान', chapterOrder: 1 };
   }
@@ -196,10 +274,6 @@ function resolveSectionAndChapter(rawSet) {
   return { sectionId: 'bihar-static', chapterId: 'static-gk', chapterName: 'Static GK & Miscellaneous', chapterHindi: 'स्टैटिक सामान्य ज्ञान एवं विविध', chapterOrder: 3 };
 }
 
-/**
- * Transforms the raw manifest into a clean Section -> Chapter -> Test tree
- * plus a flat array of enriched, user-friendly test descriptors.
- */
 export function buildOrganizedSyllabus(manifest) {
   const rawSets = manifest?.sets || [];
   const sectionBuckets = new Map();
@@ -248,7 +322,6 @@ export function buildOrganizedSyllabus(manifest) {
       chapterName: chapter.name,
       chapterHindi: chapter.hindiName,
       estMinutes,
-      // Clean user-facing label without "Lucent" or internal folder terms
       categoryLabel: `${sec.name} · ${chapter.name}`,
       badge: chapter.name,
     };

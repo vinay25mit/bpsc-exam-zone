@@ -1,0 +1,167 @@
+{
+  "title": "कंप्यूटर मूल सिद्धांत, MS Office, नेटवर्किंग एवं साइबर सुरक्षा (SSC / Beltron / BSSC)",
+  "subject": "English & Computer",
+  "chapterNumber": 2,
+  "questions": [
+    {
+      "question": "कंप्यूटर का 'मस्तिष्क' (Brain of the Computer) किसे कहा जाता है ?",
+      "options": { "A": "RAM", "B": "CPU", "C": "Hard Disk", "D": "Monitor" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "कंप्यूटर आधारभूत ज्ञान",
+      "hindiExplanation": "CPU (Central Processing Unit) सभी गणनाओं व नियंत्रण कार्यों का संचालन करता है, इसलिए इसे कंप्यूटर का मस्तिष्क कहते हैं।"
+    },
+    {
+      "question": "निम्नलिखित में से कौन सी एक अस्थायी (Volatile) मेमोरी है, जिसका डेटा बिजली बंद होने पर मिट जाता है ?",
+      "options": { "A": "ROM", "B": "RAM", "C": "SSD", "D": "Pen Drive" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "प्राइमरी मेमोरी (RAM बनाम ROM)",
+      "hindiExplanation": "RAM (Random Access Memory) एक Volatile (अस्थायी) मेमोरी है, जबकि ROM और SSD Non-volatile होती हैं।"
+    },
+    {
+      "question": "1 बाइट (Byte) कितने बिट्स (Bits) के बराबर होता है ?",
+      "options": { "A": "4 बिट्स", "B": "8 बिट्स", "C": "16 बिट्स", "D": "1024 बिट्स" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "मेमोरी इकाइयाँ (4 bits = 1 Nibble, 8 bits = 1 Byte)",
+      "hindiExplanation": "1 Nibble = 4 Bits, 1 Byte = 8 Bits, तथा 1 Kilobyte (KB) = 1024 Bytes होता है।"
+    },
+    {
+      "question": "इंटरनेट में 'HTTPS' में अक्षर 'S' का क्या अर्थ होता है ?",
+      "options": { "A": "Server", "B": "Secure", "C": "Speed", "D": "System" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "इंटरनेट एवं साइबर सुरक्षा",
+      "hindiExplanation": "HTTPS का पूर्ण रूप HyperText Transfer Protocol Secure है, जो TLS/SSL एन्क्रिप्शन द्वारा डेटा की सुरक्षा करता है।"
+    },
+    {
+      "question": "MS Word में किसी दस्तावेज़ में 'Undo' (पिछली क्रिया रद्द करने) की शॉर्टकट कुंजी क्या है ?",
+      "options": { "A": "Ctrl + Y", "B": "Ctrl + Z", "C": "Ctrl + X", "D": "Ctrl + U" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "MS Office शॉर्टकट (SSC CGL Tier-2)",
+      "hindiExplanation": "Ctrl + Z से Undo तथा Ctrl + Y से Redo किया जाता है।"
+    },
+    {
+      "question": "MS Excel में कोई भी फॉर्मूला (Formula) किस चिह्न से प्रारंभ होता है ?",
+      "options": { "A": "+", "B": "=", "C": "#", "D": "@" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "MS Excel बुनियादी नियम",
+      "hindiExplanation": "MS Excel में प्रत्येक फॉर्मूला सदैव बराबर चिह्न ('=') से शुरू होता है, जैसे =SUM(A1:A10)।"
+    },
+    {
+      "question": "फ़िशिंग (Phishing) क्या है ?",
+      "options": { "A": "एक एंटीवायरस सॉफ्टवेयर", "B": "नकली ईमेल/वेबसाइट द्वारा पासवर्ड या OTP चुराने का साइबर हमला", "C": "इंटरनेट की गति बढ़ाने की तकनीक", "D": "एक ऑपरेटिंग सिस्टम" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "साइबर सुरक्षा (Cyber Security)",
+      "hindiExplanation": "फ़िशिंग एक सोशल इंजीनियरिंग साइबर हमला है जिसमें ठग भरोसेमंद संस्था बनकर नकली लिंक/संदेश से पासवर्ड, OTP या बैंक विवरण चुराते हैं।"
+    },
+    {
+      "question": "OSI मॉडल (Open Systems Interconnection) में कुल कितनी परतें (Layers) होती हैं ?",
+      "options": { "A": "4", "B": "5", "C": "7", "D": "8" },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "कंप्यूटर नेटवर्किंग",
+      "hindiExplanation": "OSI मॉडल में 7 परतें होती हैं: Physical, Data Link, Network, Transport, Session, Presentation और Application Layer।"
+    },
+    {
+      "question": "निम्नलिखित में से कौन सा एक ओपन-सोर्स ऑपरेटिंग सिस्टम है ?",
+      "options": { "A": "Windows 11", "B": "macOS", "C": "Linux", "D": "iOS" },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "ऑपरेटिंग सिस्टम",
+      "hindiExplanation": "लिनक्स (Linux) एक प्रसिद्ध मुफ्त एवं ओपन-सोर्स ऑपरेटिंग सिस्टम है जिसे लिनस टोरवाल्ड्स ने 1991 में विकसित किया था।"
+    },
+    {
+      "question": "कंप्यूटर में 'ALU' का पूर्ण रूप क्या है ?",
+      "options": { "A": "Arithmetic Logic Unit", "B": "Application Logic Unit", "C": "Automated Local Unit", "D": "Array Logic Utility" },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "CPU के भाग — ALU, CU, Registers",
+      "hindiExplanation": "ALU (Arithmetic Logic Unit) सभी गणितीय (+, −, ×, ÷) और तार्किक (AND, OR, तुलना) संक्रियाएँ निष्पादित करता है।"
+    },
+    {
+      "question": "वर्ल्ड वाइड वेब (WWW) के आविष्कारक कौन थे ?",
+      "options": { "A": "चार्ल्स बैबेज", "B": "टिम बर्नर्स-ली", "C": "बिल गेट्स", "D": "विंट सर्फ" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "कंप्यूटर इतिहास",
+      "hindiExplanation": "टिम बर्नर्स-ली ने 1989 में WWW का आविष्कार किया। चार्ल्स बैबेज को 'कंप्यूटर का जनक' कहा जाता है।"
+    },
+    {
+      "question": "ईमेल भेजने (Sending Emails) के लिए मुख्य रूप से किस प्रोटोकॉल का उपयोग किया जाता है ?",
+      "options": { "A": "FTP", "B": "SMTP", "C": "HTTP", "D": "DNS" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "ईमेल प्रोटोकॉल (SMTP, POP3, IMAP)",
+      "hindiExplanation": "SMTP (Simple Mail Transfer Protocol) ईमेल भेजने के लिए तथा POP3/IMAP ईमेल प्राप्त करने के लिए उपयोग होते हैं।"
+    },
+    {
+      "question": "कंप्यूटर नेटवर्क में 'फ़ायरवॉल' (Firewall) का मुख्य कार्य क्या है ?",
+      "options": { "A": "कंप्यूटर को ठंडा रखना", "B": "अनधिकृत नेटवर्क एक्सेस और हमलों को रोकना", "C": "फ़ाइलें कंप्रेस करना", "D": "प्रिंटर जोड़ना" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "नेटवर्क सुरक्षा",
+      "hindiExplanation": "फ़ायरवॉल सुरक्षा नियमों के आधार पर इनकमिंग और आउटगोइंग नेटवर्क ट्रैफ़िक की निगरानी व फ़िल्टरिंग करता है।"
+    },
+    {
+      "question": "निम्नलिखित में से कौन सी सबसे तेज़ कंप्यूटर मेमोरी है ?",
+      "options": { "A": "Hard Disk", "B": "RAM", "C": "Cache Memory", "D": "CPU Register" },
+      "correctAnswer": "D",
+      "imageUrl": "",
+      "tagline": "मेमोरी गति क्रम: Register > Cache > RAM > SSD",
+      "hindiExplanation": "CPU के अंदर स्थित रजिस्टर (Registers) सबसे तेज़ मेमोरी होते हैं, उसके बाद Cache मेमोरी और फिर RAM का स्थान आता है।"
+    },
+    {
+      "question": "MS PowerPoint में स्लाइड शो (Slide Show) को पहली स्लाइड से शुरू करने की शॉर्टकट कुंजी क्या है ?",
+      "options": { "A": "F1", "B": "F5", "C": "F7", "D": "F12" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "PowerPoint एवं Office कुंजियाँ",
+      "hindiExplanation": "F5 से पहली स्लाइड से Slide Show शुरू होता है, जबकि Shift + F5 से वर्तमान स्लाइड से शुरू होता है। F7 से Spell Check होता है।"
+    },
+    {
+      "question": "'URL' का पूर्ण रूप क्या होता है ?",
+      "options": { "A": "Universal Resource Link", "B": "Uniform Resource Locator", "C": "Unified Reference Line", "D": "User Remote Link" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "वेब एड्रेस",
+      "hindiExplanation": "URL (Uniform Resource Locator) इंटरनेट पर किसी वेब पेज या संसाधन का अद्वितीय पता होता है।"
+    },
+    {
+      "question": "रैंसमवेयर (Ransomware) किस प्रकार का मैलवेयर है ?",
+      "options": { "A": "फ़ाइलों को एन्क्रिप्ट कर फिरौती (पैसे) माँगने वाला मैलवेयर", "B": "विज्ञापन दिखाने वाला सॉफ्टवेयर", "C": "ब्राउज़र कुकी", "D": "सिस्टम अपडेट टूल" },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "मैलवेयर प्रकार",
+      "hindiExplanation": "रैंसमवेयर पीड़ित के कंप्यूटर की फ़ाइलों को लॉक/एन्क्रिप्ट कर देता है और उन्हें अनलॉक करने के बदले फिरौती की माँग करता है।"
+    },
+    {
+      "question": "कंप्यूटर में 'BIOS' का पूर्ण रूप क्या है ?",
+      "options": { "A": "Basic Input Output System", "B": "Binary Integrated Operating Software", "C": "Base Internal Output Setup", "D": "Boot Input Online System" },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "बूटिंग प्रक्रिया (POST & BIOS)",
+      "hindiExplanation": "BIOS (Basic Input Output System) ROM चिप में संग्रहीत फर्मवेयर है जो कंप्यूटर चालू होते ही हार्डवेयर की जाँच (POST) कर OS को लोड करता है।"
+    },
+    {
+      "question": "डोमेन नाम (जैसे google.com) को IP एड्रेस में बदलने का कार्य कौन करता है ?",
+      "options": { "A": "DHCP", "B": "DNS", "C": "ARP", "D": "TCP" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "इंटरनेट की फ़ोनबुक — DNS",
+      "hindiExplanation": "DNS (Domain Name System) मानव-पठनीय डोमेन नामों को कंप्यूटर द्वारा समझे जाने वाले IP पतों में अनुवादित करता है।"
+    },
+    {
+      "question": "IPv4 एड्रेस कितने बिट्स का होता है ?",
+      "options": { "A": "16 बिट्स", "B": "32 बिट्स", "C": "64 बिट्स", "D": "128 बिट्स" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "IPv4 (32-bit) बनाम IPv6 (128-bit)",
+      "hindiExplanation": "IPv4 एड्रेस 32-बिट का होता है (जैसे 192.168.1.1), जबकि आधुनिक IPv6 एड्रेस 128-बिट का होता है।"
+    }
+  ]
+}

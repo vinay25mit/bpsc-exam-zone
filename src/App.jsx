@@ -3,6 +3,8 @@ import {
   Award,
   BarChart3,
   BookOpen,
+  Brain,
+  Calculator,
   CheckCircle2,
   ChevronDown,
   ChevronRight,
@@ -12,6 +14,9 @@ import {
   Globe2,
   GraduationCap,
   Landmark,
+  Languages,
+  Laptop,
+  Leaf,
   Loader2,
   MapPin,
   MessageCircle,
@@ -20,6 +25,7 @@ import {
   Play,
   Scale,
   Search,
+  ShieldCheck,
   Shuffle,
   Star,
   Sun,
@@ -60,6 +66,11 @@ const SECTION_ICONS = {
   TrendingUp,
   MapPin,
   Newspaper,
+  Calculator,
+  Brain,
+  Leaf,
+  Languages,
+  Laptop,
 };
 
 function parseHashRoute() {
@@ -283,7 +294,7 @@ export default function App() {
             </span>
             <span>
               <span className="ez-brand-name">{SITE_CONFIG.name}</span>
-              <span className="ez-brand-sub">Official CBT Test Series · Hindi</span>
+              <span className="ez-brand-sub">BPSC · Bihar SI · BSSC · SSC CBT Portal</span>
             </span>
           </button>
 
@@ -375,18 +386,25 @@ export default function App() {
         ) : (
           /* ===================== STRUCTURED EXAM PORTAL HOME ===================== */
           <div className="ez-home-stack">
-            {/* REALISTIC HERO & PERSONAL PROGRESS BAR */}
+            {/* AUTHENTIC BPSC & GOVT EXAM HERO */}
             <section className="ez-hero">
               <div className="ez-hero-left">
                 <span className="ez-hero-pill">
-                  <Award size={14} /> Free BPSC · Bihar Daroga · BSSC · SSC CBT Test Series
+                  <ShieldCheck size={14} /> 71st &amp; 72nd BPSC · Bihar Daroga · BSSC · SSC · Railway
                 </span>
                 <h1>
-                  Structured Chapter-Wise <span className="ez-grad">Hindi Mock Tests</span>
+                  Crack <span className="ez-grad">BPSC &amp; Govt Exams</span> with Real CBT Mock Tests
                 </h1>
                 <p>
-                  Practice <strong>{(syllabus?.totalQuestions ?? 5250).toLocaleString()}+ verified Hindi MCQs</strong> organized cleanly by Subject, Section &amp; Chapter — with authentic −0.33 negative marking, detailed explanations, and instant live discussion with other aspirants.
+                  Practice official-pattern bilingual tests (<strong>हिन्दी &amp; English</strong>) across all <strong>{syllabus?.sections?.length ?? 12} core exam subjects</strong> — featuring authentic −0.33 negative marking, live group contests with leaderboard rankings, and a protected aspirant study lounge.
                 </p>
+                <div className="ez-exam-targets">
+                  <span>BPSC Prelims &amp; Mains</span>
+                  <span>Bihar Daroga (SI)</span>
+                  <span>BSSC Inter &amp; Grad</span>
+                  <span>SSC CGL / CHSL</span>
+                  <span>Railway NTPC</span>
+                </div>
                 <div className="ez-hero-ctas">
                   <button type="button" className="ez-btn ez-btn-primary ez-btn-lg" onClick={() => launchDailyChallenge(true)}>
                     <Zap size={17} /> Today&apos;s 20-MCQ
@@ -402,16 +420,16 @@ export default function App() {
 
               <div className="ez-hero-stats-card">
                 <div className="ez-mini-stat">
-                  <Flame size={18} color="#ea580c" />
+                  <Flame size={18} color="#d97706" />
                   <div>
                     <strong>{streakDays} {streakDays === 1 ? 'Day' : 'Days'}</strong>
                     <span>Study Streak</span>
                   </div>
                 </div>
                 <div className="ez-mini-stat">
-                  <Trophy size={18} color="#2563eb" />
+                  <Trophy size={18} color="#1d4ed8" />
                   <div>
-                    <strong>{completedCount} / {syllabus?.totalTests ?? 141}</strong>
+                    <strong>{completedCount} / {syllabus?.totalTests ?? 151}</strong>
                     <span>Tests Completed</span>
                   </div>
                 </div>
@@ -423,10 +441,10 @@ export default function App() {
                   </div>
                 </div>
                 <div className="ez-mini-stat">
-                  <BookOpen size={18} color="#7c3aed" />
+                  <Languages size={18} color="#7c3aed" />
                   <div>
-                    <strong>{(syllabus?.totalQuestions ?? 5250).toLocaleString()}</strong>
-                    <span>Verified MCQs</span>
+                    <strong>हिन्दी / EN</strong>
+                    <span>Bilingual CBT</span>
                   </div>
                 </div>
               </div>
@@ -642,7 +660,7 @@ export default function App() {
                                                 <div className="ez-sub-meta">
                                                   <span><BookOpen size={12} /> {t.questionCount} Questions</span>
                                                   <span><Clock size={12} /> {t.estMinutes} Mins</span>
-                                                  <span>Hindi Medium</span>
+                                                  <span>हिन्दी / EN</span>
                                                 </div>
                                               </div>
                                             </div>

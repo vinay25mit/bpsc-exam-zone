@@ -222,7 +222,7 @@ export function LegalPage({ page, onBack }) {
             <span>No login or personal data required. Your quiz scores, bookmarks, and study streaks stay privately on your device.</span>
           </div>
           <p>
-            <strong>1. Zero Registration:</strong> Practice all 5,250+ Hindi MCQs without creating an account. Test progress is stored strictly in your browser&apos;s localStorage.
+            <strong>1. Zero Registration:</strong> Practice all bilingual CBT mock tests across all 12 subjects without creating an account. Test progress is stored strictly in your browser&apos;s localStorage.
           </p>
           <p>
             <strong>2. Live Study Chat:</strong> Messages sent in the public Aspirant Study Lounge are broadcast in real time to other online students in that room using a chosen display nickname. Never share phone numbers, passwords, or private information in public chat.

@@ -1,0 +1,167 @@
+{
+  "title": "English Grammar, Idioms, Synonyms & One-Word Substitution (SSC / Govt Exams)",
+  "subject": "English & Computer",
+  "chapterNumber": 1,
+  "questions": [
+    {
+      "question": "Choose the correct synonym of the word 'BENEVOLENT':",
+      "options": { "A": "Cruel", "B": "Kind & Generous", "C": "Selfish", "D": "Angry" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "SSC CGL / CHSL High-Frequency Vocabulary",
+      "hindiExplanation": "Benevolent का अर्थ 'दयालु एवं परोपकारी' (Kind & Generous) होता है। इसका विलोम Malevolent है।"
+    },
+    {
+      "question": "Select the correct antonym of 'OPTIMISTIC':",
+      "options": { "A": "Hopeful", "B": "Cheerful", "C": "Pessimistic", "D": "Confident" },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "Antonyms (विलोम शब्द)",
+      "hindiExplanation": "Optimistic (आशावादी) का सटीक विलोम Pessimistic (निराशावादी) होता है।"
+    },
+    {
+      "question": "What is the meaning of the idiom 'Once in a blue moon' ?",
+      "options": { "A": "Very frequently", "B": "Very rarely", "C": "Every night", "D": "Without any reason" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "SSC Idioms & Phrases",
+      "hindiExplanation": "'Once in a blue moon' का अर्थ 'ईद का चाँद होना / बहुत कम या दुर्लभ अवसर पर' (Very rarely) होता है।"
+    },
+    {
+      "question": "Fill in the blank: Neither the teacher nor the students ____ present in the hall yesterday.",
+      "options": { "A": "was", "B": "were", "C": "is", "D": "has been" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Subject-Verb Agreement (Neither...Nor Rule)",
+      "hindiExplanation": "Neither...nor से जुड़े वाक्यों में क्रिया (verb) नजदीकी कर्ता ('the students' — बहुवचन) के अनुसार लगती है, अतः भूतकाल में 'were' सही है।"
+    },
+    {
+      "question": "One-word substitution for 'A person who speaks many languages':",
+      "options": { "A": "Monoglot", "B": "Polyglot", "C": "Philanthropist", "D": "Optimist" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "One-Word Substitution",
+      "hindiExplanation": "अनेक भाषाएँ बोलने वाले व्यक्ति को Polyglot (बहुभाषी) कहा जाता है।"
+    },
+    {
+      "question": "Identify the correctly spelt word:",
+      "options": { "A": "Accomodation", "B": "Acommodation", "C": "Accommodation", "D": "Accommadation" },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "SSC Spelling Test (Double C, Double M)",
+      "hindiExplanation": "शुद्ध वर्तनी 'Accommodation' (दो 'c' और दो 'm') है, जिसका अर्थ आवास/ठहरने का स्थान होता है।"
+    },
+    {
+      "question": "Choose the correct Passive Voice of: 'She writes a letter.'",
+      "options": { "A": "A letter is written by her.", "B": "A letter was written by her.", "C": "A letter is being written by her.", "D": "A letter has been written by her." },
+      "correctAnswer": "A",
+      "imageUrl": "",
+      "tagline": "Active & Passive Voice (Simple Present)",
+      "hindiExplanation": "Simple Present Tense का Passive संरचना: Object + is/am/are + V3 + by + Subject ⇒ A letter is written by her."
+    },
+    {
+      "question": "What does the idiom 'To burn the midnight oil' mean ?",
+      "options": { "A": "To waste money", "B": "To work or study late into the night", "C": "To start a fire", "D": "To sleep early" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Exam Preparation Idiom",
+      "hindiExplanation": "'Burn the midnight oil' का अर्थ है — देर रात तक कठिन परिश्रम या अध्ययन करना।"
+    },
+    {
+      "question": "Fill in the blank with the right preposition: He has been living in Patna ____ 2018.",
+      "options": { "A": "for", "B": "since", "C": "from", "D": "by" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Since vs For (Point of Time)",
+      "hindiExplanation": "निश्चित समय बिंदु (2018, Monday, morning) के लिए 'since' तथा अवधि (5 years, 2 hours) के लिए 'for' का प्रयोग होता है।"
+    },
+    {
+      "question": "One-word substitution for 'A life history written by oneself':",
+      "options": { "A": "Biography", "B": "Autobiography", "C": "Calligraphy", "D": "Cartography" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "One-Word Substitution",
+      "hindiExplanation": "स्वयं लिखी गई जीवन कथा = Autobiography (आत्मकथा), जबकि दूसरे द्वारा लिखी गई = Biography (जीवनी)।"
+    },
+    {
+      "question": "Choose the synonym of 'METICULOUS':",
+      "options": { "A": "Careless", "B": "Very careful and thorough", "C": "Hasty", "D": "Lazy" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "SSC CGL Vocabulary",
+      "hindiExplanation": "Meticulous का अर्थ 'अत्यंत सावधानीपूर्वक और सूक्ष्म विवरण पर ध्यान देने वाला' होता है।"
+    },
+    {
+      "question": "Fill in the blank: If I ____ a bird, I would fly to the Himalayas.",
+      "options": { "A": "am", "B": "was", "C": "were", "D": "will be" },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "Conditional Sentences (Imaginary Condition)",
+      "hindiExplanation": "काल्पनिक स्थिति (Second Conditional) में सभी कर्ताओं (I, he, she) के साथ 'were' का प्रयोग होता है।"
+    },
+    {
+      "question": "Choose the correct Indirect Speech: He said, 'I am busy now.'",
+      "options": { "A": "He said that he is busy now.", "B": "He said that he was busy then.", "C": "He told that I was busy then.", "D": "He said he has been busy then." },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Direct & Indirect Narration",
+      "hindiExplanation": "Reporting verb past ('said') होने पर 'am' → 'was' तथा 'now' → 'then' में बदल जाता है।"
+    },
+    {
+      "question": "Meaning of the idiom 'A piece of cake':",
+      "options": { "A": "A difficult task", "B": "A very easy task", "C": "A sweet dish", "D": "A small share" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Common English Idiom",
+      "hindiExplanation": "'A piece of cake' का अर्थ होता है — अत्यंत सरल या आसान कार्य।"
+    },
+    {
+      "question": "Fill in the blank: He is senior ____ me by three years.",
+      "options": { "A": "than", "B": "to", "C": "from", "D": "over" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Latin Adjectives Rule (Senior/Junior/Prefer + to)",
+      "hindiExplanation": "Senior, junior, superior, inferior, prior और prefer के साथ 'than' नहीं बल्कि सदैव 'to' का प्रयोग होता है।"
+    },
+    {
+      "question": "One-word substitution for 'One who loves mankind':",
+      "options": { "A": "Misanthrope", "B": "Philanthropist", "C": "Egoist", "D": "Atheist" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Root Word: Phil (Love) + Anthrop (Mankind)",
+      "hindiExplanation": "मानवता से प्रेम करने वाला = Philanthropist (परोपकारी); मानवता से घृणा करने वाला = Misanthrope।"
+    },
+    {
+      "question": "Select the antonym of 'EPHEMERAL' (short-lived):",
+      "options": { "A": "Temporary", "B": "Brief", "C": "Permanent", "D": "Fragile" },
+      "correctAnswer": "C",
+      "imageUrl": "",
+      "tagline": "High-Yield Antonym",
+      "hindiExplanation": "Ephemeral का अर्थ 'क्षणभंगुर/अल्पकालिक' होता है, अतः इसका विलोम Permanent (स्थायी) होगा।"
+    },
+    {
+      "question": "Spot the correct article: She is ____ honest officer.",
+      "options": { "A": "a", "B": "an", "C": "the", "D": "no article" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Articles (Vowel Sound Rule)",
+      "hindiExplanation": "'honest' में 'h' अनुच्चारित (silent) होता है और उच्चारण स्वर ध्वनि ('ऑनेस्ट') से शुरू होता है, अतः 'an' लगेगा।"
+    },
+    {
+      "question": "What does 'Break the ice' mean ?",
+      "options": { "A": "To end a friendship", "B": "To initiate conversation in a tense or shy situation", "C": "To feel very cold", "D": "To solve a math problem" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Idioms & Phrases",
+      "hindiExplanation": "'Break the ice' का अर्थ है — चुप्पी तोड़ना या पहली बार सहज बातचीत शुरू करना।"
+    },
+    {
+      "question": "Choose the correctly spelt word:",
+      "options": { "A": "Bureacracy", "B": "Bureaucracy", "C": "Beurocracy", "D": "Burocracy" },
+      "correctAnswer": "B",
+      "imageUrl": "",
+      "tagline": "Civil Services Essential Spelling",
+      "hindiExplanation": "शुद्ध वर्तनी 'Bureaucracy' (नौकरशाही) है।"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   name: 'BPSC & SSC Exam Zone',
   shortName: 'Exam Zone',
-  tagline: '5,250+ Chapter-Wise Hindi Mock Tests · Realistic CBT Interface & Live Aspirant Chat',
+  tagline: 'Official-Pattern Bilingual CBT Mock Tests · All 12 Subjects, Live Group Contests & Study Lounge',
   contactEmail: 'contact@bpscexamzone.example',
   youtube: {
     handle: '@BPSC_SSC_Govt_Exam_Zone',
@@ -29,18 +29,18 @@ export const SITE_CONFIG = {
     adsenseClientId: '',
     upiId: 'bpscexamzone@upi',
     pdfPack: {
-      title: 'Complete 5,250+ Hindi MCQ Master Revision PDF Pack (2026 Edition)',
+      title: 'Complete BPSC & SSC Master Revision PDF Bundle (2026 Edition)',
       badge: 'Student Favorite · Instant Access',
       price: '₹99',
       originalPrice: '₹299',
       highlights: [
-        'All 11 Months 2026 Current Affairs (2,200 MCQs with Hindi Explanations)',
-        'Complete Subject & Chapter-Wise General Studies Bank (3,050 High-Yield MCQs)',
-        'Bihar Special, Indian Polity, History, Geography, Science & Economy',
+        'Complete 2026 Monthly Current Affairs Revision Notes & MCQs with Explanations',
+        'All Core General Studies, Bihar Special, Maths, Reasoning & Hindi Grammar Chapters',
+        'History, Polity, Geography, Science, Economy, Environment & Computer Awareness',
         'Print-ready A4 PDFs · Clean Mobile & Tablet Revision Format',
       ],
       cosmofeedUrl: 'https://cosmofeed.com/',
-      upiNote: 'BPSC-SSC-5250-PDF-Pack',
+      upiNote: 'BPSC-SSC-Master-PDF-Pack',
     },
     affiliates: [
       {
