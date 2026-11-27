@@ -48,11 +48,12 @@ export async function loadQuestionSet(setMeta) {
   return normalized;
 }
 
-// Mulberry32 deterministic PRNG for Daily Challenge seed
-function createRng(seedStr) {
+// Mulberry32 deterministic PRNG so all participants in Daily Challenge or Live Group Test get identical questions & order
+export function createRng(seedStr) {
+  const s = String(seedStr || 'bpsc-seed');
   let h = 2166136261 >>> 0;
-  for (let i = 0; i < seedStr.length; i += 1) {
-    h ^= seedStr.charCodeAt(i);
+  for (let i = 0; i < s.length; i += 1) {
+    h ^= s.charCodeAt(i);
     h = Math.imul(h, 16777619);
   }
   let a = h >>> 0;
@@ -75,7 +76,37 @@ export function shuffleWithRng(arr, rng = Math.random) {
 }
 
 /**
- * Generates a balanced 20-MCQ Challenge pulling across Current Affairs, Lucent GK/GS, and BPSC Chapters.
+ * Deterministically builds the EXACT same question list for every player in a Live Group Test room,
+ * using only the shared `setIds`, `seed`, and `count` (zero heavy question payloads sent over MQTT!).
+ */
+export async function buildDeterministicGroupSet(manifest, { setIds = [], seed = 'live-1', count = 15, title = 'Live Group Test' } = {}) {
+  if (!manifest?.sets?.length) throw new Error('Question bank not ready');
+  const rng = createRng(seed);
+  const byId = new Map(manifest.sets.map((s) => [s.id, s]));
+
+  let selectedMetas = (Array.isArray(setIds) ? setIds : [])
+    .map((id) => byId.get(id))
+    .filter(Boolean);
+
+  if (selectedMetas.length === 0) {
+    selectedMetas = shuffleWithRng(manifest.sets, rng).slice(0, 6);
+  }
+
+  const loaded = await Promise.all(selectedMetas.map((meta) => loadQuestionSet(meta)));
+  const pool = loaded.flatMap((d) => d.questions || []);
+  const safeCount = Math.max(5, Math.min(Number(count) || 15, pool.length));
+  const questions = shuffleWithRng(pool, rng).slice(0, safeCount);
+
+  return {
+    id: `group-${seed}`,
+    title,
+    questionCount: questions.length,
+    questions,
+  };
+}
+
+/**
+ * Generates a balanced 20-MCQ Challenge pulling across Current Affairs, General Studies, and Chapters.
  * When `useDailySeed` is true, every student gets the exact same "Daily 20 Challenge" for today's date.
  */
 export async function buildDailyChallengeSet(manifest, { useDailySeed = true, count = 20 } = {}) {
@@ -88,7 +119,6 @@ export async function buildDailyChallengeSet(manifest, { useDailySeed = true, co
     chapters: manifest.sets.filter((s) => s.category === 'chapters'),
   };
 
-  // Pick 2 CA sets, 3 Lucent sets, 2 Chapter sets -> lazy fetch only 7 small JSONs
   const chosenSets = [
     ...shuffleWithRng(byCategory['current-affairs'], rng).slice(0, 2),
     ...shuffleWithRng(byCategory.lucent, rng).slice(0, 3),
@@ -97,12 +127,11 @@ export async function buildDailyChallengeSet(manifest, { useDailySeed = true, co
 
   const loaded = await Promise.all(chosenSets.map((meta) => loadQuestionSet(meta)));
 
-  // Take balanced slices: 7 CA + 7 Lucent + 6 Chapters = 20 questions
   const caPool = shuffleWithRng(
     loaded.filter((d) => d.meta.category === 'current-affairs').flatMap((d) => d.questions),
     rng,
   ).slice(0, 7);
-  const lucentPool = shuffleWithRng(
+  const gsPool = shuffleWithRng(
     loaded.filter((d) => d.meta.category === 'lucent').flatMap((d) => d.questions),
     rng,
   ).slice(0, 7);
@@ -111,7 +140,7 @@ export async function buildDailyChallengeSet(manifest, { useDailySeed = true, co
     rng,
   ).slice(0, 6);
 
-  const combined = shuffleWithRng([...caPool, ...lucentPool, ...chapterPool], rng).slice(0, count);
+  const combined = shuffleWithRng([...caPool, ...gsPool, ...chapterPool], rng).slice(0, count);
 
   return {
     id: useDailySeed ? `daily-challenge-${todayKey}` : `random-challenge-${Date.now()}`,

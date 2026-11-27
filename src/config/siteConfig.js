@@ -19,8 +19,10 @@ export const SITE_CONFIG = {
     // 100% Free public MQTT over Secure WebSocket (WSS) — zero cost, zero backend required
     brokers: [
       'wss://broker.emqx.io:8084/mqtt',
+      'wss://broker.hivemq.com:8884/mqtt',
     ],
     topicPrefix: 'bpscexamzone_live_chat_v2',
+    battleTopicPrefix: 'bpscexamzone_live_group_v1',
   },
   monetization: {
     showAdPlaceholders: false,

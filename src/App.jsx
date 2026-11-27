@@ -25,6 +25,7 @@ import {
   Sun,
   TrendingUp,
   Trophy,
+  Users,
   X,
   Zap,
 } from 'lucide-react';
@@ -43,6 +44,7 @@ import {
 } from './utils/storage';
 import MockTestEngine from './components/MockTestEngine';
 import LiveAspirantChat from './components/LiveAspirantChat';
+import LiveGroupBattle from './components/LiveGroupBattle';
 import {
   AffiliateBooksSection,
   LegalPage,
@@ -61,7 +63,12 @@ const SECTION_ICONS = {
 };
 
 function parseHashRoute() {
+  const params = new URLSearchParams(window.location.search || '');
+  const joinParam = (params.get('join') || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
   const hash = window.location.hash || '';
+  if (hash.startsWith('#live/')) return { view: 'live', id: decodeURIComponent(hash.slice('#live/'.length)) };
+  if (hash === '#live') return { view: 'live', id: joinParam };
+  if (!hash && joinParam) return { view: 'live', id: joinParam };
   if (hash.startsWith('#test/')) return { view: 'test', id: decodeURIComponent(hash.slice('#test/'.length)) };
   if (hash === '#daily') return { view: 'daily', id: 'daily-20-challenge' };
   if (hash === '#chat') return { view: 'chat', id: 'live-chat' };
@@ -164,6 +171,8 @@ export default function App() {
   useEffect(() => {
     if ((route.view === 'test' || route.view === 'daily') && activeDataset) {
       document.title = `${activeDataset.title} | ${SITE_CONFIG.name}`;
+    } else if (route.view === 'live') {
+      document.title = `Live Group Mock Test & Leaderboard | ${SITE_CONFIG.name}`;
     } else if (route.view === 'chat') {
       document.title = `Live Aspirant Study Chat | ${SITE_CONFIG.name}`;
     } else {
@@ -174,8 +183,17 @@ export default function App() {
   const openHome = () => {
     setActiveDataset(null);
     setLoadError('');
+    if (window.location.search) {
+      window.history.replaceState({}, '', window.location.pathname);
+    }
     window.location.hash = '';
     setRoute({ view: 'home', id: '' });
+  };
+
+  const openLiveGroup = () => {
+    trackToolOpen('live-group-battle', 'Live Group Mock Test');
+    window.location.hash = '#live';
+    setRoute({ view: 'live', id: '' });
   };
 
   const openTest = (testMeta) => {
@@ -273,6 +291,10 @@ export default function App() {
             <button type="button" className={`ez-nav-link${route.view === 'home' ? ' active' : ''}`} onClick={openHome}>
               Test Series
             </button>
+            <button type="button" className={`ez-nav-link${route.view === 'live' ? ' active' : ''}`} onClick={openLiveGroup}>
+              <Trophy size={14} color="#d97706" />
+              Live Group Test
+            </button>
             <button type="button" className={`ez-nav-link${route.view === 'daily' ? ' active' : ''}`} onClick={() => launchDailyChallenge(true)}>
               Daily 20-MCQ
             </button>
@@ -282,7 +304,7 @@ export default function App() {
               onClick={() => { window.location.hash = '#chat'; }}
             >
               <span className="ez-pulse-dot" />
-              Live Study Chat ({onlineChatCount})
+              Live Chat ({onlineChatCount})
             </button>
           </nav>
 
@@ -310,7 +332,14 @@ export default function App() {
       </header>
 
       <main className="ez-container">
-        {route.view === 'chat' ? (
+        {route.view === 'live' ? (
+          <LiveGroupBattle
+            manifest={manifest}
+            syllabus={syllabus}
+            initialRoomCode={route.id}
+            onBack={openHome}
+          />
+        ) : route.view === 'chat' ? (
           <LiveAspirantChat
             mode="page"
             isOpen
@@ -360,10 +389,13 @@ export default function App() {
                 </p>
                 <div className="ez-hero-ctas">
                   <button type="button" className="ez-btn ez-btn-primary ez-btn-lg" onClick={() => launchDailyChallenge(true)}>
-                    <Zap size={17} /> Today&apos;s 20-MCQ Challenge
+                    <Zap size={17} /> Today&apos;s 20-MCQ
+                  </button>
+                  <button type="button" className="ez-btn ez-btn-emerald ez-btn-lg" onClick={openLiveGroup}>
+                    <Users size={17} /> Live Group Test
                   </button>
                   <button type="button" className="ez-btn ez-btn-outline ez-btn-lg" onClick={() => setChatDrawerOpen(true)}>
-                    <MessageCircle size={17} color="#059669" /> Live Aspirant Chat ({onlineChatCount} Online)
+                    <MessageCircle size={17} color="#059669" /> Live Chat ({onlineChatCount})
                   </button>
                 </div>
               </div>
@@ -682,6 +714,33 @@ export default function App() {
           />
         </>
       )}
+
+      {/* MOBILE STICKY BOTTOM TAB BAR (Native App-Like Navigation on Phones) */}
+      <nav className="ez-mobile-tabbar no-print" aria-label="Mobile Navigation">
+        <button type="button" className={route.view === 'home' ? 'active' : ''} onClick={openHome}>
+          <BookOpen size={19} />
+          <span>Tests</span>
+        </button>
+        <button type="button" className={route.view === 'live' ? 'active' : ''} onClick={openLiveGroup}>
+          <Users size={19} />
+          <span>Live Room</span>
+        </button>
+        <button type="button" className={route.view === 'daily' ? 'active' : ''} onClick={() => launchDailyChallenge(true)}>
+          <Zap size={19} />
+          <span>Daily 20</span>
+        </button>
+        <button
+          type="button"
+          className={route.view === 'chat' ? 'active' : ''}
+          onClick={() => { window.location.hash = '#chat'; }}
+        >
+          <span className="ez-mob-chat-icon">
+            <MessageCircle size={19} />
+            <span className="ez-mob-online-dot" />
+          </span>
+          <span>Chat ({onlineChatCount})</span>
+        </button>
+      </nav>
 
       {/* CLEAN PROFESSIONAL FOOTER */}
       <footer className="ez-footer no-print">

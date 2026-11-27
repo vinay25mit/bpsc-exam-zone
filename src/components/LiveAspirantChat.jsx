@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import mqtt from 'mqtt';
 import {
+  AlertTriangle,
+  Ban,
   Check,
   Edit3,
   Hash,
   MessageCircle,
   Send,
+  ShieldAlert,
   ShieldCheck,
   Users,
   Wifi,
@@ -13,6 +16,15 @@ import {
   X,
 } from 'lucide-react';
 import { SITE_CONFIG } from '../config/siteConfig';
+import {
+  createPeerFloodGuard,
+  loadBlockedUsers,
+  sanitizeDisplayName,
+  sanitizeIncomingChatMessage,
+  saveBlockedUsers,
+  stripUnsafeChars,
+  validateOutgoingMessage,
+} from '../utils/chatSecurity';
 
 export const CHAT_ROOMS = [
   { id: 'general', name: 'General Lounge', hindi: 'सामान्य चर्चा', desc: 'Discuss BPSC, SSC, Railway & daily prep with live aspirants' },
@@ -28,7 +40,9 @@ const AVATAR_COLORS = ['#2563eb', '#059669', '#d97706', '#7c3aed', '#dc2626', '#
 function loadChatProfile() {
   try {
     const saved = JSON.parse(localStorage.getItem('bez_chat_profile_v1') || 'null');
-    if (saved && saved.id && saved.name) return saved;
+    if (saved && saved.id && saved.name) {
+      return { ...saved, name: sanitizeDisplayName(saved.name, 'Aspirant') };
+    }
   } catch {
     // ignore
   }
@@ -64,13 +78,11 @@ function saveCachedMessages(roomId, list) {
   }
 }
 
-function cleanUserText(str) {
-  return String(str || '').replace(/\s+/g, ' ').trim().slice(0, 600);
-}
-
 /**
- * 100% Free Real-Time Multi-Room Live Aspirant Chat
- * Powered by Secure WebSocket MQTT (wss://broker.emqx.io:8084/mqtt) — zero backend, zero server cost!
+ * 100% Free Real-Time Multi-Room Live Aspirant Chat with Client-Side Security Shield
+ * - XSS/BiDi sanitization, link & phishing blocker, phone/UPI/Aadhaar PII shield
+ * - Hindi + English profanity filter, rate limiting + slow-mode cooldown
+ * - Incoming peer flood guard + per-user Mute/Block controls
  */
 export default function LiveAspirantChat({
   mode = 'drawer', // 'drawer' | 'page'
@@ -86,28 +98,61 @@ export default function LiveAspirantChat({
   const [examDraft, setExamDraft] = useState(profile.exam);
 
   const [roomId, setRoomId] = useState('general');
-  const [connStatus, setConnStatus] = useState('connecting'); // 'connecting' | 'connected' | 'reconnecting'
+  const [connStatus, setConnStatus] = useState('connecting');
   const [messagesByRoom, setMessagesByRoom] = useState(() => {
     const init = {};
     for (const r of CHAT_ROOMS) init[r.id] = loadCachedMessages(r.id);
     return init;
   });
-  const [onlinePeers, setOnlinePeers] = useState({}); // { [peerId]: { name, exam, roomId, lastSeen } }
-  const [typingPeers, setTypingPeers] = useState({}); // { [peerId]: { name, roomId, until } }
+  const [onlinePeers, setOnlinePeers] = useState({});
+  const [typingPeers, setTypingPeers] = useState({});
   const [inputText, setInputText] = useState('');
-  const [lastSentAt, setLastSentAt] = useState(0);
+
+  // Security states
+  const [blockedUsers, setBlockedUsers] = useState(loadBlockedUsers);
+  const [showBlockedPanel, setShowBlockedPanel] = useState(false);
+  const [securityNotice, setSecurityNotice] = useState('');
+  const [slowModeUntil, setSlowModeUntil] = useState(0);
+  const [slowModeLeft, setSlowModeLeft] = useState(0);
 
   const clientRef = useRef(null);
   const roomRef = useRef(roomId);
   const profileRef = useRef(profile);
+  const blockedIdsRef = useRef(new Set(blockedUsers.map((b) => b.id)));
   const messagesEndRef = useRef(null);
   const lastTypingEmitRef = useRef(0);
+  const sentHistoryRef = useRef([]); // [{ text, ts }]
+  const floodGuardRef = useRef(createPeerFloodGuard({ maxMsgs: 6, windowMs: 6000, muteMs: 30000 }));
 
   roomRef.current = roomId;
   profileRef.current = profile;
+  blockedIdsRef.current = new Set(blockedUsers.map((b) => b.id));
 
   const prefix = SITE_CONFIG.chat?.topicPrefix || 'bpscexamzone_live_chat_v2';
   const brokerUrl = SITE_CONFIG.chat?.brokers?.[0] || 'wss://broker.emqx.io:8084/mqtt';
+
+  // Slow-mode countdown ticker
+  useEffect(() => {
+    if (!slowModeUntil) {
+      setSlowModeLeft(0);
+      return undefined;
+    }
+    const tick = () => {
+      const rem = Math.max(0, Math.ceil((slowModeUntil - Date.now()) / 1000));
+      setSlowModeLeft(rem);
+      if (rem <= 0) setSlowModeUntil(0);
+    };
+    tick();
+    const id = window.setInterval(tick, 500);
+    return () => window.clearInterval(id);
+  }, [slowModeUntil]);
+
+  // Auto-clear transient security notices
+  useEffect(() => {
+    if (!securityNotice) return undefined;
+    const t = window.setTimeout(() => setSecurityNotice(''), 5500);
+    return () => window.clearTimeout(t);
+  }, [securityNotice]);
 
   // Connect once to free Secure WebSocket MQTT broker
   useEffect(() => {
@@ -127,8 +172,8 @@ export default function LiveAspirantChat({
         `${prefix}/presence`,
         JSON.stringify({
           id: p.id,
-          name: p.name,
-          exam: p.exam,
+          name: sanitizeDisplayName(p.name, 'Aspirant'),
+          exam: stripUnsafeChars(p.exam).slice(0, 24),
           roomId: roomRef.current,
           leaving,
           ts: Date.now(),
@@ -150,25 +195,49 @@ export default function LiveAspirantChat({
     client.on('error', () => setConnStatus('reconnecting'));
 
     client.on('message', (topic, rawPayload) => {
+      if (topic.startsWith(`${prefix}/room/`)) {
+        const rId = topic.slice(`${prefix}/room/`.length);
+        if (!CHAT_ROOMS.some((r) => r.id === rId)) return;
+
+        const cleanMsg = sanitizeIncomingChatMessage(rawPayload);
+        if (!cleanMsg) return;
+        if (blockedIdsRef.current.has(cleanMsg.senderId)) return;
+        if (cleanMsg.senderId !== profileRef.current.id && !floodGuardRef.current(cleanMsg.senderId)) {
+          return;
+        }
+
+        setMessagesByRoom((prev) => {
+          const existing = prev[rId] || [];
+          if (existing.some((m) => m.id === cleanMsg.id)) return prev;
+          const updated = [...existing, cleanMsg].slice(-80);
+          saveCachedMessages(rId, updated);
+          return { ...prev, [rId]: updated };
+        });
+        return;
+      }
+
       let data;
       try {
-        data = JSON.parse(rawPayload.toString());
+        const rawStr = rawPayload.toString();
+        if (rawStr.length > 1024) return;
+        data = JSON.parse(rawStr);
       } catch {
         return;
       }
 
       if (topic === `${prefix}/presence`) {
-        if (!data?.id) return;
+        const pid = String(data?.id || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
+        if (!pid) return;
         setOnlinePeers((prev) => {
           const next = { ...prev };
           if (data.leaving) {
-            delete next[data.id];
+            delete next[pid];
           } else {
-            next[data.id] = {
-              id: data.id,
-              name: String(data.name || 'Aspirant').slice(0, 28),
-              exam: String(data.exam || 'BPSC').slice(0, 24),
-              roomId: data.roomId || 'general',
+            next[pid] = {
+              id: pid,
+              name: sanitizeDisplayName(data.name, 'Aspirant'),
+              exam: stripUnsafeChars(data.exam || 'BPSC').slice(0, 24),
+              roomId: CHAT_ROOMS.some((r) => r.id === data.roomId) ? data.roomId : 'general',
               lastSeen: Date.now(),
             };
           }
@@ -178,28 +247,16 @@ export default function LiveAspirantChat({
       }
 
       if (topic === `${prefix}/typing`) {
-        if (!data?.id || data.id === profileRef.current.id) return;
+        const pid = String(data?.id || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
+        if (!pid || pid === profileRef.current.id || blockedIdsRef.current.has(pid)) return;
         setTypingPeers((prev) => ({
           ...prev,
-          [data.id]: {
-            name: String(data.name || 'Aspirant').slice(0, 28),
-            roomId: data.roomId || 'general',
+          [pid]: {
+            name: sanitizeDisplayName(data.name, 'Aspirant'),
+            roomId: CHAT_ROOMS.some((r) => r.id === data.roomId) ? data.roomId : 'general',
             until: Date.now() + 3500,
           },
         }));
-        return;
-      }
-
-      if (topic.startsWith(`${prefix}/room/`)) {
-        const rId = topic.slice(`${prefix}/room/`.length);
-        if (!data?.id || !data?.text) return;
-        setMessagesByRoom((prev) => {
-          const existing = prev[rId] || [];
-          if (existing.some((m) => m.id === data.id)) return prev;
-          const updated = [...existing, data].slice(-80);
-          saveCachedMessages(rId, updated);
-          return { ...prev, [rId]: updated };
-        });
       }
     });
 
@@ -233,7 +290,6 @@ export default function LiveAspirantChat({
     };
   }, [brokerUrl, prefix]);
 
-  // Re-broadcast presence when switching rooms
   useEffect(() => {
     const client = clientRef.current;
     if (client?.connected) {
@@ -252,13 +308,12 @@ export default function LiveAspirantChat({
     }
   }, [roomId, profile, prefix]);
 
-  // Pre-fill when user clicks "Ask in Live Chat" from a Mock Test question
   useEffect(() => {
     if (!pendingQuestionShare) return;
     if (pendingQuestionShare.roomId && CHAT_ROOMS.some((r) => r.id === pendingQuestionShare.roomId)) {
       setRoomId(pendingQuestionShare.roomId);
     }
-    setInputText(pendingQuestionShare.text || '');
+    setInputText(String(pendingQuestionShare.text || '').slice(0, 400));
     if (onClearPendingShare) onClearPendingShare();
   }, [pendingQuestionShare, onClearPendingShare]);
 
@@ -272,7 +327,11 @@ export default function LiveAspirantChat({
     if (onOnlineCountChange) onOnlineCountChange(totalOnline);
   }, [totalOnline, onOnlineCountChange]);
 
-  const activeMessages = messagesByRoom[roomId] || [];
+  const blockedIdSet = useMemo(() => new Set(blockedUsers.map((b) => b.id)), [blockedUsers]);
+  const activeMessages = useMemo(
+    () => (messagesByRoom[roomId] || []).filter((m) => !blockedIdSet.has(m.senderId)),
+    [messagesByRoom, roomId, blockedIdSet],
+  );
   const activeRoom = CHAT_ROOMS.find((r) => r.id === roomId) || CHAT_ROOMS[0];
   const activeTypers = Object.values(typingPeers).filter((t) => t.roomId === roomId && t.until > Date.now());
 
@@ -282,23 +341,64 @@ export default function LiveAspirantChat({
     }
   }, [activeMessages.length, isOpen, mode, roomId]);
 
+  const blockSender = (senderId, senderName) => {
+    if (!senderId || senderId === profile.id) return;
+    setBlockedUsers((prev) => {
+      if (prev.some((b) => b.id === senderId)) return prev;
+      const next = [...prev, { id: senderId, name: senderName || 'Aspirant', blockedAt: Date.now() }];
+      saveBlockedUsers(next);
+      return next;
+    });
+    setSecurityNotice(`Muted & blocked ${senderName || 'user'}. Their messages are hidden.`);
+  };
+
+  const unblockSender = (senderId) => {
+    setBlockedUsers((prev) => {
+      const next = prev.filter((b) => b.id !== senderId);
+      saveBlockedUsers(next);
+      return next;
+    });
+  };
+
   const publishMessage = (customText = null) => {
-    const text = cleanUserText(customText ?? inputText);
-    if (!text) return;
     const now = Date.now();
-    if (now - lastSentAt < 650) return; // gentle anti-spam cooldown
+    if (slowModeUntil > now) {
+      setSecurityNotice(`Slow-mode active — please wait ${Math.ceil((slowModeUntil - now) / 1000)}s before sending.`);
+      return;
+    }
+
+    // Outgoing rate limiter: min 1.8s gap & max 5 messages per 20s
+    const recent = sentHistoryRef.current.filter((item) => now - item.ts < 20_000);
+    sentHistoryRef.current = recent;
+
+    if (recent.length > 0 && now - recent[recent.length - 1].ts < 1800) {
+      setSecurityNotice('Please wait 2 seconds between messages.');
+      return;
+    }
+    if (recent.length >= 5) {
+      setSlowModeUntil(now + 15_000);
+      setSecurityNotice('Anti-spam slow-mode triggered (15s cooldown).');
+      return;
+    }
+
+    const validation = validateOutgoingMessage(customText ?? inputText, recent);
+    if (!validation.ok) {
+      setSecurityNotice(validation.reason);
+      return;
+    }
 
     const msg = {
       id: `${profile.id}_${now}_${Math.random().toString(36).slice(2, 5)}`,
       senderId: profile.id,
-      senderName: profile.name,
+      senderName: sanitizeDisplayName(profile.name, 'Aspirant'),
       senderExam: profile.exam,
       senderColor: profile.color,
-      text,
+      text: validation.text,
       ts: now,
     };
 
-    // Optimistic local echo
+    sentHistoryRef.current = [...recent, { text: validation.text, ts: now }];
+
     setMessagesByRoom((prev) => {
       const updated = [...(prev[roomId] || []), msg].slice(-80);
       saveCachedMessages(roomId, updated);
@@ -308,14 +408,14 @@ export default function LiveAspirantChat({
     if (clientRef.current?.connected) {
       clientRef.current.publish(`${prefix}/room/${roomId}`, JSON.stringify(msg), { qos: 0 });
     }
-    setLastSentAt(now);
+    setSecurityNotice('');
     if (customText === null) setInputText('');
   };
 
   const handleInputChange = (val) => {
     setInputText(val);
     const now = Date.now();
-    if (clientRef.current?.connected && val.trim() && now - lastTypingEmitRef.current > 2200) {
+    if (clientRef.current?.connected && val.trim() && now - lastTypingEmitRef.current > 2500) {
       lastTypingEmitRef.current = now;
       clientRef.current.publish(
         `${prefix}/typing`,
@@ -327,7 +427,7 @@ export default function LiveAspirantChat({
 
   const saveProfileChanges = (e) => {
     e.preventDefault();
-    const cleanName = nameDraft.trim().slice(0, 24) || profile.name;
+    const cleanName = sanitizeDisplayName(nameDraft, profile.name);
     const updated = { ...profile, name: cleanName, exam: examDraft };
     setProfile(updated);
     localStorage.setItem('bez_chat_profile_v1', JSON.stringify(updated));
@@ -345,22 +445,32 @@ export default function LiveAspirantChat({
             <span className="ez-pulse-dot" />
             {totalOnline} Online
           </span>
-          <div>
+          <div style={{ minWidth: 0 }}>
             <strong>Aspirant Live Study Chat</strong>
             <div className="ez-chat-conn">
               {connStatus === 'connected' ? (
                 <>
-                  <Wifi size={12} color="#10b981" /> Connected · Instant Real-Time (100% Free)
+                  <Wifi size={12} color="#10b981" /> Live · Protected Chat
                 </>
               ) : (
                 <>
-                  <WifiOff size={12} color="#f59e0b" /> Connecting to live room…
+                  <WifiOff size={12} color="#f59e0b" /> Connecting…
                 </>
               )}
             </div>
           </div>
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+        <div className="ez-chat-head-actions">
+          {blockedUsers.length > 0 && (
+            <button
+              type="button"
+              className="ez-btn ez-btn-outline ez-btn-sm"
+              onClick={() => setShowBlockedPanel((v) => !v)}
+              title="Manage muted/blocked users"
+            >
+              <Ban size={12} color="#dc2626" /> {blockedUsers.length}
+            </button>
+          )}
           <button
             type="button"
             className="ez-btn ez-btn-outline ez-btn-sm"
@@ -371,7 +481,7 @@ export default function LiveAspirantChat({
             }}
             title="Change your chat name & target exam"
           >
-            <Edit3 size={13} /> {profile.name}
+            <Edit3 size={12} /> <span className="ez-truncate-name">{profile.name}</span>
           </button>
           {mode === 'drawer' && onClose && (
             <button type="button" className="ez-icon-btn" onClick={onClose} aria-label="Close live chat">
@@ -401,6 +511,23 @@ export default function LiveAspirantChat({
         </form>
       )}
 
+      {/* Blocked Users Manager */}
+      {showBlockedPanel && blockedUsers.length > 0 && (
+        <div className="ez-chat-blocked-bar">
+          <strong>Muted / Blocked Users:</strong>
+          <div className="ez-blocked-chips">
+            {blockedUsers.map((b) => (
+              <span key={b.id} className="ez-blocked-chip">
+                {b.name}
+                <button type="button" onClick={() => unblockSender(b.id)} aria-label={`Unblock ${b.name}`}>
+                  <X size={12} />
+                </button>
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* Room Switcher */}
       <div className="ez-chat-rooms" role="tablist" aria-label="Study Chat Rooms">
         {CHAT_ROOMS.map((r) => {
@@ -422,12 +549,20 @@ export default function LiveAspirantChat({
         })}
       </div>
 
-      {/* Active Room Info Strip */}
+      {/* Active Room + Security Shield Strip */}
       <div className="ez-chat-room-meta">
         <span>
           <strong>{activeRoom.name}</strong> ({activeRoom.hindi}) — {activeRoom.desc}
         </span>
       </div>
+
+      {/* Security Alert Banner (when spam/link/PII/rate-limit triggers) */}
+      {securityNotice && (
+        <div className="ez-chat-sec-alert" role="alert">
+          <ShieldAlert size={14} />
+          <span>{securityNotice}</span>
+        </div>
+      )}
 
       {/* Messages Feed */}
       <div className="ez-chat-messages">
@@ -435,7 +570,7 @@ export default function LiveAspirantChat({
           <div className="ez-chat-empty">
             <MessageCircle size={32} color="#64748b" />
             <strong>Welcome to {activeRoom.name}!</strong>
-            <p>Say hi, ask a doubt on any BPSC/SSC question, or share a study tip with other live aspirants.</p>
+            <p>Ask doubts on any BPSC/SSC question or discuss preparation strategy safely with live aspirants.</p>
             <div className="ez-quick-prompts">
               {[
                 'नमस्ते दोस्तों! आज कौन सा विषय पढ़ रहे हैं?',
@@ -464,6 +599,17 @@ export default function LiveAspirantChat({
                     <strong>{isMine ? 'You' : m.senderName}</strong>
                     {m.senderExam && <span className="ez-msg-exam">{m.senderExam}</span>}
                     <span>{timeStr}</span>
+                    {!isMine && (
+                      <button
+                        type="button"
+                        className="ez-msg-block-btn"
+                        onClick={() => blockSender(m.senderId, m.senderName)}
+                        title={`Mute & block ${m.senderName}`}
+                        aria-label={`Mute ${m.senderName}`}
+                      >
+                        <Ban size={11} />
+                      </button>
+                    )}
                   </div>
                   <div className="ez-msg-text">{m.text}</div>
                 </div>
@@ -493,28 +639,31 @@ export default function LiveAspirantChat({
           type="text"
           value={inputText}
           onChange={(e) => handleInputChange(e.target.value)}
-          placeholder={`Message #${activeRoom.name} (Hindi or English)…`}
-          maxLength={600}
+          placeholder={slowModeLeft > 0 ? `Slow-mode: wait ${slowModeLeft}s…` : `Message #${activeRoom.name}…`}
+          maxLength={420}
+          disabled={slowModeLeft > 0}
         />
-        <button type="submit" className="ez-btn ez-btn-primary" disabled={!inputText.trim()}>
-          <Send size={15} /> Send
+        <button type="submit" className="ez-btn ez-btn-primary" disabled={!inputText.trim() || slowModeLeft > 0}>
+          <Send size={15} /> {slowModeLeft > 0 ? `${slowModeLeft}s` : 'Send'}
         </button>
       </form>
 
       <div className="ez-chat-footnote">
-        <ShieldCheck size={13} />
-        <span>100% Free Real-Time Public Study Chat · No Login Needed · Be respectful &amp; do not share personal numbers.</span>
+        <ShieldCheck size={13} color="#059669" />
+        <span>
+          Protected Chat: Links, spam, abuse, phone numbers &amp; UPI IDs are auto-blocked. Never share OTPs or passwords.
+        </span>
       </div>
     </div>
   );
 
   if (mode === 'page') {
     return (
-      <div style={{ maxWidth: 1040, margin: '0 auto' }}>
+      <div className="ez-chat-page-wrap">
         <div className="ez-chat-online-strip">
           <Users size={16} />
           <span>
-            <strong>{totalOnline} Aspirant{totalOnline === 1 ? '' : 's'} Online Now</strong> across 5 live study rooms
+            <strong>{totalOnline} Aspirant{totalOnline === 1 ? '' : 's'} Online Now</strong> · Safety Shield &amp; Anti-Spam Active
           </span>
         </div>
         {chatBody}
