@@ -29,6 +29,7 @@ import { SITE_CONFIG } from '../config/siteConfig';
 import { buildDeterministicGroupSet, shuffleWithRng, createRng } from '../utils/mcqLoader';
 import { getCachedEnglishQuestion, translateQuestionToEnglish } from '../utils/translator';
 import {
+  generateRandomAspirantName,
   generateRoomCode,
   generateSecureToken,
   sanitizeDisplayName,
@@ -54,12 +55,11 @@ function loadPlayerIdentity() {
   } catch {
     // ignore
   }
-  const num = Math.floor(100 + Math.random() * 899);
   const fresh = {
     id: `u_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`,
-    name: `Aspirant_${num}`,
-    exam: 'BPSC 71st/72nd',
-    color: AVATAR_COLORS[num % AVATAR_COLORS.length],
+    name: generateRandomAspirantName(),
+    exam: '71st/72nd BPSC',
+    color: AVATAR_COLORS[Math.floor(Math.random() * AVATAR_COLORS.length)],
   };
   try {
     localStorage.setItem('bez_chat_profile_v1', JSON.stringify(fresh));

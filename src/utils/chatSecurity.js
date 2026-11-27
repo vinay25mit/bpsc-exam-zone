@@ -151,6 +151,17 @@ export function sanitizeIncomingChatMessage(rawPayloadBytes, maxBytes = 4096) {
 
   const colorOk = /^#[0-9a-fA-F]{6}$/.test(String(data.senderColor || ''));
 
+  let replyTo = null;
+  if (data.replyTo && typeof data.replyTo === 'object') {
+    const rText = scrubPublicText(data.replyTo.text, 90);
+    if (rText) {
+      replyTo = {
+        name: sanitizeDisplayName(data.replyTo.name, 'Aspirant'),
+        text: rText,
+      };
+    }
+  }
+
   return {
     id,
     senderId,
@@ -158,8 +169,26 @@ export function sanitizeIncomingChatMessage(rawPayloadBytes, maxBytes = 4096) {
     senderExam: stripUnsafeChars(data.senderExam || 'BPSC').slice(0, 24),
     senderColor: colorOk ? data.senderColor : '#2563eb',
     text,
+    replyTo,
     ts: safeTs,
   };
+}
+
+const RANDOM_ADJECTIVES = [
+  'Nalanda', 'Patna', 'Chanakya', 'Magadh', 'Kautilya', 'Vikramshila',
+  'Sankalp', 'Lakshya', 'Ganga', 'Vidya', 'Pragati', 'Shikhar',
+  'Sarathi', 'Tejas', 'Nischay', 'Udaan', 'Aarambh', 'Gaurav',
+];
+const RANDOM_NOUNS = [
+  'Scholar', 'Ranker', 'Topper', 'Aspirant', 'Officer', 'Cadet',
+  'Thinker', 'Achiever', 'Seeker', 'Warrior', 'Mentor', 'Learner',
+];
+
+export function generateRandomAspirantName() {
+  const adj = RANDOM_ADJECTIVES[Math.floor(Math.random() * RANDOM_ADJECTIVES.length)];
+  const noun = RANDOM_NOUNS[Math.floor(Math.random() * RANDOM_NOUNS.length)];
+  const num = Math.floor(11 + Math.random() * 88);
+  return `${adj}${noun}_${num}`.slice(0, 24);
 }
 
 /**
