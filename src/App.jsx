@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
   Award,
-  BarChart3,
   BookOpen,
   Brain,
   Calculator,
@@ -54,7 +53,6 @@ import LiveGroupBattle from './components/LiveGroupBattle';
 import {
   AffiliateBooksSection,
   LegalPage,
-  TrafficAnalyticsPage,
   YouTubeAndPdfPromoSection,
 } from './components/MonetizationAndPages';
 
@@ -112,11 +110,10 @@ export default function App() {
   const [progress, setProgress] = useState(loadProgress);
   const [favorites, setFavorites] = useState(loadFavorites);
   const [recentIds, setRecentIds] = useState(loadRecentSets);
-  const [visitStats, setVisitStats] = useState({ totalVisits: 0, todayVisits: 0, online: false });
 
   useEffect(() => {
     initExternalAnalytics();
-    trackSiteVisit().then((res) => setVisitStats(res)).catch(() => {});
+    trackSiteVisit().catch(() => {});
     loadManifest()
       .then((data) => setManifest(data))
       .catch((err) => setManifestError(err.message || 'Could not load test library.'));
@@ -322,15 +319,6 @@ export default function App() {
           <div className="ez-nav-actions">
             <button
               type="button"
-              className="ez-btn ez-btn-outline ez-btn-sm"
-              onClick={() => { window.location.hash = '#page/analytics'; }}
-              title="View live platform visits"
-            >
-              <BarChart3 size={14} color="#2563eb" />
-              <span>{visitStats.totalVisits > 0 ? visitStats.totalVisits.toLocaleString() : 'Visits'}</span>
-            </button>
-            <button
-              type="button"
               className="ez-icon-btn"
               onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
               title="Toggle Light / Night Study Mode"
@@ -358,9 +346,7 @@ export default function App() {
             onClearPendingShare={() => setPendingQuestionShare(null)}
             onOnlineCountChange={setOnlineChatCount}
           />
-        ) : route.view === 'page' && route.id === 'analytics' ? (
-          <TrafficAnalyticsPage tests={syllabus?.tests || []} onBack={openHome} onOpenTest={openTest} />
-        ) : route.view === 'page' ? (
+        ) : route.view === 'page' && route.id !== 'analytics' ? (
           <LegalPage page={route.id} onBack={openHome} />
         ) : route.view === 'test' || route.view === 'daily' ? (
           loadingSet ? (
@@ -771,7 +757,6 @@ export default function App() {
           </div>
           <div className="ez-footer-links">
             <button type="button" onClick={() => { window.location.hash = '#chat'; }}>Live Study Chat</button>
-            <button type="button" onClick={() => { window.location.hash = '#page/analytics'; }}>Platform Stats</button>
             <button type="button" onClick={() => { window.location.hash = '#page/about'; }}>About</button>
             <button type="button" onClick={() => { window.location.hash = '#page/privacy'; }}>Privacy Policy</button>
             <button type="button" onClick={() => { window.location.hash = '#page/terms'; }}>Terms</button>
