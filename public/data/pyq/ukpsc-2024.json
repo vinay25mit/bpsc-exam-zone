@@ -1,0 +1,2365 @@
+{
+  "id": "ukpsc-2024-official",
+  "exam": "ukpsc",
+  "year": 2024,
+  "shift": "2024 Sitting (GS Paper I · Series A)",
+  "title": "UKPSC Prelims 2024 (GS Paper I) — Official Paper",
+  "sourceUrl": "https://psc.uk.gov.in/public/uploads/oldquestionpaper/1629588479.pdf",
+  "answerKeyUrl": "https://psc.uk.gov.in/public/uploads/results/969761324.pdf",
+  "officialCount": 150,
+  "questionCount": 98,
+  "questions": [
+    {
+      "id": "ukpsc-2024-q1",
+      "qNo": 1,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The McMahon line demarcates the boundary between which of the following options ?",
+      "questionEn": "The McMahon line demarcates the boundary between which of the following options ?",
+      "options": {
+        "A": "Sikkim and China",
+        "B": "Arunachal Pradesh and China",
+        "C": "Uttarakhand and China",
+        "D": "Himachal Pradesh and China"
+      },
+      "optionsEn": {
+        "A": "Sikkim and China",
+        "B": "Arunachal Pradesh and China",
+        "C": "Uttarakhand and China",
+        "D": "Himachal Pradesh and China"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q2",
+      "qNo": 2,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The shape of Atoll is :",
+      "questionEn": "The shape of Atoll is :",
+      "options": {
+        "A": "Rectangular",
+        "B": "Rod-shaped",
+        "C": "Horse Shoe/Ring Shaped",
+        "D": "Triangular"
+      },
+      "optionsEn": {
+        "A": "Rectangular",
+        "B": "Rod-shaped",
+        "C": "Horse Shoe/Ring Shaped",
+        "D": "Triangular"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q3",
+      "qNo": 3,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The bright outer layer of the sun is known as :",
+      "questionEn": "The bright outer layer of the sun is known as :",
+      "options": {
+        "A": "Photosphere",
+        "B": "Ionosphere",
+        "C": "Mesosphere",
+        "D": "Sunspots"
+      },
+      "optionsEn": {
+        "A": "Photosphere",
+        "B": "Ionosphere",
+        "C": "Mesosphere",
+        "D": "Sunspots"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q4",
+      "qNo": 4,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Epeirogenic forces are result of :",
+      "questionEn": "Epeirogenic forces are result of :",
+      "options": {
+        "A": "Horizontal earth movements",
+        "B": "Vertical earth movements",
+        "C": "Mass movements",
+        "D": "Displacement"
+      },
+      "optionsEn": {
+        "A": "Horizontal earth movements",
+        "B": "Vertical earth movements",
+        "C": "Mass movements",
+        "D": "Displacement"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q5",
+      "qNo": 5,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Dry winds blowing from north-east and east to west of Sahara desert are known as :",
+      "questionEn": "Dry winds blowing from north-east and east to west of Sahara desert are known as :",
+      "options": {
+        "A": "Bora",
+        "B": "Sirocco",
+        "C": "Harmattan",
+        "D": "Mistral"
+      },
+      "optionsEn": {
+        "A": "Bora",
+        "B": "Sirocco",
+        "C": "Harmattan",
+        "D": "Mistral"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q6",
+      "qNo": 6,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The landform of ‘Hanging Valley’ is associated with which of the following geomorphic process ?",
+      "questionEn": "The landform of ‘Hanging Valley’ is associated with which of the following geomorphic process ?",
+      "options": {
+        "A": "Wind",
+        "B": "Glacier",
+        "C": "Sea Waves",
+        "D": "Running Water"
+      },
+      "optionsEn": {
+        "A": "Wind",
+        "B": "Glacier",
+        "C": "Sea Waves",
+        "D": "Running Water"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q7",
+      "qNo": 7,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements regarding the tropical dry deciduous forest in India : (1) It is found in the regions, where rainfall is between 25 and 75 cm. (2) They occur in an irregular wide strip running from the foot of the Himalayas. Select the correct answer from the code given below : Code :",
+      "questionEn": "Consider the following statements regarding the tropical dry deciduous forest in India : (1) It is found in the regions, where rainfall is between 25 and 75 cm. (2) They occur in an irregular wide strip running from the foot of the Himalayas. Select the correct answer from the code given below : Code :",
+      "options": {
+        "A": "(1) only",
+        "B": "(2) only",
+        "C": "Both (1) and (2)",
+        "D": "Neither (1) nor (2)"
+      },
+      "optionsEn": {
+        "A": "(1) only",
+        "B": "(2) only",
+        "C": "Both (1) and (2)",
+        "D": "Neither (1) nor (2)"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q8",
+      "qNo": 8,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following Peninsular rivers has longest course length ?",
+      "questionEn": "Which one of the following Peninsular rivers has longest course length ?",
+      "options": {
+        "A": "Godavari",
+        "B": "Krishna",
+        "C": "Narmada",
+        "D": "Cauvery"
+      },
+      "optionsEn": {
+        "A": "Godavari",
+        "B": "Krishna",
+        "C": "Narmada",
+        "D": "Cauvery"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q9",
+      "qNo": 9,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statements is not true, with respect to ‘Laterite soils’ in India ?",
+      "questionEn": "Which of the following statements is not true, with respect to ‘Laterite soils’ in India ?",
+      "options": {
+        "A": "They are deficient in lime and nitrogen.",
+        "B": "They provide good building materials.",
+        "C": "They are affected by leaching process.",
+        "D": "They are moisture retentive with large clay factor."
+      },
+      "optionsEn": {
+        "A": "They are deficient in lime and nitrogen.",
+        "B": "They provide good building materials.",
+        "C": "They are affected by leaching process.",
+        "D": "They are moisture retentive with large clay factor."
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q10",
+      "qNo": 10,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which drainage pattern is commonly found in Ganga plains and Assam Valley, characterized by wide plains, gentle slopes, heavy rains and large number of tributaries ?",
+      "questionEn": "Which drainage pattern is commonly found in Ganga plains and Assam Valley, characterized by wide plains, gentle slopes, heavy rains and large number of tributaries ?",
+      "options": {
+        "A": "Antecedent drainage pattern",
+        "B": "Dendritic drainage pattern",
+        "C": "Radial drainage pattern",
+        "D": "Rectangular drainage pattern"
+      },
+      "optionsEn": {
+        "A": "Antecedent drainage pattern",
+        "B": "Dendritic drainage pattern",
+        "C": "Radial drainage pattern",
+        "D": "Rectangular drainage pattern"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q11",
+      "qNo": 11,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following groups of forest is spread over larger area in India ?",
+      "questionEn": "Which one of the following groups of forest is spread over larger area in India ?",
+      "options": {
+        "A": "Tropical Wet Evergreen",
+        "B": "Tropical Dry Deciduous",
+        "C": "Tropical Moist Deciduous",
+        "D": "Tropical Semi-Evergreen"
+      },
+      "optionsEn": {
+        "A": "Tropical Wet Evergreen",
+        "B": "Tropical Dry Deciduous",
+        "C": "Tropical Moist Deciduous",
+        "D": "Tropical Semi-Evergreen"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q12",
+      "qNo": 12,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "River Kabini is a tributary of the :",
+      "questionEn": "River Kabini is a tributary of the :",
+      "options": {
+        "A": "Cauvery",
+        "B": "Narmada",
+        "C": "Tapi",
+        "D": "Godavari"
+      },
+      "optionsEn": {
+        "A": "Cauvery",
+        "B": "Narmada",
+        "C": "Tapi",
+        "D": "Godavari"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q13",
+      "qNo": 13,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "When the Coriolis effect is counter balanced by the pressure gradient force, the resulting wind is termed as :",
+      "questionEn": "When the Coriolis effect is counter balanced by the pressure gradient force, the resulting wind is termed as :",
+      "options": {
+        "A": "Polar winds",
+        "B": "Prevaling winds",
+        "C": "Geostrophic winds",
+        "D": "Trade winds"
+      },
+      "optionsEn": {
+        "A": "Polar winds",
+        "B": "Prevaling winds",
+        "C": "Geostrophic winds",
+        "D": "Trade winds"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q14",
+      "qNo": 14,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is a point of confluence of river Jadganga and Bhagirathi ?",
+      "questionEn": "Which of the following is a point of confluence of river Jadganga and Bhagirathi ?",
+      "options": {
+        "A": "Bhaironghati",
+        "B": "Dharasu",
+        "C": "Chirbasa",
+        "D": "Bhujbasa"
+      },
+      "optionsEn": {
+        "A": "Bhaironghati",
+        "B": "Dharasu",
+        "C": "Chirbasa",
+        "D": "Bhujbasa"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q15",
+      "qNo": 15,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "‘Untadhura Pass’ is situated near which one of the following glaciers of Uttarakhand ?",
+      "questionEn": "‘Untadhura Pass’ is situated near which one of the following glaciers of Uttarakhand ?",
+      "options": {
+        "A": "Pindari glacier",
+        "B": "Milam glacier",
+        "C": "Kafni glacier",
+        "D": "Sundardhunga glacier"
+      },
+      "optionsEn": {
+        "A": "Pindari glacier",
+        "B": "Milam glacier",
+        "C": "Kafni glacier",
+        "D": "Sundardhunga glacier"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q16",
+      "qNo": 16,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following has been traditionally called as the “Farmer’s best friend” in Uttarakhand ?",
+      "questionEn": "Which of the following has been traditionally called as the “Farmer’s best friend” in Uttarakhand ?",
+      "options": {
+        "A": "Sal",
+        "B": "Toon/Tun",
+        "C": "Bhimal",
+        "D": "Oak (Banj)"
+      },
+      "optionsEn": {
+        "A": "Sal",
+        "B": "Toon/Tun",
+        "C": "Bhimal",
+        "D": "Oak (Banj)"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q17",
+      "qNo": 17,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Temporary habitats in the high altitude pastures of Garhwal Himalayas are called as",
+      "questionEn": "Temporary habitats in the high altitude pastures of Garhwal Himalayas are called as",
+      "options": {
+        "A": "Mait",
+        "B": "Kharak",
+        "C": "Khadu",
+        "D": "Kharsal"
+      },
+      "optionsEn": {
+        "A": "Mait",
+        "B": "Kharak",
+        "C": "Khadu",
+        "D": "Kharsal"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q18",
+      "qNo": 18,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statements are true according to census of India 2011 data ? (1) Uttarkashi district has lowest density of population in Uttarakhand. (2) Rudraprayag district has the highest sex ratio in Uttarakhand. (3) U.S. Nagar has the highest % of Muslim population.",
+      "questionEn": "Which of the following statements are true according to census of India 2011 data ? (1) Uttarkashi district has lowest density of population in Uttarakhand. (2) Rudraprayag district has the highest sex ratio in Uttarakhand. (3) U.S. Nagar has the highest % of Muslim population.",
+      "options": {
+        "A": "Statement (1), (2) & (3) are true.",
+        "B": "Statement (2) and (3) are true.",
+        "C": "Above all statements are false.",
+        "D": "Statement (1) is true."
+      },
+      "optionsEn": {
+        "A": "Statement (1), (2) & (3) are true.",
+        "B": "Statement (2) and (3) are true.",
+        "C": "Above all statements are false.",
+        "D": "Statement (1) is true."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q19",
+      "qNo": 19,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following National Park of Uttarakhand has been included in Project Tiger Scheme in 2015 ?",
+      "questionEn": "Which of the following National Park of Uttarakhand has been included in Project Tiger Scheme in 2015 ?",
+      "options": {
+        "A": "Jim Corbett National Park",
+        "B": "Rajaji National Park",
+        "C": "Govind National Park",
+        "D": "Gangotri National Park"
+      },
+      "optionsEn": {
+        "A": "Jim Corbett National Park",
+        "B": "Rajaji National Park",
+        "C": "Govind National Park",
+        "D": "Gangotri National Park"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q20",
+      "qNo": 20,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Districts are arranged in descending order in terms of % schedule tribe population to total population (Census of India-2011). Choose the correct option :",
+      "questionEn": "Districts are arranged in descending order in terms of % schedule tribe population to total population (Census of India-2011). Choose the correct option :",
+      "options": {
+        "A": "U.S. Nagar, Dehradun, Pithoragarh, Chamoli",
+        "B": "Dehradun, U.S. Nagar, Pithoragarh, Chamoli",
+        "C": "U.S. Nagar, Dehradun, Chamoli, Pithoragarh",
+        "D": "Dehradun, Chamoli, Pithoragarh, U.S. Nagar"
+      },
+      "optionsEn": {
+        "A": "U.S. Nagar, Dehradun, Pithoragarh, Chamoli",
+        "B": "Dehradun, U.S. Nagar, Pithoragarh, Chamoli",
+        "C": "U.S. Nagar, Dehradun, Chamoli, Pithoragarh",
+        "D": "Dehradun, Chamoli, Pithoragarh, U.S. Nagar"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q22",
+      "qNo": 22,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Districts are arranged in ascending order in terms of female literacy rate. Choose the correct option :",
+      "questionEn": "Districts are arranged in ascending order in terms of female literacy rate. Choose the correct option :",
+      "options": {
+        "A": "Uttarkashi, U.S. Nagar, Chamoli, Nainital",
+        "B": "U.S. Nagar, Haridwar, Nainital, Uttarkashi",
+        "C": "Nainital, Chamoli, U.S. Nagar, Uttarkashi",
+        "D": "Uttarkashi, U.S. Nagar, Nainital, Chamoli"
+      },
+      "optionsEn": {
+        "A": "Uttarkashi, U.S. Nagar, Chamoli, Nainital",
+        "B": "U.S. Nagar, Haridwar, Nainital, Uttarkashi",
+        "C": "Nainital, Chamoli, U.S. Nagar, Uttarkashi",
+        "D": "Uttarkashi, U.S. Nagar, Nainital, Chamoli"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q23",
+      "qNo": 23,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following stream is the tributary of Girthi river in Uttarakhand ?",
+      "questionEn": "Which of the following stream is the tributary of Girthi river in Uttarakhand ?",
+      "options": {
+        "A": "Kiogad/Kiogadh",
+        "B": "Kalsa river",
+        "C": "Baur River",
+        "D": "Rani Dhara"
+      },
+      "optionsEn": {
+        "A": "Kiogad/Kiogadh",
+        "B": "Kalsa river",
+        "C": "Baur River",
+        "D": "Rani Dhara"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q24",
+      "qNo": 24,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Who started the “Maiti Movement” for plantation ?",
+      "questionEn": "Who started the “Maiti Movement” for plantation ?",
+      "options": {
+        "A": "Bhagat Singh Rawat",
+        "B": "Kalyan Singh Rawat",
+        "C": "Sundar Lal Bahuguna",
+        "D": "Mohan Singh Negi"
+      },
+      "optionsEn": {
+        "A": "Bhagat Singh Rawat",
+        "B": "Kalyan Singh Rawat",
+        "C": "Sundar Lal Bahuguna",
+        "D": "Mohan Singh Negi"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q25",
+      "qNo": 25,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Select the correct pair of the river basins separated by Dudhatoli Mt. Range.",
+      "questionEn": "Select the correct pair of the river basins separated by Dudhatoli Mt. Range.",
+      "options": {
+        "A": "Bhagirathi and Bhilangana Basin (River Valley)",
+        "B": "Nayar and Aglar Basin (River Valley)",
+        "C": "Pindar and Ramganga Basin (River Valley)",
+        "D": "Bhilangana and Mandakini Basin (River Valley)"
+      },
+      "optionsEn": {
+        "A": "Bhagirathi and Bhilangana Basin (River Valley)",
+        "B": "Nayar and Aglar Basin (River Valley)",
+        "C": "Pindar and Ramganga Basin (River Valley)",
+        "D": "Bhilangana and Mandakini Basin (River Valley)"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q26",
+      "qNo": 26,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "According to Forest Survey Report-2021, which of the following district has highest percentage of forest cover (% forest cover to total geographical area of the district) in Uttarakhand ?",
+      "questionEn": "According to Forest Survey Report-2021, which of the following district has highest percentage of forest cover (% forest cover to total geographical area of the district) in Uttarakhand ?",
+      "options": {
+        "A": "Almora",
+        "B": "Rudraprayag",
+        "C": "Dehradun",
+        "D": "Tehri Garhwal"
+      },
+      "optionsEn": {
+        "A": "Almora",
+        "B": "Rudraprayag",
+        "C": "Dehradun",
+        "D": "Tehri Garhwal"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q27",
+      "qNo": 27,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "According to the Constitution of India, who among the following is the Head of the State ?",
+      "questionEn": "According to the Constitution of India, who among the following is the Head of the State ?",
+      "options": {
+        "A": "Prime Minister",
+        "B": "President",
+        "C": "Home Minister",
+        "D": "Vice-President"
+      },
+      "optionsEn": {
+        "A": "Prime Minister",
+        "B": "President",
+        "C": "Home Minister",
+        "D": "Vice-President"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q28",
+      "qNo": 28,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following parts of the Indian Constitution deals with the relations between the Union and the State ?",
+      "questionEn": "Which of the following parts of the Indian Constitution deals with the relations between the Union and the State ?",
+      "options": {
+        "A": "Part-3",
+        "B": "Part-4",
+        "C": "Part-6",
+        "D": "Part-11"
+      },
+      "optionsEn": {
+        "A": "Part-3",
+        "B": "Part-4",
+        "C": "Part-6",
+        "D": "Part-11"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q29",
+      "qNo": 29,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "What is the main function of Public Accounts Committee ?",
+      "questionEn": "What is the main function of Public Accounts Committee ?",
+      "options": {
+        "A": "To examine CAG Annual Reports",
+        "B": "To interfere in day-to-day activities of government",
+        "C": "To give recommendations to the P.M.",
+        "D": "To pass orders"
+      },
+      "optionsEn": {
+        "A": "To examine CAG Annual Reports",
+        "B": "To interfere in day-to-day activities of government",
+        "C": "To give recommendations to the P.M.",
+        "D": "To pass orders"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q30",
+      "qNo": 30,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "In which of the following cities the central secretariat of ‘Association of South-East Asian Nations’ (ASEAN) is located ?",
+      "questionEn": "In which of the following cities the central secretariat of ‘Association of South-East Asian Nations’ (ASEAN) is located ?",
+      "options": {
+        "A": "Jakarta",
+        "B": "Bali",
+        "C": "Manila",
+        "D": "Hanoi"
+      },
+      "optionsEn": {
+        "A": "Jakarta",
+        "B": "Bali",
+        "C": "Manila",
+        "D": "Hanoi"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q31",
+      "qNo": 31,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following treaties does not match with the year it was executed ?",
+      "questionEn": "Which of the following treaties does not match with the year it was executed ?",
+      "options": {
+        "A": "Nuclear Non-Proliferation Treaty – 1970",
+        "B": "Strategic Arms Limitation Talks (2) Agreement – 1967",
+        "C": "Partial Test Ban Treaty – 1963",
+        "D": "Nuclear Free Sea Bed Treaty – 1972"
+      },
+      "optionsEn": {
+        "A": "Nuclear Non-Proliferation Treaty – 1970",
+        "B": "Strategic Arms Limitation Talks (2) Agreement – 1967",
+        "C": "Partial Test Ban Treaty – 1963",
+        "D": "Nuclear Free Sea Bed Treaty – 1972"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q32",
+      "qNo": 32,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is not the philosophy of the Indian Constitution ?",
+      "questionEn": "Which of the following is not the philosophy of the Indian Constitution ?",
+      "options": {
+        "A": "Communist State",
+        "B": "Welfare State",
+        "C": "Socialist State",
+        "D": "Political Equality"
+      },
+      "optionsEn": {
+        "A": "Communist State",
+        "B": "Welfare State",
+        "C": "Socialist State",
+        "D": "Political Equality"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q33",
+      "qNo": 33,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following words were not present in the preamble of the Indian Constitution adopted on November 26, 1949 ? (1) Republic (2) Reliable (3) Socialist (4) Non-religious",
+      "questionEn": "Which of the following words were not present in the preamble of the Indian Constitution adopted on November 26, 1949 ? (1) Republic (2) Reliable (3) Socialist (4) Non-religious",
+      "options": {
+        "A": "(1), (2), (3)",
+        "B": "(2), (3), (4)",
+        "C": "(1), (2), (4)",
+        "D": "(3), (4)"
+      },
+      "optionsEn": {
+        "A": "(1), (2), (3)",
+        "B": "(2), (3), (4)",
+        "C": "(1), (2), (4)",
+        "D": "(3), (4)"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q34",
+      "qNo": 34,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statements is not correct regarding the issuance of Ordinance by the President ?",
+      "questionEn": "Which of the following statements is not correct regarding the issuance of Ordinance by the President ?",
+      "options": {
+        "A": "It is linked to the legislative powers of Parliament.",
+        "B": "Article 123 deals with it.",
+        "C": "It ceases to exist after six weeks of Parliament Session.",
+        "D": "President can never repeal it."
+      },
+      "optionsEn": {
+        "A": "It is linked to the legislative powers of Parliament.",
+        "B": "Article 123 deals with it.",
+        "C": "It ceases to exist after six weeks of Parliament Session.",
+        "D": "President can never repeal it."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q35",
+      "qNo": 35,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Match the hydroelectric projects with the river on which they are constructed : Name of Project River A. Koteshwar 1. Asan B. Kulhal 2. Alaknanda C. Tapoban Vishnugad 3. Bhagirathi D. Vishnuprayag 4. Dhauli A B C D",
+      "questionEn": "Match the hydroelectric projects with the river on which they are constructed : Name of Project River A. Koteshwar 1. Asan B. Kulhal 2. Alaknanda C. Tapoban Vishnugad 3. Bhagirathi D. Vishnuprayag 4. Dhauli A B C D",
+      "options": {
+        "A": "3 2 1 4",
+        "B": "3 1 2 4",
+        "C": "2 4 1 3",
+        "D": "3 1 4 2"
+      },
+      "optionsEn": {
+        "A": "3 2 1 4",
+        "B": "3 1 2 4",
+        "C": "2 4 1 3",
+        "D": "3 1 4 2"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q36",
+      "qNo": 36,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following is not in existence now ?",
+      "questionEn": "Which one of the following is not in existence now ?",
+      "options": {
+        "A": "National Commission for Women",
+        "B": "Minority Commission",
+        "C": "Planning Commission",
+        "D": "National Human Rights Commission"
+      },
+      "optionsEn": {
+        "A": "National Commission for Women",
+        "B": "Minority Commission",
+        "C": "Planning Commission",
+        "D": "National Human Rights Commission"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q37",
+      "qNo": 37,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following Lok-Sabha did not complete its full five year term ?",
+      "questionEn": "Which of the following Lok-Sabha did not complete its full five year term ?",
+      "options": {
+        "A": "Eighth Lok-Sabha",
+        "B": "Thirteenth Lok-Sabha",
+        "C": "Second Lok-Sabha",
+        "D": "Sixteenth Lok-Sabha"
+      },
+      "optionsEn": {
+        "A": "Eighth Lok-Sabha",
+        "B": "Thirteenth Lok-Sabha",
+        "C": "Second Lok-Sabha",
+        "D": "Sixteenth Lok-Sabha"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q38",
+      "qNo": 38,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Under which of the following Articles of the Constitution, Inter State Council has been constituted ?",
+      "questionEn": "Under which of the following Articles of the Constitution, Inter State Council has been constituted ?",
+      "options": {
+        "A": "Article 360",
+        "B": "Article 263",
+        "C": "Article 365",
+        "D": "Article 368"
+      },
+      "optionsEn": {
+        "A": "Article 360",
+        "B": "Article 263",
+        "C": "Article 365",
+        "D": "Article 368"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q39",
+      "qNo": 39,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following rights is not enjoyed by a British Citizen residing in India ?",
+      "questionEn": "Which of the following rights is not enjoyed by a British Citizen residing in India ?",
+      "options": {
+        "A": "Freedom of Trade and Profession",
+        "B": "Equality Before Law",
+        "C": "Freedom of Life and Liberty",
+        "D": "Religious Freedom (Faith)"
+      },
+      "optionsEn": {
+        "A": "Freedom of Trade and Profession",
+        "B": "Equality Before Law",
+        "C": "Freedom of Life and Liberty",
+        "D": "Religious Freedom (Faith)"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q40",
+      "qNo": 40,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The President has power to make regulations regarding which of the following ? 1. Dadra Nagar Haveli 2. Daman and Diu 3. Goa, Daman and Diu 4. Puducherry",
+      "questionEn": "The President has power to make regulations regarding which of the following ? 1. Dadra Nagar Haveli 2. Daman and Diu 3. Goa, Daman and Diu 4. Puducherry",
+      "options": {
+        "A": "1, 2, 3, 4",
+        "B": "1, 2, 3",
+        "C": "1, 3, 4",
+        "D": "1, 2, 4"
+      },
+      "optionsEn": {
+        "A": "1, 2, 3, 4",
+        "B": "1, 2, 3",
+        "C": "1, 3, 4",
+        "D": "1, 2, 4"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q42",
+      "qNo": 42,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is not one of the UNESCO creative cities from India ?",
+      "questionEn": "Which of the following is not one of the UNESCO creative cities from India ?",
+      "options": {
+        "A": "Varanasi (Music)",
+        "B": "Kozhikode (Literature)",
+        "C": "Chennai (Music)",
+        "D": "Pune (Literature)"
+      },
+      "optionsEn": {
+        "A": "Varanasi (Music)",
+        "B": "Kozhikode (Literature)",
+        "C": "Chennai (Music)",
+        "D": "Pune (Literature)"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q43",
+      "qNo": 43,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The Chairman of Union Public Service Commission can be removed from his Post by",
+      "questionEn": "The Chairman of Union Public Service Commission can be removed from his Post by",
+      "options": {
+        "A": "The Prime Minister",
+        "B": "The President",
+        "C": "Impeachment",
+        "D": "Council of Ministers"
+      },
+      "optionsEn": {
+        "A": "The Prime Minister",
+        "B": "The President",
+        "C": "Impeachment",
+        "D": "Council of Ministers"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q44",
+      "qNo": 44,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Regarding the Directive Principles of State Policy, which one of the following statements is not correct ?",
+      "questionEn": "Regarding the Directive Principles of State Policy, which one of the following statements is not correct ?",
+      "options": {
+        "A": "It is the duty of the State to apply these principles in making laws.",
+        "B": "They are fundamental in governance of the country.",
+        "C": "They impose a legal duty on the State.",
+        "D": "They are merely instructions to legislature and executive."
+      },
+      "optionsEn": {
+        "A": "It is the duty of the State to apply these principles in making laws.",
+        "B": "They are fundamental in governance of the country.",
+        "C": "They impose a legal duty on the State.",
+        "D": "They are merely instructions to legislature and executive."
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q45",
+      "qNo": 45,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Who among the following was the first Chief Minister of Uttarakhand ?",
+      "questionEn": "Who among the following was the first Chief Minister of Uttarakhand ?",
+      "options": {
+        "A": "Shri Satpal Maharaj",
+        "B": "Shri Nityanand Swami",
+        "C": "Shri Narayan Dutt Tiwari",
+        "D": "Shri Bhagat Singh Koshyari"
+      },
+      "optionsEn": {
+        "A": "Shri Satpal Maharaj",
+        "B": "Shri Nityanand Swami",
+        "C": "Shri Narayan Dutt Tiwari",
+        "D": "Shri Bhagat Singh Koshyari"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q46",
+      "qNo": 46,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "How many of the following women M.L.A.s were there in the first Legislative Assembly of Uttarakhand ?",
+      "questionEn": "How many of the following women M.L.A.s were there in the first Legislative Assembly of Uttarakhand ?",
+      "options": {
+        "A": "8 (Eight)",
+        "B": "7 (Seven)",
+        "C": "6 (Six)",
+        "D": "4 (Four)"
+      },
+      "optionsEn": {
+        "A": "8 (Eight)",
+        "B": "7 (Seven)",
+        "C": "6 (Six)",
+        "D": "4 (Four)"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q47",
+      "qNo": 47,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statement is not true about the speaker of Lok Sabha ?",
+      "questionEn": "Which of the following statement is not true about the speaker of Lok Sabha ?",
+      "options": {
+        "A": "Speaker has to be the member of the house within six months, he assumes office.",
+        "B": "He remains speaker so long as he is member of the house.",
+        "C": "Speaker continues in office even if Lok Sabha is dissolved.",
+        "D": "Speaker can be removed by the members of Lok Sabha."
+      },
+      "optionsEn": {
+        "A": "Speaker has to be the member of the house within six months, he assumes office.",
+        "B": "He remains speaker so long as he is member of the house.",
+        "C": "Speaker continues in office even if Lok Sabha is dissolved.",
+        "D": "Speaker can be removed by the members of Lok Sabha."
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q48",
+      "qNo": 48,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which parliament seat of Uttarakhand State is reserved for Scheduled Caste ?",
+      "questionEn": "Which parliament seat of Uttarakhand State is reserved for Scheduled Caste ?",
+      "options": {
+        "A": "Nainital",
+        "B": "Haridwar",
+        "C": "Almora",
+        "D": "Pauri-Garhwal"
+      },
+      "optionsEn": {
+        "A": "Nainital",
+        "B": "Haridwar",
+        "C": "Almora",
+        "D": "Pauri-Garhwal"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q49",
+      "qNo": 49,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Who among the following was the Human Resource Development/Education Minister from Uttarakhand in Central Government in the year 2019 ?",
+      "questionEn": "Who among the following was the Human Resource Development/Education Minister from Uttarakhand in Central Government in the year 2019 ?",
+      "options": {
+        "A": "Ajay Tamta",
+        "B": "B.C. Khanduri",
+        "C": "K.C. Pant",
+        "D": "Ramesh Pokhariyal ‘Nishank’"
+      },
+      "optionsEn": {
+        "A": "Ajay Tamta",
+        "B": "B.C. Khanduri",
+        "C": "K.C. Pant",
+        "D": "Ramesh Pokhariyal ‘Nishank’"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q50",
+      "qNo": 50,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "National Food Security Mission (NFSM) was launched in",
+      "questionEn": "National Food Security Mission (NFSM) was launched in",
+      "options": {
+        "A": "2007-08",
+        "B": "2006-07",
+        "C": "2008-09",
+        "D": "2009-10"
+      },
+      "optionsEn": {
+        "A": "2007-08",
+        "B": "2006-07",
+        "C": "2008-09",
+        "D": "2009-10"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q51",
+      "qNo": 51,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "In which year Foreign Exchange Management Act (FEMA) came into existence ?",
+      "questionEn": "In which year Foreign Exchange Management Act (FEMA) came into existence ?",
+      "options": {
+        "A": "1973",
+        "B": "1980",
+        "C": "1998",
+        "D": "1999"
+      },
+      "optionsEn": {
+        "A": "1973",
+        "B": "1980",
+        "C": "1998",
+        "D": "1999"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q52",
+      "qNo": 52,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statements related to Prevention of Money Laundering Act (PMLA) is not true ?",
+      "questionEn": "Which of the following statements related to Prevention of Money Laundering Act (PMLA) is not true ?",
+      "options": {
+        "A": "It includes all major offences which help in generation of black money.",
+        "B": "Tax evasion and smuggling have been kept out of the definition of money laundering.",
+        "C": "Any case under this Act is non-bailable.",
+        "D": "The Director of Money Laundering is not given power to call for the records maintained by Financial Institutions (FIs)."
+      },
+      "optionsEn": {
+        "A": "It includes all major offences which help in generation of black money.",
+        "B": "Tax evasion and smuggling have been kept out of the definition of money laundering.",
+        "C": "Any case under this Act is non-bailable.",
+        "D": "The Director of Money Laundering is not given power to call for the records maintained by Financial Institutions (FIs)."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q53",
+      "qNo": 53,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "BRICS is important in Global economy. Which of the following statement about BRICS is not correct ?",
+      "questionEn": "BRICS is important in Global economy. Which of the following statement about BRICS is not correct ?",
+      "options": {
+        "A": "It represents more than 40 percent of the global population.",
+        "B": "It represents around 24 percent of the World GDP.",
+        "C": "It represents around 46 percent of Global trade.",
+        "D": "First BRICS Summit was held in 2009 in Russia."
+      },
+      "optionsEn": {
+        "A": "It represents more than 40 percent of the global population.",
+        "B": "It represents around 24 percent of the World GDP.",
+        "C": "It represents around 46 percent of Global trade.",
+        "D": "First BRICS Summit was held in 2009 in Russia."
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q54",
+      "qNo": 54,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "As per Sustainable Development Report 2023, what is the rank of India ? th th st th",
+      "questionEn": "As per Sustainable Development Report 2023, what is the rank of India ? th th st th",
+      "options": {
+        "A": "111",
+        "B": "112",
+        "C": "131",
+        "D": "140"
+      },
+      "optionsEn": {
+        "A": "111",
+        "B": "112",
+        "C": "131",
+        "D": "140"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q55",
+      "qNo": 55,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "‘Pradhan Mantri Kisan Samman Nidhi’ (PM-KISAN) Yojana came into effect from :",
+      "questionEn": "‘Pradhan Mantri Kisan Samman Nidhi’ (PM-KISAN) Yojana came into effect from :",
+      "options": {
+        "A": "April 1, 2018",
+        "B": "February 24, 2019",
+        "C": "December 1, 2019",
+        "D": "April 1, 2019"
+      },
+      "optionsEn": {
+        "A": "April 1, 2018",
+        "B": "February 24, 2019",
+        "C": "December 1, 2019",
+        "D": "April 1, 2019"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q56",
+      "qNo": 56,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Long-term objective of the National Population Policy 2000 is to achieve a stable population by",
+      "questionEn": "Long-term objective of the National Population Policy 2000 is to achieve a stable population by",
+      "options": {
+        "A": "2030",
+        "B": "2035",
+        "C": "2040",
+        "D": "2045"
+      },
+      "optionsEn": {
+        "A": "2030",
+        "B": "2035",
+        "C": "2040",
+        "D": "2045"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q57",
+      "qNo": 57,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is not a member of South Asian Preferential Trade Agreement (SAPTA) ?",
+      "questionEn": "Which of the following is not a member of South Asian Preferential Trade Agreement (SAPTA) ?",
+      "options": {
+        "A": "China",
+        "B": "Maldives",
+        "C": "Bangladesh",
+        "D": "Nepal"
+      },
+      "optionsEn": {
+        "A": "China",
+        "B": "Maldives",
+        "C": "Bangladesh",
+        "D": "Nepal"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q58",
+      "qNo": 58,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "A measure of the total inflation within an economy, including such as food and energy prices is called",
+      "questionEn": "A measure of the total inflation within an economy, including such as food and energy prices is called",
+      "options": {
+        "A": "Headline inflation",
+        "B": "Core inflation",
+        "C": "Refined core inflation",
+        "D": "None of these"
+      },
+      "optionsEn": {
+        "A": "Headline inflation",
+        "B": "Core inflation",
+        "C": "Refined core inflation",
+        "D": "None of these"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q59",
+      "qNo": 59,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "From the following, who is not the part of the governing council of NITI Aayog ?",
+      "questionEn": "From the following, who is not the part of the governing council of NITI Aayog ?",
+      "options": {
+        "A": "All Chief Ministers of the States",
+        "B": "Chief Ministers of Delhi and Puducherry",
+        "C": "Governors of States",
+        "D": "Lieutenant Governors of Andaman and Nicobar Islands"
+      },
+      "optionsEn": {
+        "A": "All Chief Ministers of the States",
+        "B": "Chief Ministers of Delhi and Puducherry",
+        "C": "Governors of States",
+        "D": "Lieutenant Governors of Andaman and Nicobar Islands"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q60",
+      "qNo": 60,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Who among the following has not been the Chief Justice of Uttarakhand High Court ?",
+      "questionEn": "Who among the following has not been the Chief Justice of Uttarakhand High Court ?",
+      "options": {
+        "A": "Vikas Shridhar Sirpukar",
+        "B": "Jagdish Singh Khehar",
+        "C": "Raghvendra Singh Chauhan",
+        "D": "Pankaj Purohit"
+      },
+      "optionsEn": {
+        "A": "Vikas Shridhar Sirpukar",
+        "B": "Jagdish Singh Khehar",
+        "C": "Raghvendra Singh Chauhan",
+        "D": "Pankaj Purohit"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q61",
+      "qNo": 61,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "What percentage (approximately) of Uttarakhand is plain area ?",
+      "questionEn": "What percentage (approximately) of Uttarakhand is plain area ?",
+      "options": {
+        "A": "25",
+        "B": "18",
+        "C": "14",
+        "D": "20"
+      },
+      "optionsEn": {
+        "A": "25",
+        "B": "18",
+        "C": "14",
+        "D": "20"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q62",
+      "qNo": 62,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following programme is not associated with the National Mission for Sustainable Agriculture (NMSA) ?",
+      "questionEn": "Which of the following programme is not associated with the National Mission for Sustainable Agriculture (NMSA) ?",
+      "options": {
+        "A": "RAD",
+        "B": "SHC",
+        "C": "RKVY",
+        "D": "PM-KSY"
+      },
+      "optionsEn": {
+        "A": "RAD",
+        "B": "SHC",
+        "C": "RKVY",
+        "D": "PM-KSY"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q63",
+      "qNo": 63,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "UTDB is established in Uttarakhand to promote",
+      "questionEn": "UTDB is established in Uttarakhand to promote",
+      "options": {
+        "A": "Technology",
+        "B": "Tourism",
+        "C": "Trade",
+        "D": "Training"
+      },
+      "optionsEn": {
+        "A": "Technology",
+        "B": "Tourism",
+        "C": "Trade",
+        "D": "Training"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q64",
+      "qNo": 64,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "In Uttarakhand State, which district got first place in fish production in 2022-2023 ?",
+      "questionEn": "In Uttarakhand State, which district got first place in fish production in 2022-2023 ?",
+      "options": {
+        "A": "Dehradun",
+        "B": "Haridwar",
+        "C": "Udhamsingh Nagar",
+        "D": "Tehri Garhwal"
+      },
+      "optionsEn": {
+        "A": "Dehradun",
+        "B": "Haridwar",
+        "C": "Udhamsingh Nagar",
+        "D": "Tehri Garhwal"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q65",
+      "qNo": 65,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which district of Uttarakhand has highest forest cover share percentage to its total geographical area ?",
+      "questionEn": "Which district of Uttarakhand has highest forest cover share percentage to its total geographical area ?",
+      "options": {
+        "A": "Rudraprayag",
+        "B": "Nainital",
+        "C": "Champavat",
+        "D": "Pauri Garhwal"
+      },
+      "optionsEn": {
+        "A": "Rudraprayag",
+        "B": "Nainital",
+        "C": "Champavat",
+        "D": "Pauri Garhwal"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q66",
+      "qNo": 66,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "When did the Government of Uttarakhand pass the Fiscal Responsibility and Budget Management Act ?",
+      "questionEn": "When did the Government of Uttarakhand pass the Fiscal Responsibility and Budget Management Act ?",
+      "options": {
+        "A": "In 2003",
+        "B": "In 2007",
+        "C": "In 2005",
+        "D": "In 2009"
+      },
+      "optionsEn": {
+        "A": "In 2003",
+        "B": "In 2007",
+        "C": "In 2005",
+        "D": "In 2009"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q67",
+      "qNo": 67,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "On the basis of NFHS 2019-21 survey, the Multidimensional poverty in Uttarakhand in 2019-21 was",
+      "questionEn": "On the basis of NFHS 2019-21 survey, the Multidimensional poverty in Uttarakhand in 2019-21 was",
+      "options": {
+        "A": "11.30 percent",
+        "B": "13.37 percent",
+        "C": "12.55 percent",
+        "D": "9.67 percent"
+      },
+      "optionsEn": {
+        "A": "11.30 percent",
+        "B": "13.37 percent",
+        "C": "12.55 percent",
+        "D": "9.67 percent"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q68",
+      "qNo": 68,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The term GHz is the indicator of which feature of the computer ?",
+      "questionEn": "The term GHz is the indicator of which feature of the computer ?",
+      "options": {
+        "A": "Number of Pixels",
+        "B": "Resolution",
+        "C": "Speed",
+        "D": "Storage th"
+      },
+      "optionsEn": {
+        "A": "Number of Pixels",
+        "B": "Resolution",
+        "C": "Speed",
+        "D": "Storage th"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q69",
+      "qNo": 69,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is the 5 generation AI programming language ?",
+      "questionEn": "Which of the following is the 5 generation AI programming language ?",
+      "options": {
+        "A": "SQL",
+        "B": "C++",
+        "C": "C",
+        "D": "Prolog"
+      },
+      "optionsEn": {
+        "A": "SQL",
+        "B": "C++",
+        "C": "C",
+        "D": "Prolog"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q70",
+      "qNo": 70,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which modulation technique is preferred for medium speed communication range upto 1200 to 2400 bits per second ?",
+      "questionEn": "Which modulation technique is preferred for medium speed communication range upto 1200 to 2400 bits per second ?",
+      "options": {
+        "A": "Amplitude modulation",
+        "B": "Frequency modulation",
+        "C": "Phase modulation",
+        "D": "None of these"
+      },
+      "optionsEn": {
+        "A": "Amplitude modulation",
+        "B": "Frequency modulation",
+        "C": "Phase modulation",
+        "D": "None of these"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q71",
+      "qNo": 71,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Consider a tightly wound 100 turn coil of radius 10 cm, carrying a current of 1A. What will be the magnitude of the magnetic field at the centre of the coil ?",
+      "questionEn": "Consider a tightly wound 100 turn coil of radius 10 cm, carrying a current of 1A. What will be the magnitude of the magnetic field at the centre of the coil ?",
+      "options": {
+        "A": "6.28 × 10 –4 T",
+        "B": "6.28 × 10 –3 T",
+        "C": "2.68 × 10 –4 T",
+        "D": "6.82 × 10 –2 T"
+      },
+      "optionsEn": {
+        "A": "6.28 × 10 –4 T",
+        "B": "6.28 × 10 –3 T",
+        "C": "2.68 × 10 –4 T",
+        "D": "6.82 × 10 –2 T"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q72",
+      "qNo": 72,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Two slits are made one millimetre apart and the screen is placed one metre away. What is the fringe separation when blue-green light of wavelength 500 nm is used ?",
+      "questionEn": "Two slits are made one millimetre apart and the screen is placed one metre away. What is the fringe separation when blue-green light of wavelength 500 nm is used ?",
+      "options": {
+        "A": "0.5 m",
+        "B": "0.5 mm",
+        "C": "50 mm",
+        "D": "50 m"
+      },
+      "optionsEn": {
+        "A": "0.5 m",
+        "B": "0.5 mm",
+        "C": "50 mm",
+        "D": "50 m"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q73",
+      "qNo": 73,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "What will be the de Broglie wavelength of a ball of mass 0.12 kg moving with a speed of 20 ms –1 ?",
+      "questionEn": "What will be the de Broglie wavelength of a ball of mass 0.12 kg moving with a speed of 20 ms –1 ?",
+      "options": {
+        "A": "6.63 × 10 –30 m",
+        "B": "6.63 × 10 –34 m",
+        "C": "2.76 × 10 –30 m",
+        "D": "2.76 × 10 –34 m"
+      },
+      "optionsEn": {
+        "A": "6.63 × 10 –30 m",
+        "B": "6.63 × 10 –34 m",
+        "C": "2.76 × 10 –30 m",
+        "D": "2.76 × 10 –34 m"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q74",
+      "qNo": 74,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Food cans are coated with Tin instead of Zinc, because",
+      "questionEn": "Food cans are coated with Tin instead of Zinc, because",
+      "options": {
+        "A": "Zinc is expensive than Tin.",
+        "B": "The melting point of Zinc is higher than Tin .",
+        "C": "Zinc is more reactive than Tin.",
+        "D": "Zinc is less reactive than Tin."
+      },
+      "optionsEn": {
+        "A": "Zinc is expensive than Tin.",
+        "B": "The melting point of Zinc is higher than Tin .",
+        "C": "Zinc is more reactive than Tin.",
+        "D": "Zinc is less reactive than Tin."
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q75",
+      "qNo": 75,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "As per census 2011, which of the following district of Uttarakhand had lowest female literacy rate ?",
+      "questionEn": "As per census 2011, which of the following district of Uttarakhand had lowest female literacy rate ?",
+      "options": {
+        "A": "Haridwar",
+        "B": "Udhamsingh Nagar",
+        "C": "Uttarkashi",
+        "D": "Tehri Garhwal"
+      },
+      "optionsEn": {
+        "A": "Haridwar",
+        "B": "Udhamsingh Nagar",
+        "C": "Uttarkashi",
+        "D": "Tehri Garhwal"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q76",
+      "qNo": 76,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following is the highest reactive metal ?",
+      "questionEn": "Which one of the following is the highest reactive metal ?",
+      "options": {
+        "A": "Sodium",
+        "B": "Potassium",
+        "C": "Calcium",
+        "D": "Iron"
+      },
+      "optionsEn": {
+        "A": "Sodium",
+        "B": "Potassium",
+        "C": "Calcium",
+        "D": "Iron"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q77",
+      "qNo": 77,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The Geographical regions which are particularly rich in endemic, rare and threatened species, found relatively in small areas and facing significant habitat loss are referred to as",
+      "questionEn": "The Geographical regions which are particularly rich in endemic, rare and threatened species, found relatively in small areas and facing significant habitat loss are referred to as",
+      "options": {
+        "A": "Red spots",
+        "B": "Glow spots",
+        "C": "Hot spots",
+        "D": "Wet spots"
+      },
+      "optionsEn": {
+        "A": "Red spots",
+        "B": "Glow spots",
+        "C": "Hot spots",
+        "D": "Wet spots"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q78",
+      "qNo": 78,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Organisms which grow best in the temperature range of 0-15 ° C are referred to as :",
+      "questionEn": "Organisms which grow best in the temperature range of 0-15 ° C are referred to as :",
+      "options": {
+        "A": "Thermophiles",
+        "B": "Psychrophiles",
+        "C": "Hydrophiles",
+        "D": "Mesophiles"
+      },
+      "optionsEn": {
+        "A": "Thermophiles",
+        "B": "Psychrophiles",
+        "C": "Hydrophiles",
+        "D": "Mesophiles"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q79",
+      "qNo": 79,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which Constitutional Amendment Act relates to the protection and improvement of environment and safeguarding of forests and wildlife ?",
+      "questionEn": "Which Constitutional Amendment Act relates to the protection and improvement of environment and safeguarding of forests and wildlife ?",
+      "options": {
+        "A": "1972",
+        "B": "1974",
+        "C": "1976",
+        "D": "1978"
+      },
+      "optionsEn": {
+        "A": "1972",
+        "B": "1974",
+        "C": "1976",
+        "D": "1978"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q80",
+      "qNo": 80,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following helps some hydrophytes to thrive in wetlands and marshes where water level fluctuates time to time ?",
+      "questionEn": "Which of the following helps some hydrophytes to thrive in wetlands and marshes where water level fluctuates time to time ?",
+      "options": {
+        "A": "Rhizomatous roots",
+        "B": "Submergent roots",
+        "C": "Aerenchyma tissue",
+        "D": "Rhizophores"
+      },
+      "optionsEn": {
+        "A": "Rhizomatous roots",
+        "B": "Submergent roots",
+        "C": "Aerenchyma tissue",
+        "D": "Rhizophores"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q81",
+      "qNo": 81,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The relative contribution of different green house gases to global warming is given below. Identify the incorrect pair.",
+      "questionEn": "The relative contribution of different green house gases to global warming is given below. Identify the incorrect pair.",
+      "options": {
+        "A": "CH 4 – 20%",
+        "B": "CFCs – 14%",
+        "C": "CO 2 – 40%",
+        "D": "N 2 O – 6%"
+      },
+      "optionsEn": {
+        "A": "CH 4 – 20%",
+        "B": "CFCs – 14%",
+        "C": "CO 2 – 40%",
+        "D": "N 2 O – 6%"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q82",
+      "qNo": 82,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The term antibiotic was coined by",
+      "questionEn": "The term antibiotic was coined by",
+      "options": {
+        "A": "Davie and Ratnoff",
+        "B": "Edward O. Wilson",
+        "C": "M. Pearl",
+        "D": "Selman Waksman"
+      },
+      "optionsEn": {
+        "A": "Davie and Ratnoff",
+        "B": "Edward O. Wilson",
+        "C": "M. Pearl",
+        "D": "Selman Waksman"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q83",
+      "qNo": 83,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is the first human hormone produced by recombinant DNA technology ?",
+      "questionEn": "Which of the following is the first human hormone produced by recombinant DNA technology ?",
+      "options": {
+        "A": "Estrogen",
+        "B": "Testosterone",
+        "C": "Insulin",
+        "D": "Thyroxine"
+      },
+      "optionsEn": {
+        "A": "Estrogen",
+        "B": "Testosterone",
+        "C": "Insulin",
+        "D": "Thyroxine"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q84",
+      "qNo": 84,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The hybridoma technique was developed by whom ?",
+      "questionEn": "The hybridoma technique was developed by whom ?",
+      "options": {
+        "A": "Louis Pasteur",
+        "B": "George Kohler and César Milstein",
+        "C": "Edward Jenner",
+        "D": "Burnet"
+      },
+      "optionsEn": {
+        "A": "Louis Pasteur",
+        "B": "George Kohler and César Milstein",
+        "C": "Edward Jenner",
+        "D": "Burnet"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q85",
+      "qNo": 85,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is used as an immuno suppressor for kidney transplantation ?",
+      "questionEn": "Which of the following is used as an immuno suppressor for kidney transplantation ?",
+      "options": {
+        "A": "Antibiotics",
+        "B": "Vaccines",
+        "C": "Interferon",
+        "D": "Monoclonal antibodies"
+      },
+      "optionsEn": {
+        "A": "Antibiotics",
+        "B": "Vaccines",
+        "C": "Interferon",
+        "D": "Monoclonal antibodies"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q86",
+      "qNo": 86,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following pairs is not correctly matched ?",
+      "questionEn": "Which of the following pairs is not correctly matched ?",
+      "options": {
+        "A": "Govind Wildlife Sanctuary – 1955",
+        "B": "Valley of Flowers – 1982",
+        "C": "Kedarnath Wildlife Sanctuary – 1979",
+        "D": "Askote Wildlife Sanctuary – 1986"
+      },
+      "optionsEn": {
+        "A": "Govind Wildlife Sanctuary – 1955",
+        "B": "Valley of Flowers – 1982",
+        "C": "Kedarnath Wildlife Sanctuary – 1979",
+        "D": "Askote Wildlife Sanctuary – 1986"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q87",
+      "qNo": 87,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following pairs is not correctly matched ?",
+      "questionEn": "Which of the following pairs is not correctly matched ?",
+      "options": {
+        "A": "Sona Nadi WildLife Sanctuary – Pauri Garhwal",
+        "B": "Askote Wildlife Sanctuary – Pithoragarh",
+        "C": "Govind Wildlife Sanctuary – Chamoli Garhwal",
+        "D": "Binsar Wildlilfe Sanctuary – Almora"
+      },
+      "optionsEn": {
+        "A": "Sona Nadi WildLife Sanctuary – Pauri Garhwal",
+        "B": "Askote Wildlife Sanctuary – Pithoragarh",
+        "C": "Govind Wildlife Sanctuary – Chamoli Garhwal",
+        "D": "Binsar Wildlilfe Sanctuary – Almora"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q88",
+      "qNo": 88,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "‘Malogam’, the polling station with only one voter during 2024 Lok Sabha elections falls in which state ?",
+      "questionEn": "‘Malogam’, the polling station with only one voter during 2024 Lok Sabha elections falls in which state ?",
+      "options": {
+        "A": "Himachal Pradesh",
+        "B": "Assam",
+        "C": "Arunachal Pradesh",
+        "D": "Mizoram"
+      },
+      "optionsEn": {
+        "A": "Himachal Pradesh",
+        "B": "Assam",
+        "C": "Arunachal Pradesh",
+        "D": "Mizoram"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q89",
+      "qNo": 89,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "The half-life of a radioactive substance is 4 months. How much time it will take to decay th 3/4 of the substance ?",
+      "questionEn": "The half-life of a radioactive substance is 4 months. How much time it will take to decay th 3/4 of the substance ?",
+      "options": {
+        "A": "12 months",
+        "B": "8 months",
+        "C": "4 months",
+        "D": "3 months"
+      },
+      "optionsEn": {
+        "A": "12 months",
+        "B": "8 months",
+        "C": "4 months",
+        "D": "3 months"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q90",
+      "qNo": 90,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "‘Prawasi Bharatiya Diwas’ (PBD) or NRI Day is celebrated in India every year on which date ?",
+      "questionEn": "‘Prawasi Bharatiya Diwas’ (PBD) or NRI Day is celebrated in India every year on which date ?",
+      "options": {
+        "A": "January 19",
+        "B": "January 9",
+        "C": "January 11",
+        "D": "January 12"
+      },
+      "optionsEn": {
+        "A": "January 19",
+        "B": "January 9",
+        "C": "January 11",
+        "D": "January 12"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q91",
+      "qNo": 91,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "In March 2024, who made it to history as the first woman sniper of the Border Security Force ?",
+      "questionEn": "In March 2024, who made it to history as the first woman sniper of the Border Security Force ?",
+      "options": {
+        "A": "Anupma Singh",
+        "B": "Sapna Singh",
+        "C": "Suman Kumari",
+        "D": "Vasudha Gupta"
+      },
+      "optionsEn": {
+        "A": "Anupma Singh",
+        "B": "Sapna Singh",
+        "C": "Suman Kumari",
+        "D": "Vasudha Gupta"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q92",
+      "qNo": 92,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "What is the rank of India in International Intellectual Property (IP) Index 2024 ? th rd th nd",
+      "questionEn": "What is the rank of India in International Intellectual Property (IP) Index 2024 ? th rd th nd",
+      "options": {
+        "A": "40",
+        "B": "43",
+        "C": "45",
+        "D": "42"
+      },
+      "optionsEn": {
+        "A": "40",
+        "B": "43",
+        "C": "45",
+        "D": "42"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q93",
+      "qNo": 93,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Mission “Divyastra” is related to which of the following ?",
+      "questionEn": "Mission “Divyastra” is related to which of the following ?",
+      "options": {
+        "A": "MIRV Technology",
+        "B": "Prithavi Missile System",
+        "C": "Mounted Gun System",
+        "D": "Reconnaissance Vehicle (wheeled)"
+      },
+      "optionsEn": {
+        "A": "MIRV Technology",
+        "B": "Prithavi Missile System",
+        "C": "Mounted Gun System",
+        "D": "Reconnaissance Vehicle (wheeled)"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q94",
+      "qNo": 94,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "In February 2024, which Bank was in news for raising $ 300 million through its first ever sustainable finance bond issue ?",
+      "questionEn": "In February 2024, which Bank was in news for raising $ 300 million through its first ever sustainable finance bond issue ?",
+      "options": {
+        "A": "HDFC",
+        "B": "South Indian Bank",
+        "C": "AXIS Bank",
+        "D": "Yes Bank th"
+      },
+      "optionsEn": {
+        "A": "HDFC",
+        "B": "South Indian Bank",
+        "C": "AXIS Bank",
+        "D": "Yes Bank th"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q95",
+      "qNo": 95,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Besides Urdu poet Gulzar, who is the other recipient of the 58 Jnanpith Award ?",
+      "questionEn": "Besides Urdu poet Gulzar, who is the other recipient of the 58 Jnanpith Award ?",
+      "options": {
+        "A": "Damodar Mauzo",
+        "B": "Krishna Sobti",
+        "C": "Jagadguru Rambhadracharya",
+        "D": "Manoj Muntashir"
+      },
+      "optionsEn": {
+        "A": "Damodar Mauzo",
+        "B": "Krishna Sobti",
+        "C": "Jagadguru Rambhadracharya",
+        "D": "Manoj Muntashir"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2024-q96",
+      "qNo": 96,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Government of India has extended the O-SMART scheme till 2026 which is aimed at",
+      "questionEn": "Government of India has extended the O-SMART scheme till 2026 which is aimed at",
+      "options": {
+        "A": "Outer Space Development Activities",
+        "B": "Optical Fibre Production R & D",
+        "C": "Oxygen Plants in Smart Cities",
+        "D": "Ocean Development Activities"
+      },
+      "optionsEn": {
+        "A": "Outer Space Development Activities",
+        "B": "Optical Fibre Production R & D",
+        "C": "Oxygen Plants in Smart Cities",
+        "D": "Ocean Development Activities"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2024-q97",
+      "qNo": 97,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Prior to Jyoti Atre, the record of oldest Indian woman to scale Mount Everest was held by whom ?",
+      "questionEn": "Prior to Jyoti Atre, the record of oldest Indian woman to scale Mount Everest was held by whom ?",
+      "options": {
+        "A": "Piyali Basak",
+        "B": "Sangeeta Bahl",
+        "C": "Shefali Singh",
+        "D": "Kaamya th"
+      },
+      "optionsEn": {
+        "A": "Piyali Basak",
+        "B": "Sangeeta Bahl",
+        "C": "Shefali Singh",
+        "D": "Kaamya th"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q98",
+      "qNo": 98,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "Name the city where 37 National Games were inaugurated in October 2023.",
+      "questionEn": "Name the city where 37 National Games were inaugurated in October 2023.",
+      "options": {
+        "A": "Ranchi, Jharkhand",
+        "B": "Indore, Madhya Pradesh",
+        "C": "Bambolim, Goa",
+        "D": "Guwahati, Assam th"
+      },
+      "optionsEn": {
+        "A": "Ranchi, Jharkhand",
+        "B": "Indore, Madhya Pradesh",
+        "C": "Bambolim, Goa",
+        "D": "Guwahati, Assam th"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2024-q99",
+      "qNo": 99,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "How many Gold Medals were won by India in 19 Asian Games Hangzhou 2023 ?",
+      "questionEn": "How many Gold Medals were won by India in 19 Asian Games Hangzhou 2023 ?",
+      "options": {
+        "A": "28",
+        "B": "38",
+        "C": "26",
+        "D": "36"
+      },
+      "optionsEn": {
+        "A": "28",
+        "B": "38",
+        "C": "26",
+        "D": "36"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2024-q100",
+      "qNo": 100,
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "question": "In February 2024, who became the first Indian Citizen to receive an Honorary Knighthood from United Kingdom’s King Charles III ?",
+      "questionEn": "In February 2024, who became the first Indian Citizen to receive an Honorary Knighthood from United Kingdom’s King Charles III ?",
+      "options": {
+        "A": "Anand Mahindra",
+        "B": "Sunil Bharti Mittal",
+        "C": "Ratan Tata",
+        "D": "Mukesh Ambani th"
+      },
+      "optionsEn": {
+        "A": "Anand Mahindra",
+        "B": "Sunil Bharti Mittal",
+        "C": "Ratan Tata",
+        "D": "Mukesh Ambani th"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2024 GS-I Series A): Option B."
+    }
+  ]
+}

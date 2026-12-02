@@ -1,0 +1,3469 @@
+{
+  "id": "ukpsc-2025-official",
+  "exam": "ukpsc",
+  "year": 2025,
+  "shift": "2025 Sitting (GS Paper I · Series A)",
+  "title": "UKPSC Prelims 2025 (GS Paper I) — Official Paper",
+  "sourceUrl": "https://psc.uk.gov.in/public/uploads/oldquestionpaper/207612864.pdf",
+  "answerKeyUrl": "https://psc.uk.gov.in/public/uploads/results/1308710210.pdf",
+  "officialCount": 150,
+  "questionCount": 144,
+  "questions": [
+    {
+      "id": "ukpsc-2025-q1",
+      "qNo": 1,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Match List – I with List – II and select the correct answer by using the codes given below : List – I (National Parks) List – II (States) A. Simlipal 1. Karnataka B. Indravati 2. Madhya Pradesh C. Kanha 3. Chhattisgarh D. Bandipur 4. Odisha Codes :",
+      "questionEn": "Match List – I with List – II and select the correct answer by using the codes given below : List – I (National Parks) List – II (States) A. Simlipal 1. Karnataka B. Indravati 2. Madhya Pradesh C. Kanha 3. Chhattisgarh D. Bandipur 4. Odisha Codes :",
+      "options": {
+        "A": "A – 4, B – 3, C – 2, D – 1",
+        "B": "A – 2, B – 4, C – 1, D – 3",
+        "C": "A – 3, B – 2, C – 4, D – 1",
+        "D": "A – 1, B – 3, C – 2, D – 4"
+      },
+      "optionsEn": {
+        "A": "A – 4, B – 3, C – 2, D – 1",
+        "B": "A – 2, B – 4, C – 1, D – 3",
+        "C": "A – 3, B – 2, C – 4, D – 1",
+        "D": "A – 1, B – 3, C – 2, D – 4"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q2",
+      "qNo": 2,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is the largest centre of petro-chemical industry in India ?",
+      "questionEn": "Which of the following is the largest centre of petro-chemical industry in India ?",
+      "options": {
+        "A": "Trombay",
+        "B": "Jamnagar",
+        "C": "Ratnagiri",
+        "D": "Vadodara"
+      },
+      "optionsEn": {
+        "A": "Trombay",
+        "B": "Jamnagar",
+        "C": "Ratnagiri",
+        "D": "Vadodara"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q3",
+      "qNo": 3,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following ports is located along the western coast line ?",
+      "questionEn": "Which of the following ports is located along the western coast line ?",
+      "options": {
+        "A": "Navasheva",
+        "B": "Visakhapatnam",
+        "C": "Chennai",
+        "D": "Tuticorin"
+      },
+      "optionsEn": {
+        "A": "Navasheva",
+        "B": "Visakhapatnam",
+        "C": "Chennai",
+        "D": "Tuticorin"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q4",
+      "qNo": 4,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is the correct latitudinal extend of the mainland of India ?",
+      "questionEn": "Which of the following is the correct latitudinal extend of the mainland of India ?",
+      "options": {
+        "A": "6° 45' N to 37° 6' N",
+        "B": "6° 4' N to 36° 7' N",
+        "C": "8° 4' N to 36° 12' N",
+        "D": "8° 4' N to 37° 6' N"
+      },
+      "optionsEn": {
+        "A": "6° 45' N to 37° 6' N",
+        "B": "6° 4' N to 36° 7' N",
+        "C": "8° 4' N to 36° 12' N",
+        "D": "8° 4' N to 37° 6' N"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q5",
+      "qNo": 5,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which is the largest glacier of Trans-Himalayas ?",
+      "questionEn": "Which is the largest glacier of Trans-Himalayas ?",
+      "options": {
+        "A": "Biafo",
+        "B": "Siachen",
+        "C": "Baltoro",
+        "D": "Hispar"
+      },
+      "optionsEn": {
+        "A": "Biafo",
+        "B": "Siachen",
+        "C": "Baltoro",
+        "D": "Hispar"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q6",
+      "qNo": 6,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following trees is not of evergreen forest type ?",
+      "questionEn": "Which of the following trees is not of evergreen forest type ?",
+      "options": {
+        "A": "Deodar",
+        "B": "Silver fir",
+        "C": "Sal",
+        "D": "Blue pine"
+      },
+      "optionsEn": {
+        "A": "Deodar",
+        "B": "Silver fir",
+        "C": "Sal",
+        "D": "Blue pine"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q7",
+      "qNo": 7,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following countries has the highest density of railway network ?",
+      "questionEn": "Which of the following countries has the highest density of railway network ?",
+      "options": {
+        "A": "Canada",
+        "B": "U.S.A.",
+        "C": "Russia",
+        "D": "India"
+      },
+      "optionsEn": {
+        "A": "Canada",
+        "B": "U.S.A.",
+        "C": "Russia",
+        "D": "India"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q8",
+      "qNo": 8,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which is the correct sequence of lakes in descending order according to their size among the following ?",
+      "questionEn": "Which is the correct sequence of lakes in descending order according to their size among the following ?",
+      "options": {
+        "A": "Victoria, Superior, Chilka, Michigan",
+        "B": "Superior, Victoria, Michigan, Chilka",
+        "C": "Michigan, Superior, Victoria, Chilka",
+        "D": "Chilka, Michigan, Superior, Victoria"
+      },
+      "optionsEn": {
+        "A": "Victoria, Superior, Chilka, Michigan",
+        "B": "Superior, Victoria, Michigan, Chilka",
+        "C": "Michigan, Superior, Victoria, Chilka",
+        "D": "Chilka, Michigan, Superior, Victoria"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q9",
+      "qNo": 9,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Grand Canyon of U.S.A. is formed by which of the following rivers ?",
+      "questionEn": "Grand Canyon of U.S.A. is formed by which of the following rivers ?",
+      "options": {
+        "A": "St. Lawrence",
+        "B": "Missouri",
+        "C": "Ohio",
+        "D": "Colorado"
+      },
+      "optionsEn": {
+        "A": "St. Lawrence",
+        "B": "Missouri",
+        "C": "Ohio",
+        "D": "Colorado"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q10",
+      "qNo": 10,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following planets takes the longest time in completing one revolution around the sun ?",
+      "questionEn": "Which of the following planets takes the longest time in completing one revolution around the sun ?",
+      "options": {
+        "A": "Saturn",
+        "B": "Uranus",
+        "C": "Neptune",
+        "D": "Jupiter"
+      },
+      "optionsEn": {
+        "A": "Saturn",
+        "B": "Uranus",
+        "C": "Neptune",
+        "D": "Jupiter"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q11",
+      "qNo": 11,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "According to the Koppen’s Climatic Classification the (Amw) climate is found predominantly in which part of India ?",
+      "questionEn": "According to the Koppen’s Climatic Classification the (Amw) climate is found predominantly in which part of India ?",
+      "options": {
+        "A": "North-Western India",
+        "B": "Western coastal region",
+        "C": "Thar desert",
+        "D": "Northern plain"
+      },
+      "optionsEn": {
+        "A": "North-Western India",
+        "B": "Western coastal region",
+        "C": "Thar desert",
+        "D": "Northern plain"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q12",
+      "qNo": 12,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The word Bio-diversity was coined by :",
+      "questionEn": "The word Bio-diversity was coined by :",
+      "options": {
+        "A": "W.G. Rosen",
+        "B": "Tansely",
+        "C": "Darwin",
+        "D": "David"
+      },
+      "optionsEn": {
+        "A": "W.G. Rosen",
+        "B": "Tansely",
+        "C": "Darwin",
+        "D": "David"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q13",
+      "qNo": 13,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following local winds affects some parts of Kerala and Tamil Nadu during Pre- monsoon season ?",
+      "questionEn": "Which of the following local winds affects some parts of Kerala and Tamil Nadu during Pre- monsoon season ?",
+      "options": {
+        "A": "Loo",
+        "B": "Mango Shower",
+        "C": "Kal baishakhi",
+        "D": "Mistral"
+      },
+      "optionsEn": {
+        "A": "Loo",
+        "B": "Mango Shower",
+        "C": "Kal baishakhi",
+        "D": "Mistral"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q14",
+      "qNo": 14,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements and select the correct answer from the options given below : Statement 1 : The State Council for Climate Change (SCCC) of Uttarakhand was established in the year 2011. Statement 2 : The responsibility of preparing Uttarakhand Action Plan on Climate Change (UAPCC) was given to the State Revenue Department.",
+      "questionEn": "Consider the following statements and select the correct answer from the options given below : Statement 1 : The State Council for Climate Change (SCCC) of Uttarakhand was established in the year 2011. Statement 2 : The responsibility of preparing Uttarakhand Action Plan on Climate Change (UAPCC) was given to the State Revenue Department.",
+      "options": {
+        "A": "Only statement 1 is correct.",
+        "B": "Only statement 2 is correct.",
+        "C": "Both statements are incorrect.",
+        "D": "Both statements are correct."
+      },
+      "optionsEn": {
+        "A": "Only statement 1 is correct.",
+        "B": "Only statement 2 is correct.",
+        "C": "Both statements are incorrect.",
+        "D": "Both statements are correct."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q15",
+      "qNo": 15,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following districts of Uttarakhand has the highest agricultural land ?",
+      "questionEn": "Which of the following districts of Uttarakhand has the highest agricultural land ?",
+      "options": {
+        "A": "Haridwar",
+        "B": "Udhamsingh Nagar",
+        "C": "Dehradun",
+        "D": "Nainital"
+      },
+      "optionsEn": {
+        "A": "Haridwar",
+        "B": "Udhamsingh Nagar",
+        "C": "Dehradun",
+        "D": "Nainital"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q16",
+      "qNo": 16,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following parts of Himalaya is situated between Main Boundary Thrust and Main Central Thrust ?",
+      "questionEn": "Which of the following parts of Himalaya is situated between Main Boundary Thrust and Main Central Thrust ?",
+      "options": {
+        "A": "Shiwalik zone",
+        "B": "Lesser Himalayan zone",
+        "C": "Central crystalline zone",
+        "D": "Tethys Himalayan zone"
+      },
+      "optionsEn": {
+        "A": "Shiwalik zone",
+        "B": "Lesser Himalayan zone",
+        "C": "Central crystalline zone",
+        "D": "Tethys Himalayan zone"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q17",
+      "qNo": 17,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements with reference to animal husbandry in Uttarakhand. Select the correct answer from the codes given below : 1. Animal husbandry is a supplementary occupation of agriculture. 2. Sheep rearing in the mountainous areas has been affected by environmental degradation. Codes :",
+      "questionEn": "Consider the following statements with reference to animal husbandry in Uttarakhand. Select the correct answer from the codes given below : 1. Animal husbandry is a supplementary occupation of agriculture. 2. Sheep rearing in the mountainous areas has been affected by environmental degradation. Codes :",
+      "options": {
+        "A": "Both 1 & 2",
+        "B": "Only 2",
+        "C": "Only 1",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Both 1 & 2",
+        "B": "Only 2",
+        "C": "Only 1",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q18",
+      "qNo": 18,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following pairs is not correctly matched ? Name of Airport District",
+      "questionEn": "Which of the following pairs is not correctly matched ? Name of Airport District",
+      "options": {
+        "A": "Nainisaini – Pithoragarh",
+        "B": "Gauchar – Rudraprayag",
+        "C": "Chinyalisour – Uttarkashi",
+        "D": "Pantnagar – Udhamsingh Nagar"
+      },
+      "optionsEn": {
+        "A": "Nainisaini – Pithoragarh",
+        "B": "Gauchar – Rudraprayag",
+        "C": "Chinyalisour – Uttarkashi",
+        "D": "Pantnagar – Udhamsingh Nagar"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q19",
+      "qNo": 19,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Match List – I with List – II and select the correct answer from the codes given below : List – I (Wild Life Sanctuary) List – II (Location) A. Askot Wild Life Sanctuary 1. Uttarkashi B. Binsar Wild Life Sanctuary 2. Nainital C. Govind Wild Life Sanctuary 3. Almora D. Nandhaur Wild Life Sanctuary 4. Pithoragarh Codes :",
+      "questionEn": "Match List – I with List – II and select the correct answer from the codes given below : List – I (Wild Life Sanctuary) List – II (Location) A. Askot Wild Life Sanctuary 1. Uttarkashi B. Binsar Wild Life Sanctuary 2. Nainital C. Govind Wild Life Sanctuary 3. Almora D. Nandhaur Wild Life Sanctuary 4. Pithoragarh Codes :",
+      "options": {
+        "A": "A – 2, B – 3, C – 4, D – 1",
+        "B": "A – 3, B – 4, C – 2, D – 1",
+        "C": "A – 4, B – 3, C – 1, D – 2",
+        "D": "A – 1, B – 2, C – 3, D – 4"
+      },
+      "optionsEn": {
+        "A": "A – 2, B – 3, C – 4, D – 1",
+        "B": "A – 3, B – 4, C – 2, D – 1",
+        "C": "A – 4, B – 3, C – 1, D – 2",
+        "D": "A – 1, B – 2, C – 3, D – 4"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q20",
+      "qNo": 20,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements and select the correct answer from the options given below : Statement 1 : Uttarakhand is highly vulnerable to climate change. Statement 2 : Climate change is causing water stress and depleting biodiversity in Uttarakhand.",
+      "questionEn": "Consider the following statements and select the correct answer from the options given below : Statement 1 : Uttarakhand is highly vulnerable to climate change. Statement 2 : Climate change is causing water stress and depleting biodiversity in Uttarakhand.",
+      "options": {
+        "A": "Only statement 1 is correct.",
+        "B": "Only statement 1 is correct and statement 2 is incorrect.",
+        "C": "Statements 1 and 2 both are correct.",
+        "D": "Both the statements are incorrect."
+      },
+      "optionsEn": {
+        "A": "Only statement 1 is correct.",
+        "B": "Only statement 1 is correct and statement 2 is incorrect.",
+        "C": "Statements 1 and 2 both are correct.",
+        "D": "Both the statements are incorrect."
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q21",
+      "qNo": 21,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements and select the correct answer from the options given below : Statement 1 : Vanrawats are dwellers of the Pithoragarh district. Statement 2 : Vanrawats practised shifting cultivation until it was banned by the forest department.",
+      "questionEn": "Consider the following statements and select the correct answer from the options given below : Statement 1 : Vanrawats are dwellers of the Pithoragarh district. Statement 2 : Vanrawats practised shifting cultivation until it was banned by the forest department.",
+      "options": {
+        "A": "Statements 1 and 2 both are correct.",
+        "B": "Only statement 1 is correct and statement 2 is incorrect.",
+        "C": "Only statement 2 is correct and statement 1 is incorrect.",
+        "D": "Both the statements are incorrect."
+      },
+      "optionsEn": {
+        "A": "Statements 1 and 2 both are correct.",
+        "B": "Only statement 1 is correct and statement 2 is incorrect.",
+        "C": "Only statement 2 is correct and statement 1 is incorrect.",
+        "D": "Both the statements are incorrect."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q22",
+      "qNo": 22,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following pairs is not correctly matched ? National Parks Year of Establishment",
+      "questionEn": "Which of the following pairs is not correctly matched ? National Parks Year of Establishment",
+      "options": {
+        "A": "Govind National Park – 1989",
+        "B": "Rajaji National Park – 1983",
+        "C": "Corbett National Park – 1936",
+        "D": "Gangotri National Park – 1989"
+      },
+      "optionsEn": {
+        "A": "Govind National Park – 1989",
+        "B": "Rajaji National Park – 1983",
+        "C": "Corbett National Park – 1936",
+        "D": "Gangotri National Park – 1989"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q23",
+      "qNo": 23,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Given below are two statements, one is Assertion (A) and other is Reason (R). Select the correct answer from the given codes : Assertion (A) : Uttarakhand is rich in forest and bio-diversity. Reason (R) : Topography and climate primarily determine the forest and bio-diversity. Codes :",
+      "questionEn": "Given below are two statements, one is Assertion (A) and other is Reason (R). Select the correct answer from the given codes : Assertion (A) : Uttarakhand is rich in forest and bio-diversity. Reason (R) : Topography and climate primarily determine the forest and bio-diversity. Codes :",
+      "options": {
+        "A": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "B": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "C": "(A) is true, but (R) is false.",
+        "D": "(A) is false, but (R) is true."
+      },
+      "optionsEn": {
+        "A": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "B": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "C": "(A) is true, but (R) is false.",
+        "D": "(A) is false, but (R) is true."
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q24",
+      "qNo": 24,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is the correct order of rivers from west to east in Uttarakhand ?",
+      "questionEn": "Which of the following is the correct order of rivers from west to east in Uttarakhand ?",
+      "options": {
+        "A": "Yamuna, Bhillangana, Alaknanda, Gori",
+        "B": "Gori, Alaknanda, Bhillangana, Yamuna",
+        "C": "Alaknanda, Bhillangana, Yamuna, Gori",
+        "D": "Bhillangana, Yamuna, Gori, Alaknanda"
+      },
+      "optionsEn": {
+        "A": "Yamuna, Bhillangana, Alaknanda, Gori",
+        "B": "Gori, Alaknanda, Bhillangana, Yamuna",
+        "C": "Alaknanda, Bhillangana, Yamuna, Gori",
+        "D": "Bhillangana, Yamuna, Gori, Alaknanda"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q25",
+      "qNo": 25,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is the correct order of the following physiographic regions of Uttarakhand from south to north direction ?",
+      "questionEn": "Which of the following is the correct order of the following physiographic regions of Uttarakhand from south to north direction ?",
+      "options": {
+        "A": "Lesser Himalaya, Great Himalaya, Tarai, Shiwalik",
+        "B": "Shiwalik, Lesser Himalaya, Great Himalaya, Tarai",
+        "C": "Tarai, Shiwalik, Lesser Himalaya, Great Himalaya",
+        "D": "Great Himalaya, Tarai, Lesser Himalaya, Shiwalik"
+      },
+      "optionsEn": {
+        "A": "Lesser Himalaya, Great Himalaya, Tarai, Shiwalik",
+        "B": "Shiwalik, Lesser Himalaya, Great Himalaya, Tarai",
+        "C": "Tarai, Shiwalik, Lesser Himalaya, Great Himalaya",
+        "D": "Great Himalaya, Tarai, Lesser Himalaya, Shiwalik"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q26",
+      "qNo": 26,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following groups of districts of Uttarakhand is correct in descending order of sex-ratio according to the Census of India 2011 ?",
+      "questionEn": "Which of the following groups of districts of Uttarakhand is correct in descending order of sex-ratio according to the Census of India 2011 ?",
+      "options": {
+        "A": "Almora, Rudraprayag, Tehri Garhwal, Haridwar",
+        "B": "Tehri Garhwal, Almora, Haridwar, Rudraprayag",
+        "C": "Almora, Haridwar, Rudraprayag, Tehri Garhwal",
+        "D": "Haridwar, Rudraprayag, Almora, Tehri Garhwal"
+      },
+      "optionsEn": {
+        "A": "Almora, Rudraprayag, Tehri Garhwal, Haridwar",
+        "B": "Tehri Garhwal, Almora, Haridwar, Rudraprayag",
+        "C": "Almora, Haridwar, Rudraprayag, Tehri Garhwal",
+        "D": "Haridwar, Rudraprayag, Almora, Tehri Garhwal"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q28",
+      "qNo": 28,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following Central Ministries are responsible for the implementation of Protection of Civil Right Rules, 1977 ? 1. Ministry of Home Affairs 2. Ministry of Social Justice & Empowerment 3. Ministry of Minority Affairs 4. Ministry of Tribal Affairs",
+      "questionEn": "Which of the following Central Ministries are responsible for the implementation of Protection of Civil Right Rules, 1977 ? 1. Ministry of Home Affairs 2. Ministry of Social Justice & Empowerment 3. Ministry of Minority Affairs 4. Ministry of Tribal Affairs",
+      "options": {
+        "A": "1 and 2",
+        "B": "1, 2 and 3",
+        "C": "1, 2 and 4",
+        "D": "2, 3 and 4"
+      },
+      "optionsEn": {
+        "A": "1 and 2",
+        "B": "1, 2 and 3",
+        "C": "1, 2 and 4",
+        "D": "2, 3 and 4"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q29",
+      "qNo": 29,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Arrange the following states chronologically with respect to enactment of ‘Right to Service Act’ : (i) Punjab (ii) Assam (iii) Maharashtra (iv) Gujarat",
+      "questionEn": "Arrange the following states chronologically with respect to enactment of ‘Right to Service Act’ : (i) Punjab (ii) Assam (iii) Maharashtra (iv) Gujarat",
+      "options": {
+        "A": "(i), (ii), (iv), (iii)",
+        "B": "(i), (ii), (iii), (iv)",
+        "C": "(iii), (iv), (i), (ii)",
+        "D": "(iii), (iv), (ii), (i)"
+      },
+      "optionsEn": {
+        "A": "(i), (ii), (iv), (iii)",
+        "B": "(i), (ii), (iii), (iv)",
+        "C": "(iii), (iv), (i), (ii)",
+        "D": "(iii), (iv), (ii), (i)"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q30",
+      "qNo": 30,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "‘Panchamrit’ targets announced by Prime Minister Narendra Modi in Glasgow are related with :",
+      "questionEn": "‘Panchamrit’ targets announced by Prime Minister Narendra Modi in Glasgow are related with :",
+      "options": {
+        "A": "Science and technology",
+        "B": "Foreign policy",
+        "C": "Climate change",
+        "D": "Investment plans in other countries"
+      },
+      "optionsEn": {
+        "A": "Science and technology",
+        "B": "Foreign policy",
+        "C": "Climate change",
+        "D": "Investment plans in other countries"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q31",
+      "qNo": 31,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "According to Article 66, who among the following participates in the election of Vice- President of India ?",
+      "questionEn": "According to Article 66, who among the following participates in the election of Vice- President of India ?",
+      "options": {
+        "A": "All the members of both the Houses of Parliament",
+        "B": "Members of Parliament and State Legislatures",
+        "C": "Members of Rajya Sabha only",
+        "D": "Members of Lok Sabha only"
+      },
+      "optionsEn": {
+        "A": "All the members of both the Houses of Parliament",
+        "B": "Members of Parliament and State Legislatures",
+        "C": "Members of Rajya Sabha only",
+        "D": "Members of Lok Sabha only"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q32",
+      "qNo": 32,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "As on April 2025, India is not a party to which of the following international conventions / commissions ?",
+      "questionEn": "As on April 2025, India is not a party to which of the following international conventions / commissions ?",
+      "options": {
+        "A": "Convention on International Trade in Endangered Species of fauna and flora (CITES)",
+        "B": "World Heritage Convention",
+        "C": "Occupational Safety and Health Convention",
+        "D": "International Whaling Commission st"
+      },
+      "optionsEn": {
+        "A": "Convention on International Trade in Endangered Species of fauna and flora (CITES)",
+        "B": "World Heritage Convention",
+        "C": "Occupational Safety and Health Convention",
+        "D": "International Whaling Commission st"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q33",
+      "qNo": 33,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "101 Constitutional Amendment Act is related with :",
+      "questionEn": "101 Constitutional Amendment Act is related with :",
+      "options": {
+        "A": "Reservation for Economically Weaker Section (EWS)",
+        "B": "Delimitation of Constituencies",
+        "C": "Anti-defection Law",
+        "D": "Nationwide Goods and Services Tax (GST) st"
+      },
+      "optionsEn": {
+        "A": "Reservation for Economically Weaker Section (EWS)",
+        "B": "Delimitation of Constituencies",
+        "C": "Anti-defection Law",
+        "D": "Nationwide Goods and Services Tax (GST) st"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q34",
+      "qNo": 34,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "21 ASEAN – India Summit was held in :",
+      "questionEn": "21 ASEAN – India Summit was held in :",
+      "options": {
+        "A": "Indonesia",
+        "B": "Philippines",
+        "C": "Laos",
+        "D": "Vietnam"
+      },
+      "optionsEn": {
+        "A": "Indonesia",
+        "B": "Philippines",
+        "C": "Laos",
+        "D": "Vietnam"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q35",
+      "qNo": 35,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following rights is/are not included in the ‘Right to Freedom’ under Article 19(1) ? 1. Right of equal opportunities 2. Right to assemble peaceably 3. Right to practise any profession 4. Freedom of speech and expression",
+      "questionEn": "Which of the following rights is/are not included in the ‘Right to Freedom’ under Article 19(1) ? 1. Right of equal opportunities 2. Right to assemble peaceably 3. Right to practise any profession 4. Freedom of speech and expression",
+      "options": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "1 and 3",
+        "D": "Only 4"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "1 and 3",
+        "D": "Only 4"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q36",
+      "qNo": 36,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Fundamental Duties were incorporated in the Constitution on the recommendation of :",
+      "questionEn": "Fundamental Duties were incorporated in the Constitution on the recommendation of :",
+      "options": {
+        "A": "Shah Commission",
+        "B": "Administrative Reforms Commission",
+        "C": "Santhanam Committee",
+        "D": "Swaran Singh Committee"
+      },
+      "optionsEn": {
+        "A": "Shah Commission",
+        "B": "Administrative Reforms Commission",
+        "C": "Santhanam Committee",
+        "D": "Swaran Singh Committee"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q37",
+      "qNo": 37,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements regarding Lokpal and Lokayukta Act, 2013 : 1. The Selection Committee of Lokpal consists of Chairperson of Rajya Sabha. 2. It shall apply to Indian public servants both within and outside India. Which of the above statements is/are correct ?",
+      "questionEn": "Consider the following statements regarding Lokpal and Lokayukta Act, 2013 : 1. The Selection Committee of Lokpal consists of Chairperson of Rajya Sabha. 2. It shall apply to Indian public servants both within and outside India. Which of the above statements is/are correct ?",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q38",
+      "qNo": 38,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following is correct percentage about ASEAN accounting for India’s global trade in 2023-24 ?",
+      "questionEn": "Which one of the following is correct percentage about ASEAN accounting for India’s global trade in 2023-24 ?",
+      "options": {
+        "A": "16 percent of India’s global trade",
+        "B": "11 percent of India’s global trade",
+        "C": "25 percent of India’s global trade",
+        "D": "21 percent of India’s global trade"
+      },
+      "optionsEn": {
+        "A": "16 percent of India’s global trade",
+        "B": "11 percent of India’s global trade",
+        "C": "25 percent of India’s global trade",
+        "D": "21 percent of India’s global trade"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q39",
+      "qNo": 39,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Under Article 32 in which case ‘Wilful non-compliance’ with court order was declared as contempt of the court ?",
+      "questionEn": "Under Article 32 in which case ‘Wilful non-compliance’ with court order was declared as contempt of the court ?",
+      "options": {
+        "A": "Nilabati vs. State of Orissa",
+        "B": "M.L. Sachdev vs. Union of India",
+        "C": "Gracy vs. State of Kerala",
+        "D": "Gopi Aqua vs. Union of India"
+      },
+      "optionsEn": {
+        "A": "Nilabati vs. State of Orissa",
+        "B": "M.L. Sachdev vs. Union of India",
+        "C": "Gracy vs. State of Kerala",
+        "D": "Gopi Aqua vs. Union of India"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q40",
+      "qNo": 40,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following is incorrect about India’s Disarmament Policy in recent decades ?",
+      "questionEn": "Which one of the following is incorrect about India’s Disarmament Policy in recent decades ?",
+      "options": {
+        "A": "India is a party to all five protocols of the CCW.",
+        "B": "India does not support negotiations in the CD on FMCT.",
+        "C": "India is party to CWC.",
+        "D": "India is not a signatory to CTBT."
+      },
+      "optionsEn": {
+        "A": "India is a party to all five protocols of the CCW.",
+        "B": "India does not support negotiations in the CD on FMCT.",
+        "C": "India is party to CWC.",
+        "D": "India is not a signatory to CTBT."
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q42",
+      "qNo": 42,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements about NITI Aayog : 1. It was established on January 1, 2014. 2. It was created by a resolution of Union Cabinet. 3. President of India is the Chairman of NITI Aayog. Which of the above statements is/are true ?",
+      "questionEn": "Consider the following statements about NITI Aayog : 1. It was established on January 1, 2014. 2. It was created by a resolution of Union Cabinet. 3. President of India is the Chairman of NITI Aayog. Which of the above statements is/are true ?",
+      "options": {
+        "A": "1 and 3",
+        "B": "Only 1",
+        "C": "Only 2",
+        "D": "2 and 3"
+      },
+      "optionsEn": {
+        "A": "1 and 3",
+        "B": "Only 1",
+        "C": "Only 2",
+        "D": "2 and 3"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q43",
+      "qNo": 43,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The size of the Council of Ministers was fixed up to 15 percent of the total members of Lok Sabha by which of the following Constitutional Amendments ? st",
+      "questionEn": "The size of the Council of Ministers was fixed up to 15 percent of the total members of Lok Sabha by which of the following Constitutional Amendments ? st",
+      "options": {
+        "A": "91 Constitutional Amendment Act, 2003 nd",
+        "B": "92 Constitutional Amendment Act, 2004 th",
+        "C": "74 Constitutional Amendment Act, 1992 th",
+        "D": "86 Constitutional Amendment Act, 2002"
+      },
+      "optionsEn": {
+        "A": "91 Constitutional Amendment Act, 2003 nd",
+        "B": "92 Constitutional Amendment Act, 2004 th",
+        "C": "74 Constitutional Amendment Act, 1992 th",
+        "D": "86 Constitutional Amendment Act, 2002"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q44",
+      "qNo": 44,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements about mobile courts in Uttarakhand and choose the correct answer from the options given below : 1. Under mobile e-courts project, mobile vans having facilities of court rooms, computer, printer and internet connectivity will visit villages. 2. The idea is to deliver justice at the door steps of the public living particularly in remote areas.",
+      "questionEn": "Consider the following statements about mobile courts in Uttarakhand and choose the correct answer from the options given below : 1. Under mobile e-courts project, mobile vans having facilities of court rooms, computer, printer and internet connectivity will visit villages. 2. The idea is to deliver justice at the door steps of the public living particularly in remote areas.",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2 both",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2 both",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q45",
+      "qNo": 45,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who among the following official can be invited to give his opinion in the Parliament ?",
+      "questionEn": "Who among the following official can be invited to give his opinion in the Parliament ?",
+      "options": {
+        "A": "Auditor General",
+        "B": "Attorney General",
+        "C": "Chief Justice of India",
+        "D": "Governor"
+      },
+      "optionsEn": {
+        "A": "Auditor General",
+        "B": "Attorney General",
+        "C": "Chief Justice of India",
+        "D": "Governor"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q46",
+      "qNo": 46,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements about Uttarakhand Human Rights Commission and choose the correct option from the options given below : 1. Uttarakhand Human Rights Commission came into existence on May 13, 2013. 2. The objectives of UHRC was to bring about greater accountability and transparency in governance.",
+      "questionEn": "Consider the following statements about Uttarakhand Human Rights Commission and choose the correct option from the options given below : 1. Uttarakhand Human Rights Commission came into existence on May 13, 2013. 2. The objectives of UHRC was to bring about greater accountability and transparency in governance.",
+      "options": {
+        "A": "Only 1 is correct.",
+        "B": "Only 2 is correct.",
+        "C": "Both 1 and 2 are correct.",
+        "D": "Neither 1 nor 2 is correct."
+      },
+      "optionsEn": {
+        "A": "Only 1 is correct.",
+        "B": "Only 2 is correct.",
+        "C": "Both 1 and 2 are correct.",
+        "D": "Neither 1 nor 2 is correct."
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q47",
+      "qNo": 47,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who among the following performed the roles of Speaker and Protem Speaker of the State Assembly more than once in Uttarakhand ?",
+      "questionEn": "Who among the following performed the roles of Speaker and Protem Speaker of the State Assembly more than once in Uttarakhand ?",
+      "options": {
+        "A": "Harbans Kapoor",
+        "B": "Govind Singh",
+        "C": "Ajay Bhatt",
+        "D": "Prakash Pant"
+      },
+      "optionsEn": {
+        "A": "Harbans Kapoor",
+        "B": "Govind Singh",
+        "C": "Ajay Bhatt",
+        "D": "Prakash Pant"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q48",
+      "qNo": 48,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Where was the first Asian Mayors’ Conference held in Uttarakhand in 2006 ?",
+      "questionEn": "Where was the first Asian Mayors’ Conference held in Uttarakhand in 2006 ?",
+      "options": {
+        "A": "Haridwar",
+        "B": "Mussoorie",
+        "C": "Dehradun",
+        "D": "Rishikesh"
+      },
+      "optionsEn": {
+        "A": "Haridwar",
+        "B": "Mussoorie",
+        "C": "Dehradun",
+        "D": "Rishikesh"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q49",
+      "qNo": 49,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following records is not maintained by the Panchayats in Uttarakhand ?",
+      "questionEn": "Which of the following records is not maintained by the Panchayats in Uttarakhand ?",
+      "options": {
+        "A": "Health register",
+        "B": "Family register",
+        "C": "Birth-death registration register",
+        "D": "Grant register"
+      },
+      "optionsEn": {
+        "A": "Health register",
+        "B": "Family register",
+        "C": "Birth-death registration register",
+        "D": "Grant register"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q50",
+      "qNo": 50,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which among the following pairs is correctly matched ? 1. Chairman of First Finance Commission – Nityanand Swami 2. First Advocate General of Uttarakhand – Nanda Ballabh Tiwari 3. First Chief Minister of Uttarakhand – Indu Kumar Pandey 4. First Woman Governor of Uttarakhand – Margaret Alva",
+      "questionEn": "Which among the following pairs is correctly matched ? 1. Chairman of First Finance Commission – Nityanand Swami 2. First Advocate General of Uttarakhand – Nanda Ballabh Tiwari 3. First Chief Minister of Uttarakhand – Indu Kumar Pandey 4. First Woman Governor of Uttarakhand – Margaret Alva",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 3",
+        "C": "Only 4",
+        "D": "Both 1 and 3"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 3",
+        "C": "Only 4",
+        "D": "Both 1 and 3"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q51",
+      "qNo": 51,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "In which of the following year were the Jaunsari, Tharu, Bhotia, Buksa and Raji tribes declared Scheduled Tribes in Uttarakhand ?",
+      "questionEn": "In which of the following year were the Jaunsari, Tharu, Bhotia, Buksa and Raji tribes declared Scheduled Tribes in Uttarakhand ?",
+      "options": {
+        "A": "1967",
+        "B": "1968",
+        "C": "1969",
+        "D": "1970"
+      },
+      "optionsEn": {
+        "A": "1967",
+        "B": "1968",
+        "C": "1969",
+        "D": "1970"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q52",
+      "qNo": 52,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "As per IMF’s ‘World Economic Outlook’ – April 2025, India’s nominal GDP in 2025 will be US $ _______ trillion.",
+      "questionEn": "As per IMF’s ‘World Economic Outlook’ – April 2025, India’s nominal GDP in 2025 will be US $ _______ trillion.",
+      "options": {
+        "A": "4.187",
+        "B": "4.871",
+        "C": "5.171",
+        "D": "5.923"
+      },
+      "optionsEn": {
+        "A": "4.187",
+        "B": "4.871",
+        "C": "5.171",
+        "D": "5.923"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q53",
+      "qNo": 53,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements : (1) FEMA came into effect from June 1, 2000. (2) FERA is mainly for external debt liability. Select the correct code with respect to the above statements :",
+      "questionEn": "Consider the following statements : (1) FEMA came into effect from June 1, 2000. (2) FERA is mainly for external debt liability. Select the correct code with respect to the above statements :",
+      "options": {
+        "A": "Statements (1) and (2) are correct and statement (2) explains statement (1).",
+        "B": "Statements (1) and (2) are correct and statement (2) does not explain statement (1).",
+        "C": "Statement (1) is true, but statement (2) is false.",
+        "D": "Statement (1) is false, but statement (2) is true."
+      },
+      "optionsEn": {
+        "A": "Statements (1) and (2) are correct and statement (2) explains statement (1).",
+        "B": "Statements (1) and (2) are correct and statement (2) does not explain statement (1).",
+        "C": "Statement (1) is true, but statement (2) is false.",
+        "D": "Statement (1) is false, but statement (2) is true."
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q54",
+      "qNo": 54,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements with reference to Uttarakhand and choose the correct answer : 1. The executive of Uttarakhand includes Governor as the head of the state. 2. It also includes the Chief Minister and his/her council of ministers.",
+      "questionEn": "Consider the following statements with reference to Uttarakhand and choose the correct answer : 1. The executive of Uttarakhand includes Governor as the head of the state. 2. It also includes the Chief Minister and his/her council of ministers.",
+      "options": {
+        "A": "Only 1 is correct.",
+        "B": "Both 1 and 2 are correct.",
+        "C": "Only 2 is correct.",
+        "D": "Neither 1 nor 2 is correct."
+      },
+      "optionsEn": {
+        "A": "Only 1 is correct.",
+        "B": "Both 1 and 2 are correct.",
+        "C": "Only 2 is correct.",
+        "D": "Neither 1 nor 2 is correct."
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q55",
+      "qNo": 55,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statements is/are correct about Global Environment Facility (GEF) ? 1. Pilot GEF was agreed to setup in 1990. 2. UNDP, UNEP and the World Bank were the initial partners in implementing GEF projects. 3. India is both donor and a recipient of GEF.",
+      "questionEn": "Which of the following statements is/are correct about Global Environment Facility (GEF) ? 1. Pilot GEF was agreed to setup in 1990. 2. UNDP, UNEP and the World Bank were the initial partners in implementing GEF projects. 3. India is both donor and a recipient of GEF.",
+      "options": {
+        "A": "Only 2",
+        "B": "2 and 3",
+        "C": "1 and 2",
+        "D": "All of the above statements th"
+      },
+      "optionsEn": {
+        "A": "Only 2",
+        "B": "2 and 3",
+        "C": "1 and 2",
+        "D": "All of the above statements th"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q56",
+      "qNo": 56,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The 13 World Trade Organisation’s Ministerial Conference (MC-13) was held in _____.",
+      "questionEn": "The 13 World Trade Organisation’s Ministerial Conference (MC-13) was held in _____.",
+      "options": {
+        "A": "Geneva",
+        "B": "Abu Dhabi",
+        "C": "Buenos Aires",
+        "D": "Cameroon"
+      },
+      "optionsEn": {
+        "A": "Geneva",
+        "B": "Abu Dhabi",
+        "C": "Buenos Aires",
+        "D": "Cameroon"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q57",
+      "qNo": 57,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "According to NITI Aayog’s SDG India Index 2023-24, which state/states has the highest SDG index score ? 1. Kerala 2. Uttarakhand 3. Goa 4. Tamil Nadu",
+      "questionEn": "According to NITI Aayog’s SDG India Index 2023-24, which state/states has the highest SDG index score ? 1. Kerala 2. Uttarakhand 3. Goa 4. Tamil Nadu",
+      "options": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "2 and 3",
+        "D": "3 and 4"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "2 and 3",
+        "D": "3 and 4"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q58",
+      "qNo": 58,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What is the correct descending order of share of following components in Indian Foreign Exchange Reserves in March, 2025, starting from largest to smallest ? 1. Gold Reserves 2. Foreign Currency Assets 3. Reserve position with the IMF 4. SDRs",
+      "questionEn": "What is the correct descending order of share of following components in Indian Foreign Exchange Reserves in March, 2025, starting from largest to smallest ? 1. Gold Reserves 2. Foreign Currency Assets 3. Reserve position with the IMF 4. SDRs",
+      "options": {
+        "A": "1, 2, 3, 4",
+        "B": "3, 2, 1, 4",
+        "C": "2, 1, 4, 3",
+        "D": "4, 3, 2, 1"
+      },
+      "optionsEn": {
+        "A": "1, 2, 3, 4",
+        "B": "3, 2, 1, 4",
+        "C": "2, 1, 4, 3",
+        "D": "4, 3, 2, 1"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q59",
+      "qNo": 59,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who had used the concept of “Jail cost of living” to estimate poverty line in India ?",
+      "questionEn": "Who had used the concept of “Jail cost of living” to estimate poverty line in India ?",
+      "options": {
+        "A": "Dadabhai Naoroji",
+        "B": "Mahatma Gandhi",
+        "C": "C.D. Deshmukh",
+        "D": "Vallabh Bhai Patel"
+      },
+      "optionsEn": {
+        "A": "Dadabhai Naoroji",
+        "B": "Mahatma Gandhi",
+        "C": "C.D. Deshmukh",
+        "D": "Vallabh Bhai Patel"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q60",
+      "qNo": 60,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which state has topped the ranking in the Fiscal Health Index-2025 of NITI Aayog for the financial year 2022-23 ?",
+      "questionEn": "Which state has topped the ranking in the Fiscal Health Index-2025 of NITI Aayog for the financial year 2022-23 ?",
+      "options": {
+        "A": "Odisha",
+        "B": "Goa",
+        "C": "Kerala",
+        "D": "Chhattisgarh"
+      },
+      "optionsEn": {
+        "A": "Odisha",
+        "B": "Goa",
+        "C": "Kerala",
+        "D": "Chhattisgarh"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q61",
+      "qNo": 61,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Arrange the following social welfare schemes in chronological order : i. Integrated Rural Development Programme (IRDP) ii. Rural Employment Generation Programme (REGP) iii. Prime Minister Rojgar Yojana (PMRY) iv. Rural Landless Employment Guarantee Programme (RLEGP)",
+      "questionEn": "Arrange the following social welfare schemes in chronological order : i. Integrated Rural Development Programme (IRDP) ii. Rural Employment Generation Programme (REGP) iii. Prime Minister Rojgar Yojana (PMRY) iv. Rural Landless Employment Guarantee Programme (RLEGP)",
+      "options": {
+        "A": "ii, i, iv, iii",
+        "B": "i, iv, iii, ii",
+        "C": "iii, ii, i, iv",
+        "D": "iv, iii, ii, i"
+      },
+      "optionsEn": {
+        "A": "ii, i, iv, iii",
+        "B": "i, iv, iii, ii",
+        "C": "iii, ii, i, iv",
+        "D": "iv, iii, ii, i"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q62",
+      "qNo": 62,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is not an indicator for the dimension of Standard of Living in India’s National Multidimensional Poverty Index ?",
+      "questionEn": "Which of the following is not an indicator for the dimension of Standard of Living in India’s National Multidimensional Poverty Index ?",
+      "options": {
+        "A": "Cooking fuel",
+        "B": "Drinking water",
+        "C": "Years of schooling",
+        "D": "Sanitation"
+      },
+      "optionsEn": {
+        "A": "Cooking fuel",
+        "B": "Drinking water",
+        "C": "Years of schooling",
+        "D": "Sanitation"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q63",
+      "qNo": 63,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "With reference to the United Nations Climate Conferences, match the location where session of Conference Of Parties (COP) was/will be held : Session Location 1. COP 27 A. Belem 2. COP 28 B. Baku 3. COP 29 C. Dubai 4. COP 30 D. Sharm El-Sheikh",
+      "questionEn": "With reference to the United Nations Climate Conferences, match the location where session of Conference Of Parties (COP) was/will be held : Session Location 1. COP 27 A. Belem 2. COP 28 B. Baku 3. COP 29 C. Dubai 4. COP 30 D. Sharm El-Sheikh",
+      "options": {
+        "A": "1-A, 2-B, 3-C, 4-D",
+        "B": "1-B, 2-C, 3-D, 4-A",
+        "C": "1-C, 2-D, 3-A, 4-B",
+        "D": "1-D, 2-C, 3-B, 4-A"
+      },
+      "optionsEn": {
+        "A": "1-A, 2-B, 3-C, 4-D",
+        "B": "1-B, 2-C, 3-D, 4-A",
+        "C": "1-C, 2-D, 3-A, 4-B",
+        "D": "1-D, 2-C, 3-B, 4-A"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q64",
+      "qNo": 64,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Where is the Herbal Research and Development Institute of Uttarakhand situated ?",
+      "questionEn": "Where is the Herbal Research and Development Institute of Uttarakhand situated ?",
+      "options": {
+        "A": "Jageshwar",
+        "B": "Gopeshwar",
+        "C": "Ramnagar",
+        "D": "Bageshwar"
+      },
+      "optionsEn": {
+        "A": "Jageshwar",
+        "B": "Gopeshwar",
+        "C": "Ramnagar",
+        "D": "Bageshwar"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q65",
+      "qNo": 65,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "As per Uttarakhand Budget 2025-26, the amount allocated for Char Dham Road network improvement is _____.",
+      "questionEn": "As per Uttarakhand Budget 2025-26, the amount allocated for Char Dham Road network improvement is _____.",
+      "options": {
+        "A": "` 20 Crores",
+        "B": "` 10 Crores",
+        "C": "` 15 Crores",
+        "D": "` 25 Crores"
+      },
+      "optionsEn": {
+        "A": "` 20 Crores",
+        "B": "` 10 Crores",
+        "C": "` 15 Crores",
+        "D": "` 25 Crores"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q66",
+      "qNo": 66,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements according to Uttarakhand Census – 2011 : 1. Rudraprayag district has the least population in Uttarakhand. 2. Nainital district is at the third place in terms of population in state of Uttarakhand. 3. Sex-ratio in Uttarakhand is 963. 4. The population density of Uttarakhand is 189. Which statement/statements is/are correct from above ?",
+      "questionEn": "Consider the following statements according to Uttarakhand Census – 2011 : 1. Rudraprayag district has the least population in Uttarakhand. 2. Nainital district is at the third place in terms of population in state of Uttarakhand. 3. Sex-ratio in Uttarakhand is 963. 4. The population density of Uttarakhand is 189. Which statement/statements is/are correct from above ?",
+      "options": {
+        "A": "Only 2 is correct.",
+        "B": "Only 1, 2 and 3 are correct.",
+        "C": "Only 1, 3 and 4 are correct.",
+        "D": "Only 3 is correct."
+      },
+      "optionsEn": {
+        "A": "Only 2 is correct.",
+        "B": "Only 1, 2 and 3 are correct.",
+        "C": "Only 1, 3 and 4 are correct.",
+        "D": "Only 3 is correct."
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q67",
+      "qNo": 67,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "According to Uttarakhand Economic Survey 2024-25, what was the projected growth rate of the Gross State Domestic Product (at constant prices) of Uttarakhand in 2024-25 ?",
+      "questionEn": "According to Uttarakhand Economic Survey 2024-25, what was the projected growth rate of the Gross State Domestic Product (at constant prices) of Uttarakhand in 2024-25 ?",
+      "options": {
+        "A": "6.31 ",
+        "B": "8.52 ",
+        "C": "6.61 ",
+        "D": "4.22 "
+      },
+      "optionsEn": {
+        "A": "6.31 ",
+        "B": "8.52 ",
+        "C": "6.61 ",
+        "D": "4.22 "
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q68",
+      "qNo": 68,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "In Uttarakhand, where is the unit of Hindustan Machine Tools situated ?",
+      "questionEn": "In Uttarakhand, where is the unit of Hindustan Machine Tools situated ?",
+      "options": {
+        "A": "Ranibagh",
+        "B": "Ranipur",
+        "C": "Kashipur",
+        "D": "Ranikhet"
+      },
+      "optionsEn": {
+        "A": "Ranibagh",
+        "B": "Ranipur",
+        "C": "Kashipur",
+        "D": "Ranikhet"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q69",
+      "qNo": 69,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The craft products of the Uttarakhand state are sold by which brand name ?",
+      "questionEn": "The craft products of the Uttarakhand state are sold by which brand name ?",
+      "options": {
+        "A": "Himbant Brand",
+        "B": "Devbhoomi Brand",
+        "C": "Chardham Brand",
+        "D": "Himadri Brand th"
+      },
+      "optionsEn": {
+        "A": "Himbant Brand",
+        "B": "Devbhoomi Brand",
+        "C": "Chardham Brand",
+        "D": "Himadri Brand th"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q71",
+      "qNo": 71,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What is the score of Uttarakhand in NITI Aayog’s SDG India Index, 2023-24 ?",
+      "questionEn": "What is the score of Uttarakhand in NITI Aayog’s SDG India Index, 2023-24 ?",
+      "options": {
+        "A": "79",
+        "B": "89",
+        "C": "69",
+        "D": "49"
+      },
+      "optionsEn": {
+        "A": "79",
+        "B": "89",
+        "C": "69",
+        "D": "49"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q72",
+      "qNo": 72,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What is the Boolean expression for a NAND gate ?",
+      "questionEn": "What is the Boolean expression for a NAND gate ?",
+      "options": {
+        "A": "(A + B)'",
+        "B": "(A  B)'",
+        "C": "A + B",
+        "D": "A  B"
+      },
+      "optionsEn": {
+        "A": "(A + B)'",
+        "B": "(A  B)'",
+        "C": "A + B",
+        "D": "A  B"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q73",
+      "qNo": 73,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is used to measure the speed of computer’s processor ?",
+      "questionEn": "Which of the following is used to measure the speed of computer’s processor ?",
+      "options": {
+        "A": "Byte",
+        "B": "Bit",
+        "C": "Hertz",
+        "D": "Pixel"
+      },
+      "optionsEn": {
+        "A": "Byte",
+        "B": "Bit",
+        "C": "Hertz",
+        "D": "Pixel"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q74",
+      "qNo": 74,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which application software is used for sending and receiving e-mails ?",
+      "questionEn": "Which application software is used for sending and receiving e-mails ?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "Microsoft Outlook",
+        "C": "Microsoft Excel",
+        "D": "Microsoft Access"
+      },
+      "optionsEn": {
+        "A": "Microsoft Word",
+        "B": "Microsoft Outlook",
+        "C": "Microsoft Excel",
+        "D": "Microsoft Access"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q75",
+      "qNo": 75,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What does acronym PaaS stand for in cloud computing ?",
+      "questionEn": "What does acronym PaaS stand for in cloud computing ?",
+      "options": {
+        "A": "Platform as a Service",
+        "B": "Program as a Service",
+        "C": "Product as a Service",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Platform as a Service",
+        "B": "Program as a Service",
+        "C": "Product as a Service",
+        "D": "None of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q76",
+      "qNo": 76,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Bulk Modulus for a perfectly rigid body is",
+      "questionEn": "Bulk Modulus for a perfectly rigid body is",
+      "options": {
+        "A": "Infinite",
+        "B": "Zero",
+        "C": "Unity",
+        "D": "Some finite low value"
+      },
+      "optionsEn": {
+        "A": "Infinite",
+        "B": "Zero",
+        "C": "Unity",
+        "D": "Some finite low value"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q77",
+      "qNo": 77,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which five year plan was focused on inclusive growth ? th th th th",
+      "questionEn": "Which five year plan was focused on inclusive growth ? th th th th",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "8",
+        "D": "11"
+      },
+      "optionsEn": {
+        "A": "9",
+        "B": "10",
+        "C": "8",
+        "D": "11"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q78",
+      "qNo": 78,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements : 1. The coefficient of linear expansion has dimension K –1 . 2. The coefficient of volume expansion has dimension K –1 .",
+      "questionEn": "Consider the following statements : 1. The coefficient of linear expansion has dimension K –1 . 2. The coefficient of volume expansion has dimension K –1 .",
+      "options": {
+        "A": "Both 1 and 2 are correct.",
+        "B": "1 is correct but 2 is wrong.",
+        "C": "2 is correct but 1 is wrong.",
+        "D": "Both 1 and 2 are wrong."
+      },
+      "optionsEn": {
+        "A": "Both 1 and 2 are correct.",
+        "B": "1 is correct but 2 is wrong.",
+        "C": "2 is correct but 1 is wrong.",
+        "D": "Both 1 and 2 are wrong."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q79",
+      "qNo": 79,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "When milk is converted into curd, the sour taste is due to :",
+      "questionEn": "When milk is converted into curd, the sour taste is due to :",
+      "options": {
+        "A": "Acetic acid",
+        "B": "Citric acid",
+        "C": "Lactic acid",
+        "D": "Tartaric acid"
+      },
+      "optionsEn": {
+        "A": "Acetic acid",
+        "B": "Citric acid",
+        "C": "Lactic acid",
+        "D": "Tartaric acid"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q80",
+      "qNo": 80,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The moderator used in nuclear reactor is :",
+      "questionEn": "The moderator used in nuclear reactor is :",
+      "options": {
+        "A": "U 2 O",
+        "B": "D 2 O",
+        "C": "Na 2 O",
+        "D": "C l 2 O"
+      },
+      "optionsEn": {
+        "A": "U 2 O",
+        "B": "D 2 O",
+        "C": "Na 2 O",
+        "D": "C l 2 O"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q81",
+      "qNo": 81,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The marble of Taj Mahal is getting discoloured and lustureless due to :",
+      "questionEn": "The marble of Taj Mahal is getting discoloured and lustureless due to :",
+      "options": {
+        "A": "Acid rain",
+        "B": "Ozone layer",
+        "C": "Methane",
+        "D": "Fog"
+      },
+      "optionsEn": {
+        "A": "Acid rain",
+        "B": "Ozone layer",
+        "C": "Methane",
+        "D": "Fog"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q82",
+      "qNo": 82,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The thickness of ozone layer from base to top of atmosphere is measured in :",
+      "questionEn": "The thickness of ozone layer from base to top of atmosphere is measured in :",
+      "options": {
+        "A": "Dobson unit",
+        "B": "Decibel unit",
+        "C": "Angstrom unit",
+        "D": "Centigrade unit"
+      },
+      "optionsEn": {
+        "A": "Dobson unit",
+        "B": "Decibel unit",
+        "C": "Angstrom unit",
+        "D": "Centigrade unit"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q83",
+      "qNo": 83,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The rate at which solar energy is stored in green plants to be used as food is called :",
+      "questionEn": "The rate at which solar energy is stored in green plants to be used as food is called :",
+      "options": {
+        "A": "Primary productivity",
+        "B": "Secondary productivity",
+        "C": "Tertiary productivity",
+        "D": "Respiration"
+      },
+      "optionsEn": {
+        "A": "Primary productivity",
+        "B": "Secondary productivity",
+        "C": "Tertiary productivity",
+        "D": "Respiration"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q84",
+      "qNo": 84,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The interaction, in which one organism is benefitted and the other is neither harmed nor benefitted, is called :",
+      "questionEn": "The interaction, in which one organism is benefitted and the other is neither harmed nor benefitted, is called :",
+      "options": {
+        "A": "Symbiosis",
+        "B": "Commensalism",
+        "C": "Parasitism",
+        "D": "Exploitation"
+      },
+      "optionsEn": {
+        "A": "Symbiosis",
+        "B": "Commensalism",
+        "C": "Parasitism",
+        "D": "Exploitation"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q85",
+      "qNo": 85,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements about Nanda Devi Biosphere Reserve : 1. It is World Heritage Site. 2. Its inhabitants include snow leopard, musk deer and blue sheep. Choose the correct answer using following options :",
+      "questionEn": "Consider the following statements about Nanda Devi Biosphere Reserve : 1. It is World Heritage Site. 2. Its inhabitants include snow leopard, musk deer and blue sheep. Choose the correct answer using following options :",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2 both",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2 both",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q86",
+      "qNo": 86,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Match the items given in Column-I and II : Column – I Column – II A. Biomagnification 1. Synthesis of ozone B. Electrostatic precipitation 2. Solid waste C. Landfills 3. Concentration build up at successive trophic levels D. Stratosphere 4. Particulate matter Codes : A B C D",
+      "questionEn": "Match the items given in Column-I and II : Column – I Column – II A. Biomagnification 1. Synthesis of ozone B. Electrostatic precipitation 2. Solid waste C. Landfills 3. Concentration build up at successive trophic levels D. Stratosphere 4. Particulate matter Codes : A B C D",
+      "options": {
+        "A": "3 4 2 1",
+        "B": "1 2 3 4",
+        "C": "2 1 4 3",
+        "D": "4 3 1 2"
+      },
+      "optionsEn": {
+        "A": "3 4 2 1",
+        "B": "1 2 3 4",
+        "C": "2 1 4 3",
+        "D": "4 3 1 2"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q87",
+      "qNo": 87,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements : Statement I : Light travels faster in air than in water. Statement II : Refractive index of air is greater than that of water.",
+      "questionEn": "Consider the following statements : Statement I : Light travels faster in air than in water. Statement II : Refractive index of air is greater than that of water.",
+      "options": {
+        "A": "Statement I is correct, statement II is wrong.",
+        "B": "Statement I is wrong, statement II is correct.",
+        "C": "Both statements are correct, statement II is the correct explanation of statement I.",
+        "D": "Both statements are correct, statement II is not the correct explanation of statement I."
+      },
+      "optionsEn": {
+        "A": "Statement I is correct, statement II is wrong.",
+        "B": "Statement I is wrong, statement II is correct.",
+        "C": "Both statements are correct, statement II is the correct explanation of statement I.",
+        "D": "Both statements are correct, statement II is not the correct explanation of statement I."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q88",
+      "qNo": 88,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Transformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents are called :",
+      "questionEn": "Transformation of normal cells into cancerous neoplastic cells may be induced by physical, chemical or biological agents are called :",
+      "options": {
+        "A": "Carcinogens",
+        "B": "Metastasis",
+        "C": "Allergy",
+        "D": "AIDS"
+      },
+      "optionsEn": {
+        "A": "Carcinogens",
+        "B": "Metastasis",
+        "C": "Allergy",
+        "D": "AIDS"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q89",
+      "qNo": 89,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which pair is not correctly matched ?",
+      "questionEn": "Which pair is not correctly matched ?",
+      "options": {
+        "A": "Fertilization - Gametes",
+        "B": "Triple Fusion - Double fertilization",
+        "C": "Plumule - Root tip",
+        "D": "Embryo sac - Female gametophyte"
+      },
+      "optionsEn": {
+        "A": "Fertilization - Gametes",
+        "B": "Triple Fusion - Double fertilization",
+        "C": "Plumule - Root tip",
+        "D": "Embryo sac - Female gametophyte"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q90",
+      "qNo": 90,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Penicillin was discovered by :",
+      "questionEn": "Penicillin was discovered by :",
+      "options": {
+        "A": "E.J. Butler",
+        "B": "Waldeyer Fleming",
+        "C": "Alexander Fleming",
+        "D": "Robert Hooke"
+      },
+      "optionsEn": {
+        "A": "E.J. Butler",
+        "B": "Waldeyer Fleming",
+        "C": "Alexander Fleming",
+        "D": "Robert Hooke"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q91",
+      "qNo": 91,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Correct hierarchy of classification of plants is :",
+      "questionEn": "Correct hierarchy of classification of plants is :",
+      "options": {
+        "A": "Class-Order-Family-Genus-Species",
+        "B": "Family-Order-Class-Genus-Species",
+        "C": "Order-Class-Genus-Family-Species",
+        "D": "Genus-Family-Class-Order-Species"
+      },
+      "optionsEn": {
+        "A": "Class-Order-Family-Genus-Species",
+        "B": "Family-Order-Class-Genus-Species",
+        "C": "Order-Class-Genus-Family-Species",
+        "D": "Genus-Family-Class-Order-Species"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q92",
+      "qNo": 92,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What was the key focus of the Waqf Amendment Bill introduced in April, 2025 ?",
+      "questionEn": "What was the key focus of the Waqf Amendment Bill introduced in April, 2025 ?",
+      "options": {
+        "A": "Privatisation of Waqf properties",
+        "B": "Enhancing transparency and ensuring better governance of Waqf properties",
+        "C": "Abolishing Waqf boards",
+        "D": "Nationalization of religious institutions"
+      },
+      "optionsEn": {
+        "A": "Privatisation of Waqf properties",
+        "B": "Enhancing transparency and ensuring better governance of Waqf properties",
+        "C": "Abolishing Waqf boards",
+        "D": "Nationalization of religious institutions"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q93",
+      "qNo": 93,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which programme was approved by the Union Cabinet in April, 2025 to develop border villages ?",
+      "questionEn": "Which programme was approved by the Union Cabinet in April, 2025 to develop border villages ?",
+      "options": {
+        "A": "Sansad Adarsh Gram Yojana",
+        "B": "Vibrant Villages Programme-II (VVP-II)",
+        "C": "Pradhan Mantri Gram Sadak Yojana",
+        "D": "Deendayal Upadhayay Grameen Kaushalya Yojana"
+      },
+      "optionsEn": {
+        "A": "Sansad Adarsh Gram Yojana",
+        "B": "Vibrant Villages Programme-II (VVP-II)",
+        "C": "Pradhan Mantri Gram Sadak Yojana",
+        "D": "Deendayal Upadhayay Grameen Kaushalya Yojana"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q94",
+      "qNo": 94,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What was the primary objective of the ‘Poshan Pakhwada’ event observed in April, 2025 ?",
+      "questionEn": "What was the primary objective of the ‘Poshan Pakhwada’ event observed in April, 2025 ?",
+      "options": {
+        "A": "To promote yoga and physical fitness",
+        "B": "To improve nutrition across India, especially for women and children",
+        "C": "To launch new healthcare infrastructure projects",
+        "D": "To conduct nationwide vaccination drive"
+      },
+      "optionsEn": {
+        "A": "To promote yoga and physical fitness",
+        "B": "To improve nutrition across India, especially for women and children",
+        "C": "To launch new healthcare infrastructure projects",
+        "D": "To conduct nationwide vaccination drive"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q95",
+      "qNo": 95,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "ISRO’s module reentered the atmosphere and impacted the Indian Ocean on April 4, 2025. Name the module.",
+      "questionEn": "ISRO’s module reentered the atmosphere and impacted the Indian Ocean on April 4, 2025. Name the module.",
+      "options": {
+        "A": "POEM-X-R",
+        "B": "POEM-4",
+        "C": "POEM-6",
+        "D": "POEM-K"
+      },
+      "optionsEn": {
+        "A": "POEM-X-R",
+        "B": "POEM-4",
+        "C": "POEM-6",
+        "D": "POEM-K"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q96",
+      "qNo": 96,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "In March, 2025, the Indian Government announced the merger of how many Regional Rural Banks (RRBs) under the “one state, one RRB” initiative ?",
+      "questionEn": "In March, 2025, the Indian Government announced the merger of how many Regional Rural Banks (RRBs) under the “one state, one RRB” initiative ?",
+      "options": {
+        "A": "15",
+        "B": "20",
+        "C": "26",
+        "D": "30"
+      },
+      "optionsEn": {
+        "A": "15",
+        "B": "20",
+        "C": "26",
+        "D": "30"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q97",
+      "qNo": 97,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "A key focus of Viksit Bharat Yatra is to disseminate information and facilitate access to which of the following areas ?",
+      "questionEn": "A key focus of Viksit Bharat Yatra is to disseminate information and facilitate access to which of the following areas ?",
+      "options": {
+        "A": "Environmental conservation efforts",
+        "B": "Space exploration advancements",
+        "C": "Welfare and development schemes",
+        "D": "Promotion of traditional arts and crafts"
+      },
+      "optionsEn": {
+        "A": "Environmental conservation efforts",
+        "B": "Space exploration advancements",
+        "C": "Welfare and development schemes",
+        "D": "Promotion of traditional arts and crafts"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q98",
+      "qNo": 98,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statements about causes of biodiversity loss is/are correct ? 1. Habitat loss and fragmentation are the most important cause driving animals and plants to extinction. 2. Human activities lead to over-exploitation of natural resources. 3. When a species becomes extinct, the plant and animal species associated with it do not become extinct. Choose the correct answer using following options :",
+      "questionEn": "Which of the following statements about causes of biodiversity loss is/are correct ? 1. Habitat loss and fragmentation are the most important cause driving animals and plants to extinction. 2. Human activities lead to over-exploitation of natural resources. 3. When a species becomes extinct, the plant and animal species associated with it do not become extinct. Choose the correct answer using following options :",
+      "options": {
+        "A": "Only 3",
+        "B": "Only 1",
+        "C": "1 and 2 both",
+        "D": "Only 2"
+      },
+      "optionsEn": {
+        "A": "Only 3",
+        "B": "Only 1",
+        "C": "1 and 2 both",
+        "D": "Only 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q99",
+      "qNo": 99,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which International Summit did Prime Minister Narendra Modi attend in Bangkok in April, 2025 ?",
+      "questionEn": "Which International Summit did Prime Minister Narendra Modi attend in Bangkok in April, 2025 ?",
+      "options": {
+        "A": "ASEAN Summit",
+        "B": "SAARC Summit",
+        "C": "BIMSTEC Summit",
+        "D": "G-20 Summit"
+      },
+      "optionsEn": {
+        "A": "ASEAN Summit",
+        "B": "SAARC Summit",
+        "C": "BIMSTEC Summit",
+        "D": "G-20 Summit"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q100",
+      "qNo": 100,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which historic site in Jamaica faced threats from coastal erosion and storm surges, prompting UNESCO to launch a conservation project in early 2025 ?",
+      "questionEn": "Which historic site in Jamaica faced threats from coastal erosion and storm surges, prompting UNESCO to launch a conservation project in early 2025 ?",
+      "options": {
+        "A": "Port Royal Naval Hospital",
+        "B": "Rose Hall Great House",
+        "C": "Blue and John Crow Mountains",
+        "D": "Devon House"
+      },
+      "optionsEn": {
+        "A": "Port Royal Naval Hospital",
+        "B": "Rose Hall Great House",
+        "C": "Blue and John Crow Mountains",
+        "D": "Devon House"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q101",
+      "qNo": 101,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which Singapore–based student won the Breakthrough Junior Challenge Award in April, 2025 for the work in Mechanogenetic cellular engineering ?",
+      "questionEn": "Which Singapore–based student won the Breakthrough Junior Challenge Award in April, 2025 for the work in Mechanogenetic cellular engineering ?",
+      "options": {
+        "A": "Jasmine Eyal",
+        "B": "Amanda Chen",
+        "C": "Priya Natrajan",
+        "D": "Li Wei"
+      },
+      "optionsEn": {
+        "A": "Jasmine Eyal",
+        "B": "Amanda Chen",
+        "C": "Priya Natrajan",
+        "D": "Li Wei"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q102",
+      "qNo": 102,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following countries are members of the BRICS ? 1. India 2. Indonesia 3. Iran 4. Egypt 5. Ethiopia Select the correct answer :",
+      "questionEn": "Which of the following countries are members of the BRICS ? 1. India 2. Indonesia 3. Iran 4. Egypt 5. Ethiopia Select the correct answer :",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1, 3, 4 and 5",
+        "D": "1, 2, 3, 4 and 5"
+      },
+      "optionsEn": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1, 3, 4 and 5",
+        "D": "1, 2, 3, 4 and 5"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q103",
+      "qNo": 103,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "In January, 2025, the UN High Commissioner for Human Rights appealed for how much funding to support Human Rights Worldwide ?",
+      "questionEn": "In January, 2025, the UN High Commissioner for Human Rights appealed for how much funding to support Human Rights Worldwide ?",
+      "options": {
+        "A": "$ 300 Million",
+        "B": "$ 400 Million",
+        "C": "$ 500 Million",
+        "D": "$ 600 Million"
+      },
+      "optionsEn": {
+        "A": "$ 300 Million",
+        "B": "$ 400 Million",
+        "C": "$ 500 Million",
+        "D": "$ 600 Million"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q104",
+      "qNo": 104,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What is the objective of ‘DigiLocker’ service ?",
+      "questionEn": "What is the objective of ‘DigiLocker’ service ?",
+      "options": {
+        "A": "Provide cloud storage for personal documents",
+        "B": "Offer online banking services",
+        "C": "Facilitate online shopping",
+        "D": "Enable video-conferencing with government officers"
+      },
+      "optionsEn": {
+        "A": "Provide cloud storage for personal documents",
+        "B": "Offer online banking services",
+        "C": "Facilitate online shopping",
+        "D": "Enable video-conferencing with government officers"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q105",
+      "qNo": 105,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The United Nations has designated the year 2025 as the international year of which scientific field ?",
+      "questionEn": "The United Nations has designated the year 2025 as the international year of which scientific field ?",
+      "options": {
+        "A": "Artificial Intelligence",
+        "B": "Quantum Science and Technology",
+        "C": "Biotechnology",
+        "D": "Renewable Energy"
+      },
+      "optionsEn": {
+        "A": "Artificial Intelligence",
+        "B": "Quantum Science and Technology",
+        "C": "Biotechnology",
+        "D": "Renewable Energy"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q106",
+      "qNo": 106,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following technologies is used to create personalized medicine based on a patient’s genetic make up ?",
+      "questionEn": "Which of the following technologies is used to create personalized medicine based on a patient’s genetic make up ?",
+      "options": {
+        "A": "CRISPR",
+        "B": "Nanotechnology",
+        "C": "Robotics",
+        "D": "Bioprinting"
+      },
+      "optionsEn": {
+        "A": "CRISPR",
+        "B": "Nanotechnology",
+        "C": "Robotics",
+        "D": "Bioprinting"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q107",
+      "qNo": 107,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following is incorrect about Uttarakhand’s first nano-fabrication facility for semiconductor research setup by I.I.T. Roorkee ?",
+      "questionEn": "Which one of the following is incorrect about Uttarakhand’s first nano-fabrication facility for semiconductor research setup by I.I.T. Roorkee ?",
+      "options": {
+        "A": "It complements Government’s semiconductor mission.",
+        "B": "It complements Government’s Sumudrayan mission.",
+        "C": "It complements Government’s Nano mission.",
+        "D": "It supports research in quantum mission."
+      },
+      "optionsEn": {
+        "A": "It complements Government’s semiconductor mission.",
+        "B": "It complements Government’s Sumudrayan mission.",
+        "C": "It complements Government’s Nano mission.",
+        "D": "It supports research in quantum mission."
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q108",
+      "qNo": 108,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following is incorrect about the event ‘Surya Dev Bhoomi Challenge’ organized by the Indian Army and the Uttarakhand Government ?",
+      "questionEn": "Which one of the following is incorrect about the event ‘Surya Dev Bhoomi Challenge’ organized by the Indian Army and the Uttarakhand Government ?",
+      "options": {
+        "A": "Around 150 members from Army and civilians participated.",
+        "B": "It featured 210 km high-altitude cycling.",
+        "C": "It included 37 km intense trail run.",
+        "D": "It was followed by an 8 km road run."
+      },
+      "optionsEn": {
+        "A": "Around 150 members from Army and civilians participated.",
+        "B": "It featured 210 km high-altitude cycling.",
+        "C": "It included 37 km intense trail run.",
+        "D": "It was followed by an 8 km road run."
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q109",
+      "qNo": 109,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What is the title of Pope Francis’ autobiography, released in January, 2025 ?",
+      "questionEn": "What is the title of Pope Francis’ autobiography, released in January, 2025 ?",
+      "options": {
+        "A": "The Journey",
+        "B": "Hope",
+        "C": "Faith and Leadership",
+        "D": "The Pontiffs Path"
+      },
+      "optionsEn": {
+        "A": "The Journey",
+        "B": "Hope",
+        "C": "Faith and Leadership",
+        "D": "The Pontiffs Path"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q110",
+      "qNo": 110,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who among the following received Padma Shri Award in 2025 for social work from Uttarakhand ?",
+      "questionEn": "Who among the following received Padma Shri Award in 2025 for social work from Uttarakhand ?",
+      "options": {
+        "A": "Dr. Yashwant Singh Katoch",
+        "B": "Dr. Madhuri Barthwal",
+        "C": "Smt. Radha Bahin Bhatt",
+        "D": "Shri Hugh and Colleen Gantzer (Posthumously)"
+      },
+      "optionsEn": {
+        "A": "Dr. Yashwant Singh Katoch",
+        "B": "Dr. Madhuri Barthwal",
+        "C": "Smt. Radha Bahin Bhatt",
+        "D": "Shri Hugh and Colleen Gantzer (Posthumously)"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q111",
+      "qNo": 111,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following is incorrectly matched about Central Government Institutes located in Uttarakhand ?",
+      "questionEn": "Which of the following is incorrectly matched about Central Government Institutes located in Uttarakhand ?",
+      "options": {
+        "A": "Archaeological Survey of India – Dehradun",
+        "B": "National Institute of Hydrology – Roorkee",
+        "C": "Forest Research Institute – Dehradun",
+        "D": "Directorate of Coldwater Fisheries Research – Haldwani"
+      },
+      "optionsEn": {
+        "A": "Archaeological Survey of India – Dehradun",
+        "B": "National Institute of Hydrology – Roorkee",
+        "C": "Forest Research Institute – Dehradun",
+        "D": "Directorate of Coldwater Fisheries Research – Haldwani"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q112",
+      "qNo": 112,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following is incorrectly matched about festivals/exhibitions/expos held in Uttarakhand in 2025 ?",
+      "questionEn": "Which one of the following is incorrectly matched about festivals/exhibitions/expos held in Uttarakhand in 2025 ?",
+      "options": {
+        "A": "C.I.I. Uttarakhand Industrial Summit and Expo – Haridwar",
+        "B": "Tehri Lake Festival – Tehri",
+        "C": "International Yoga Festival – Rishikesh",
+        "D": "Indo-Himalayan Expo – Dehradun th"
+      },
+      "optionsEn": {
+        "A": "C.I.I. Uttarakhand Industrial Summit and Expo – Haridwar",
+        "B": "Tehri Lake Festival – Tehri",
+        "C": "International Yoga Festival – Rishikesh",
+        "D": "Indo-Himalayan Expo – Dehradun th"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q113",
+      "qNo": 113,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "After the successful completion of 38 National Games in Uttarakhand, India is preparing itself to host _____ Olympics.",
+      "questionEn": "After the successful completion of 38 National Games in Uttarakhand, India is preparing itself to host _____ Olympics.",
+      "options": {
+        "A": "2026",
+        "B": "2036",
+        "C": "2040",
+        "D": "2048"
+      },
+      "optionsEn": {
+        "A": "2026",
+        "B": "2036",
+        "C": "2040",
+        "D": "2048"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q114",
+      "qNo": 114,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which one of the following books is not written by Pushpesh Pant, a noted author of Uttarakhand ?",
+      "questionEn": "Which one of the following books is not written by Pushpesh Pant, a noted author of Uttarakhand ?",
+      "options": {
+        "A": "From the King’s Table to Street Food",
+        "B": "Victory Mantra : The Leader’s Path to Success",
+        "C": "Himalaya Ke Barf",
+        "D": "Lazzatnama th"
+      },
+      "optionsEn": {
+        "A": "From the King’s Table to Street Food",
+        "B": "Victory Mantra : The Leader’s Path to Success",
+        "C": "Himalaya Ke Barf",
+        "D": "Lazzatnama th"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q115",
+      "qNo": 115,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Where was the closing ceremony of 38 National Games held ?",
+      "questionEn": "Where was the closing ceremony of 38 National Games held ?",
+      "options": {
+        "A": "Haridwar Sports Complex, Haridwar",
+        "B": "The International Sports Stadium, Haldwani",
+        "C": "Rajeev Gandhi International Cricket Stadium, Dehradun",
+        "D": "Manoj Sarkar Sports Complex, Rudrapur"
+      },
+      "optionsEn": {
+        "A": "Haridwar Sports Complex, Haridwar",
+        "B": "The International Sports Stadium, Haldwani",
+        "C": "Rajeev Gandhi International Cricket Stadium, Dehradun",
+        "D": "Manoj Sarkar Sports Complex, Rudrapur"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q116",
+      "qNo": 116,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The Silkyara Tunnel spanning _____ is expected to shorten the distance between Gangotri and Yamunotri above 20 km.",
+      "questionEn": "The Silkyara Tunnel spanning _____ is expected to shorten the distance between Gangotri and Yamunotri above 20 km.",
+      "options": {
+        "A": "2.531 km",
+        "B": "3.531 km",
+        "C": "4.531 km",
+        "D": "6.531 km"
+      },
+      "optionsEn": {
+        "A": "2.531 km",
+        "B": "3.531 km",
+        "C": "4.531 km",
+        "D": "6.531 km"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q117",
+      "qNo": 117,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following UNESCO World Heritage Sites is/are located in Uttarakhand ? Choose the correct option : A. Valley of Flowers B. Kaziranga National Park C. Mountain Railways of India D. Nanda Devi National Park",
+      "questionEn": "Which of the following UNESCO World Heritage Sites is/are located in Uttarakhand ? Choose the correct option : A. Valley of Flowers B. Kaziranga National Park C. Mountain Railways of India D. Nanda Devi National Park",
+      "options": {
+        "A": "A only",
+        "B": "A and B only",
+        "C": "A, B and C only",
+        "D": "A and D only"
+      },
+      "optionsEn": {
+        "A": "A only",
+        "B": "A and B only",
+        "C": "A, B and C only",
+        "D": "A and D only"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q118",
+      "qNo": 118,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which ancient city was named ‘Polibrotha’ in the Greek texts ?",
+      "questionEn": "Which ancient city was named ‘Polibrotha’ in the Greek texts ?",
+      "options": {
+        "A": "Purushpur",
+        "B": "Patan",
+        "C": "Ahichhatrapur",
+        "D": "Patliputra"
+      },
+      "optionsEn": {
+        "A": "Purushpur",
+        "B": "Patan",
+        "C": "Ahichhatrapur",
+        "D": "Patliputra"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q119",
+      "qNo": 119,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements with reference to the inscriptions of Ashoka : 1. Most of the inscriptions are in the Prakrit language and Brahmi script. 2. The inscriptions found at Mansehra and Shahbazgarhi are in the Prakrit language and Kharoshthi script. Select the correct answer from the code given below :",
+      "questionEn": "Consider the following statements with reference to the inscriptions of Ashoka : 1. Most of the inscriptions are in the Prakrit language and Brahmi script. 2. The inscriptions found at Mansehra and Shahbazgarhi are in the Prakrit language and Kharoshthi script. Select the correct answer from the code given below :",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q120",
+      "qNo": 120,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Match List – I and List – II and choose the correct answer using the code given below : List – I (Biography) List – II (Authors) A. Ramcharita 1. Padmagupta B. Navsahasankcharit 2. Hemchandra C. Kumarpalacharit 3. Sandhyakarnandi D. Vikramankdevacharit 4. Bilhana",
+      "questionEn": "Match List – I and List – II and choose the correct answer using the code given below : List – I (Biography) List – II (Authors) A. Ramcharita 1. Padmagupta B. Navsahasankcharit 2. Hemchandra C. Kumarpalacharit 3. Sandhyakarnandi D. Vikramankdevacharit 4. Bilhana",
+      "options": {
+        "A": "A – 3, B – 1, C – 4, D – 2",
+        "B": "A – 2, B – 1, C – 4, D – 3",
+        "C": "A – 3, B – 1, C – 2, D – 4",
+        "D": "A – 2, B – 3, C – 4, D – 1"
+      },
+      "optionsEn": {
+        "A": "A – 3, B – 1, C – 4, D – 2",
+        "B": "A – 2, B – 1, C – 4, D – 3",
+        "C": "A – 3, B – 1, C – 2, D – 4",
+        "D": "A – 2, B – 3, C – 4, D – 1"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q121",
+      "qNo": 121,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following texts are written by Amir Khusrau ? 1. Khazain-ul-Futuh 2. Nuh Siphir 3. Miftah-ul-Futuh 4. Qiraan-us-Sadain",
+      "questionEn": "Which of the following texts are written by Amir Khusrau ? 1. Khazain-ul-Futuh 2. Nuh Siphir 3. Miftah-ul-Futuh 4. Qiraan-us-Sadain",
+      "options": {
+        "A": "Only 1, 2 and 3",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All 1, 2, 3 and 4"
+      },
+      "optionsEn": {
+        "A": "Only 1, 2 and 3",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All 1, 2, 3 and 4"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q122",
+      "qNo": 122,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who founded a separate department called ‘Diwan-i-amir-i-kohi’ to improve agriculture ?",
+      "questionEn": "Who founded a separate department called ‘Diwan-i-amir-i-kohi’ to improve agriculture ?",
+      "options": {
+        "A": "Alauddin Khalji",
+        "B": "Muhammad Tughlaq",
+        "C": "Firoz Tughlaq",
+        "D": "Sher Shah Suri"
+      },
+      "optionsEn": {
+        "A": "Alauddin Khalji",
+        "B": "Muhammad Tughlaq",
+        "C": "Firoz Tughlaq",
+        "D": "Sher Shah Suri"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q123",
+      "qNo": 123,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who was popularly known as Chiragh-i-Delhi ?",
+      "questionEn": "Who was popularly known as Chiragh-i-Delhi ?",
+      "options": {
+        "A": "Shaikh Nizamuddin",
+        "B": "Nasiruddin Mahmud",
+        "C": "Fariduddin Masud",
+        "D": "Qutbuddin Bakhtiyar Kaki"
+      },
+      "optionsEn": {
+        "A": "Shaikh Nizamuddin",
+        "B": "Nasiruddin Mahmud",
+        "C": "Fariduddin Masud",
+        "D": "Qutbuddin Bakhtiyar Kaki"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q124",
+      "qNo": 124,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Arrange the following events in correct chronological order starting from the earliest to the last event : I. First Battle of Panipat II. Battle of Khanwa III. Battle of Ghagra IV. Battle of Chanderi Select the correct answer from the code given below :",
+      "questionEn": "Arrange the following events in correct chronological order starting from the earliest to the last event : I. First Battle of Panipat II. Battle of Khanwa III. Battle of Ghagra IV. Battle of Chanderi Select the correct answer from the code given below :",
+      "options": {
+        "A": "I, II, III, IV",
+        "B": "I, III, II, IV",
+        "C": "I, II, IV, III",
+        "D": "I, III, IV, II"
+      },
+      "optionsEn": {
+        "A": "I, II, III, IV",
+        "B": "I, III, II, IV",
+        "C": "I, II, IV, III",
+        "D": "I, III, IV, II"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q125",
+      "qNo": 125,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who were the famous painter at Jahangir’s court ? 1. Basawan 2. Manohar 3. Bishun Das 4. Mansur",
+      "questionEn": "Who were the famous painter at Jahangir’s court ? 1. Basawan 2. Manohar 3. Bishun Das 4. Mansur",
+      "options": {
+        "A": "Only 1, 2, 4",
+        "B": "Only 2, 3, 4",
+        "C": "Only 1, 3, 4",
+        "D": "All 1, 2, 3 and 4"
+      },
+      "optionsEn": {
+        "A": "Only 1, 2, 4",
+        "B": "Only 2, 3, 4",
+        "C": "Only 1, 3, 4",
+        "D": "All 1, 2, 3 and 4"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q127",
+      "qNo": 127,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following Vedas is divided into two branches as Krishna and Shukla ?",
+      "questionEn": "Which of the following Vedas is divided into two branches as Krishna and Shukla ?",
+      "options": {
+        "A": "Rig Veda",
+        "B": "Sama Veda",
+        "C": "Yajur Veda",
+        "D": "Atharva Veda"
+      },
+      "optionsEn": {
+        "A": "Rig Veda",
+        "B": "Sama Veda",
+        "C": "Yajur Veda",
+        "D": "Atharva Veda"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q128",
+      "qNo": 128,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following commissions are related to famine in British India ? 1. Campbell Commission 2. Lyall Commission 3. Strachey Commission 4. Hunter Commission Select the correct answer from the code given below :",
+      "questionEn": "Which of the following commissions are related to famine in British India ? 1. Campbell Commission 2. Lyall Commission 3. Strachey Commission 4. Hunter Commission Select the correct answer from the code given below :",
+      "options": {
+        "A": "Only 1, 2 and 3",
+        "B": "Only 1, 2 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All 1, 2, 3 and 4"
+      },
+      "optionsEn": {
+        "A": "Only 1, 2 and 3",
+        "B": "Only 1, 2 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All 1, 2, 3 and 4"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q129",
+      "qNo": 129,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who was appointed the Chairman of ‘National Planning Committee’ by Indian National Congress in 1938 ?",
+      "questionEn": "Who was appointed the Chairman of ‘National Planning Committee’ by Indian National Congress in 1938 ?",
+      "options": {
+        "A": "Sardar Vallabhbhai Patel",
+        "B": "Rajendra Prasad",
+        "C": "Jawaharlal Nehru",
+        "D": "J.B. Kripalani"
+      },
+      "optionsEn": {
+        "A": "Sardar Vallabhbhai Patel",
+        "B": "Rajendra Prasad",
+        "C": "Jawaharlal Nehru",
+        "D": "J.B. Kripalani"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q130",
+      "qNo": 130,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "When did Muslim League observe ‘Direct Action Day’ ? th th",
+      "questionEn": "When did Muslim League observe ‘Direct Action Day’ ? th th",
+      "options": {
+        "A": "16 October, 1946",
+        "B": "16 August, 1946 th th",
+        "C": "16 December, 1946",
+        "D": "16 November, 1946"
+      },
+      "optionsEn": {
+        "A": "16 October, 1946",
+        "B": "16 August, 1946 th th",
+        "C": "16 December, 1946",
+        "D": "16 November, 1946"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q131",
+      "qNo": 131,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who wrote the book ‘The Indian Musalmans’ ?",
+      "questionEn": "Who wrote the book ‘The Indian Musalmans’ ?",
+      "options": {
+        "A": "W.W. Hunter",
+        "B": "Charles McMillan",
+        "C": "Sir Syed Ahmad Khan",
+        "D": "S.N. Roy"
+      },
+      "optionsEn": {
+        "A": "W.W. Hunter",
+        "B": "Charles McMillan",
+        "C": "Sir Syed Ahmad Khan",
+        "D": "S.N. Roy"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q132",
+      "qNo": 132,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The religious reforms in Bombay were started by whom ?",
+      "questionEn": "The religious reforms in Bombay were started by whom ?",
+      "options": {
+        "A": "Prarthna Samaj",
+        "B": "Deoband School",
+        "C": "Brahmo Samaj",
+        "D": "Paramhans Mandali"
+      },
+      "optionsEn": {
+        "A": "Prarthna Samaj",
+        "B": "Deoband School",
+        "C": "Brahmo Samaj",
+        "D": "Paramhans Mandali"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q133",
+      "qNo": 133,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "When was the ‘Sargeant Plan’ of education started ?",
+      "questionEn": "When was the ‘Sargeant Plan’ of education started ?",
+      "options": {
+        "A": "1902",
+        "B": "1944",
+        "C": "1948",
+        "D": "1856"
+      },
+      "optionsEn": {
+        "A": "1902",
+        "B": "1944",
+        "C": "1948",
+        "D": "1856"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q134",
+      "qNo": 134,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements : 1. During the Gurkha Administration, the Judge was called ‘VICHARI’. 2. The other judicial workers were also called ‘SABHA’. 3. For the prompt justice the officer appointed was called ‘DIVYA’. Which of the above statements is/are correct ?",
+      "questionEn": "Consider the following statements : 1. During the Gurkha Administration, the Judge was called ‘VICHARI’. 2. The other judicial workers were also called ‘SABHA’. 3. For the prompt justice the officer appointed was called ‘DIVYA’. Which of the above statements is/are correct ?",
+      "options": {
+        "A": "Only 2",
+        "B": "Only 3",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "optionsEn": {
+        "A": "Only 2",
+        "B": "Only 3",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q135",
+      "qNo": 135,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements and select the correct statement/s : 1. Somchand appointed four fort guards – Karki, Bora, Taragi and Chaudhary. 2. All the above were jointly called ‘CHAR Aal’.",
+      "questionEn": "Consider the following statements and select the correct statement/s : 1. Somchand appointed four fort guards – Karki, Bora, Taragi and Chaudhary. 2. All the above were jointly called ‘CHAR Aal’.",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q136",
+      "qNo": 136,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "What were the duties of ‘KAMIN’ in Uttarakhand during the Colonial period ?",
+      "questionEn": "What were the duties of ‘KAMIN’ in Uttarakhand during the Colonial period ?",
+      "options": {
+        "A": "Collection of revenue from assigned villages",
+        "B": "Managing water supply",
+        "C": "Gathering food from the forests",
+        "D": "Arranging marriages"
+      },
+      "optionsEn": {
+        "A": "Collection of revenue from assigned villages",
+        "B": "Managing water supply",
+        "C": "Gathering food from the forests",
+        "D": "Arranging marriages"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q138",
+      "qNo": 138,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "At which place native doctors were appointed by ‘Traill’ in 1833 ?",
+      "questionEn": "At which place native doctors were appointed by ‘Traill’ in 1833 ?",
+      "options": {
+        "A": "Nainital",
+        "B": "Almora",
+        "C": "Dehradun",
+        "D": "Srinagar"
+      },
+      "optionsEn": {
+        "A": "Nainital",
+        "B": "Almora",
+        "C": "Dehradun",
+        "D": "Srinagar"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q139",
+      "qNo": 139,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who established ‘GARHWAL-UNION’ and ‘GARHWAL HITKARINI SABHA’ ?",
+      "questionEn": "Who established ‘GARHWAL-UNION’ and ‘GARHWAL HITKARINI SABHA’ ?",
+      "options": {
+        "A": "Ramsharan Raturi",
+        "B": "Dharmanand Gairola",
+        "C": "Asha Ram Nautiyal",
+        "D": "Tara Dutt Gairola"
+      },
+      "optionsEn": {
+        "A": "Ramsharan Raturi",
+        "B": "Dharmanand Gairola",
+        "C": "Asha Ram Nautiyal",
+        "D": "Tara Dutt Gairola"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option D."
+    },
+    {
+      "id": "ukpsc-2025-q140",
+      "qNo": 140,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "By which name Chinese Traveller Hiuen-Tsang addressed the Kumaon region ?",
+      "questionEn": "By which name Chinese Traveller Hiuen-Tsang addressed the Kumaon region ?",
+      "options": {
+        "A": "Kartikeyapur",
+        "B": "Brahampur",
+        "C": "Taleshwar",
+        "D": "Pandukeshwar"
+      },
+      "optionsEn": {
+        "A": "Kartikeyapur",
+        "B": "Brahampur",
+        "C": "Taleshwar",
+        "D": "Pandukeshwar"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q141",
+      "qNo": 141,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Who founded a branch of ‘HOME-RULE League’ at Dehradun in 1918 ?",
+      "questionEn": "Who founded a branch of ‘HOME-RULE League’ at Dehradun in 1918 ?",
+      "options": {
+        "A": "Swami Satyadeva",
+        "B": "Swami Dayanand Saraswati",
+        "C": "Swami Vicharanand Saraswati",
+        "D": "Tara Dutt Gairola"
+      },
+      "optionsEn": {
+        "A": "Swami Satyadeva",
+        "B": "Swami Dayanand Saraswati",
+        "C": "Swami Vicharanand Saraswati",
+        "D": "Tara Dutt Gairola"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q142",
+      "qNo": 142,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "In 1918, at which place Badridutt Pandey met with Mahatma Gandhi and informed him about the Coolie-Begar System ?",
+      "questionEn": "In 1918, at which place Badridutt Pandey met with Mahatma Gandhi and informed him about the Coolie-Begar System ?",
+      "options": {
+        "A": "Delhi",
+        "B": "Calcutta",
+        "C": "Lucknow",
+        "D": "Bombay"
+      },
+      "optionsEn": {
+        "A": "Delhi",
+        "B": "Calcutta",
+        "C": "Lucknow",
+        "D": "Bombay"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q144",
+      "qNo": 144,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "During whose reign did English Education start in Tehri-Princely state ?",
+      "questionEn": "During whose reign did English Education start in Tehri-Princely state ?",
+      "options": {
+        "A": "Sudarshan Shah",
+        "B": "Bhawani Shah",
+        "C": "Pratap Shah",
+        "D": "Narendra Shah"
+      },
+      "optionsEn": {
+        "A": "Sudarshan Shah",
+        "B": "Bhawani Shah",
+        "C": "Pratap Shah",
+        "D": "Narendra Shah"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q145",
+      "qNo": 145,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "At which place the fourth conference of ‘Kumaon Parisad’ was held ?",
+      "questionEn": "At which place the fourth conference of ‘Kumaon Parisad’ was held ?",
+      "options": {
+        "A": "Kotdwar",
+        "B": "Haldwani",
+        "C": "Kashipur",
+        "D": "Almora"
+      },
+      "optionsEn": {
+        "A": "Kotdwar",
+        "B": "Haldwani",
+        "C": "Kashipur",
+        "D": "Almora"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q146",
+      "qNo": 146,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Consider the following statements : 1. Parmar king Fateh Shah invited Guru Ram Rai in his kingdom. 2. He welcomed the construction of Gurudwara at Dehradun. 3. He presented four villages – Chhayawala, Bhujanwala, Panditwari and Ghantawala to him. Choose the correct answer using the code given below :",
+      "questionEn": "Consider the following statements : 1. Parmar king Fateh Shah invited Guru Ram Rai in his kingdom. 2. He welcomed the construction of Gurudwara at Dehradun. 3. He presented four villages – Chhayawala, Bhujanwala, Panditwari and Ghantawala to him. Choose the correct answer using the code given below :",
+      "options": {
+        "A": "Only 2",
+        "B": "Only 3",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "optionsEn": {
+        "A": "Only 2",
+        "B": "Only 3",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q147",
+      "qNo": 147,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "In 1814 who led the English Forces in ‘Dehradun Military Campaign’ of ‘ENGLISH- GURKHA War’ ?",
+      "questionEn": "In 1814 who led the English Forces in ‘Dehradun Military Campaign’ of ‘ENGLISH- GURKHA War’ ?",
+      "options": {
+        "A": "Octor Loni",
+        "B": "Major General Gillespie",
+        "C": "Major General Wood",
+        "D": "Major General Morley"
+      },
+      "optionsEn": {
+        "A": "Octor Loni",
+        "B": "Major General Gillespie",
+        "C": "Major General Wood",
+        "D": "Major General Morley"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option B."
+    },
+    {
+      "id": "ukpsc-2025-q148",
+      "qNo": 148,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following countries is leading producer of Gold in the World in the year 2023 ?",
+      "questionEn": "Which of the following countries is leading producer of Gold in the World in the year 2023 ?",
+      "options": {
+        "A": "China",
+        "B": "U.S.A.",
+        "C": "Canada",
+        "D": "South Africa"
+      },
+      "optionsEn": {
+        "A": "China",
+        "B": "U.S.A.",
+        "C": "Canada",
+        "D": "South Africa"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option A."
+    },
+    {
+      "id": "ukpsc-2025-q149",
+      "qNo": 149,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "The Shiwalik range is primarily composed of which type of material ?",
+      "questionEn": "The Shiwalik range is primarily composed of which type of material ?",
+      "options": {
+        "A": "Igneous rocks",
+        "B": "Consolidated rocks",
+        "C": "Unconsolidated sediments",
+        "D": "Metamorphic rocks"
+      },
+      "optionsEn": {
+        "A": "Igneous rocks",
+        "B": "Consolidated rocks",
+        "C": "Unconsolidated sediments",
+        "D": "Metamorphic rocks"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    },
+    {
+      "id": "ukpsc-2025-q150",
+      "qNo": 150,
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "question": "Which of the following statements is/are correct with reference to – ‘GARHWAL - PAINTING’ style ? 1. Shyamdas and Hardas came to Srinagar in May 1658 in the court of Prithivipati Shah. 2. They got the post of ‘TASBIRDAAR’ in the court of art loving Garhwal kings.",
+      "questionEn": "Which of the following statements is/are correct with reference to – ‘GARHWAL - PAINTING’ style ? 1. Shyamdas and Hardas came to Srinagar in May 1658 in the court of Prithivipati Shah. 2. They got the post of ‘TASBIRDAAR’ in the court of art loving Garhwal kings.",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "1 and 2",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C.",
+      "explanationEn": "Official UKPSC Revised Answer Key (2025 GS-I Series A): Option C."
+    }
+  ]
+}

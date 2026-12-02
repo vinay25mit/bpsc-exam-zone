@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-02T11:14:07.182Z",
+  "updatedAt": "2026-12-02T11:41:56.742Z",
   "papers": [
+    {
+      "id": "mppsc-2026-official",
+      "exam": "mppsc",
+      "year": 2026,
+      "shift": "26 Apr 2026 Sitting (GS Paper I · Set A)",
+      "title": "MPPSC Prelims 2026 (GS Paper I) — Official Paper",
+      "officialCount": 100,
+      "questionCount": 81,
+      "path": "data/pyq/mppsc-2026.json",
+      "sourceUrl": "https://mppsc.mp.gov.in/uploads/oldquestionpaper/Paper-i_General_Studies_SSE_2026_Dated_26_04_2026.pdf",
+      "answerKeyUrl": "https://mppsc.mp.gov.in/uploads/answer/Final_Answer_Key_SSE_SFS_Exam_2026_Dated_19_05_2026.pdf"
+    },
     {
       "id": "bpsc-2025-jan-reexam-official",
       "exam": "bpsc",
@@ -26,6 +38,18 @@
       "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/31-10-25-3-Final-Answer-Key-71st-CCE-Pre_BPSC-20251031-bmkwic.pdf"
     },
     {
+      "id": "ukpsc-2025-official",
+      "exam": "ukpsc",
+      "year": 2025,
+      "shift": "2025 Sitting (GS Paper I · Series A)",
+      "title": "UKPSC Prelims 2025 (GS Paper I) — Official Paper",
+      "officialCount": 150,
+      "questionCount": 144,
+      "path": "data/pyq/ukpsc-2025.json",
+      "sourceUrl": "https://psc.uk.gov.in/public/uploads/oldquestionpaper/207612864.pdf",
+      "answerKeyUrl": "https://psc.uk.gov.in/public/uploads/results/1308710210.pdf"
+    },
+    {
       "id": "bpsc-2024-dec-official",
       "exam": "bpsc",
       "year": 2024,
@@ -36,6 +60,18 @@
       "path": "data/pyq/bpsc-2024-dec.json",
       "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/GENERAL-STUDIES-13-12-24.pdf",
       "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-01-17-02.pdf"
+    },
+    {
+      "id": "ukpsc-2024-official",
+      "exam": "ukpsc",
+      "year": 2024,
+      "shift": "2024 Sitting (GS Paper I · Series A)",
+      "title": "UKPSC Prelims 2024 (GS Paper I) — Official Paper",
+      "officialCount": 150,
+      "questionCount": 98,
+      "path": "data/pyq/ukpsc-2024.json",
+      "sourceUrl": "https://psc.uk.gov.in/public/uploads/oldquestionpaper/1629588479.pdf",
+      "answerKeyUrl": "https://psc.uk.gov.in/public/uploads/results/969761324.pdf"
     },
     {
       "id": "bpsc-2023-feb-official",
@@ -62,6 +98,18 @@
       "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-10-28-03.pdf"
     },
     {
+      "id": "mppsc-2023-official",
+      "exam": "mppsc",
+      "year": 2023,
+      "shift": "2023 Sitting (GS Paper I · Set A)",
+      "title": "MPPSC Prelims 2023 (GS Paper I) — Official Paper",
+      "officialCount": 100,
+      "questionCount": 79,
+      "path": "data/pyq/mppsc-2023.json",
+      "sourceUrl": "https://mppsc.mp.gov.in/uploads/oldquestionpaper/Paper_I_SET_A.pdf",
+      "answerKeyUrl": "https://mppsc.mp.gov.in/uploads/answer/Final_Answer_Key_SSSFSP_Exam_2023_Dated_18_01_2024.pdf"
+    },
+    {
       "id": "bpsc-2022-sep-reexam-official",
       "exam": "bpsc",
       "year": 2022,
@@ -72,6 +120,18 @@
       "path": "data/pyq/bpsc-2022-sep-reexam.json",
       "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/General-Studies-Re-Exam.pdf",
       "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2022/NB-2022-11-17-02.pdf"
+    },
+    {
+      "id": "ukpsc-2021-official",
+      "exam": "ukpsc",
+      "year": 2021,
+      "shift": "2021 Sitting (GS Paper I · Series A)",
+      "title": "UKPSC Prelims 2021 (GS Paper I) — Official Paper",
+      "officialCount": 150,
+      "questionCount": 144,
+      "path": "data/pyq/ukpsc-2021.json",
+      "sourceUrl": "https://psc.uk.gov.in/public/uploads/oldquestionpaper/1733207239.pdf",
+      "answerKeyUrl": "https://psc.uk.gov.in/public/uploads/results/1098523298.pdf"
     },
     {
       "id": "bpsc-2020-dec-official",
