@@ -2274,3 +2274,214 @@ a { color: inherit; text-decoration: none; }
   .ez-path-node { width: 52px; height: 48px; border-radius: 15px; }
   .ez-path-node.boss { width: 60px; height: 54px; }
 }
+
+
+/* ============================================================================
+ * CODINGAME-STYLE COMPACT TACTICAL BATTLE ARENA (15 SECTORS × 10 MISSIONS)
+ * ============================================================================ */
+@keyframes ezScanSweep {
+  0% { transform: translateY(-100%); opacity: 0; }
+  20% { opacity: 0.35; }
+  80% { opacity: 0.35; }
+  100% { transform: translateY(560px); opacity: 0; }
+}
+@keyframes ezArenaPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55), inset 0 0 12px rgba(245, 158, 11, 0.18); }
+  50% { box-shadow: 0 0 0 8px rgba(245, 158, 11, 0), inset 0 0 18px rgba(245, 158, 11, 0.32); }
+}
+
+.ez-arena-shell {
+  position: relative;
+  border-radius: 24px;
+  padding: 20px;
+  background:
+    linear-gradient(rgba(34, 211, 238, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.04) 1px, transparent 1px),
+    radial-gradient(640px 300px at 15% 0%, rgba(245, 158, 11, 0.14), transparent 60%),
+    radial-gradient(540px 280px at 90% 100%, rgba(16, 185, 129, 0.14), transparent 60%),
+    #0d1320;
+  background-size: 26px 26px, 26px 26px, 100% 100%, 100% 100%, 100% 100%;
+  border: 1.5px solid rgba(148, 163, 184, 0.24);
+  color: #f1f5f9;
+  overflow: hidden;
+  box-shadow: 0 22px 50px -18px rgba(2, 6, 23, 0.65);
+}
+
+.ez-arena-scanline {
+  position: absolute;
+  left: 0; right: 0; top: 0; height: 64px;
+  background: linear-gradient(180deg, transparent, rgba(34, 211, 238, 0.08), transparent);
+  pointer-events: none;
+  animation: ezScanSweep 6s linear infinite;
+}
+
+.ez-arena-topbar {
+  display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
+  padding-bottom: 14px; margin-bottom: 12px; border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+.ez-arena-kicker {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.7rem; font-weight: 800; letter-spacing: 0.12em; color: #f59e0b;
+}
+.ez-arena-live-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: #10b981;
+  box-shadow: 0 0 8px #10b981;
+}
+.ez-arena-title { margin: 4px 0 0; font-size: clamp(1.25rem, 2.4vw, 1.65rem); color: #ffffff; }
+.ez-arena-meter { min-width: 220px; display: grid; gap: 5px; }
+.ez-arena-meter-label { display: flex; justify-content: space-between; font-size: 0.72rem; color: #94a3b8; font-weight: 700; letter-spacing: 0.06em; }
+.ez-arena-meter-label strong { color: #34d399; font-variant-numeric: tabular-nums; }
+.ez-arena-meter-track { height: 7px; border-radius: 999px; background: rgba(148, 163, 184, 0.18); overflow: hidden; }
+.ez-arena-meter-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #10b981, #22d3ee, #f59e0b); transition: width 400ms ease; }
+
+.ez-arena-topics {
+  display: flex; gap: 7px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 8px; scrollbar-width: thin;
+}
+.ez-arena-topic-chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.24); background: rgba(30, 41, 59, 0.72);
+  color: #cbd5e1; font-size: 0.78rem; font-weight: 700; white-space: nowrap; flex-shrink: 0;
+}
+.ez-arena-topic-chip small { opacity: 0.7; font-family: var(--font-mono); font-size: 0.7rem; }
+.ez-arena-topic-chip.active {
+  border-color: #f59e0b; background: rgba(245, 158, 11, 0.18); color: #fde68a;
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.25);
+}
+
+.ez-arena-sectors {
+  display: flex; gap: 6px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 10px; scrollbar-width: thin;
+}
+.ez-sector-pill {
+  display: flex; flex-direction: column; align-items: center; gap: 1px;
+  min-width: 60px; padding: 6px 8px; border-radius: 10px; flex-shrink: 0;
+  border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(15, 23, 42, 0.75);
+  color: #cbd5e1; font-size: 0.74rem; font-weight: 800;
+}
+.ez-sector-pill small { font-size: 0.64rem; color: #94a3b8; font-family: var(--font-mono); }
+.ez-sector-pill.active { border-color: #22d3ee; background: rgba(34, 211, 238, 0.16); color: #67e8f9; }
+.ez-sector-pill.done { border-color: rgba(16, 185, 129, 0.5); color: #34d399; }
+.ez-sector-pill.locked { opacity: 0.5; }
+
+.ez-arena-alert {
+  padding: 8px 12px; border-radius: 10px; margin-bottom: 10px; font-size: 0.8rem; font-weight: 700;
+  background: rgba(245, 158, 11, 0.16); border: 1px solid rgba(245, 158, 11, 0.45); color: #fde68a;
+}
+
+.ez-arena-deck {
+  display: grid;
+  grid-template-columns: 1.3fr 0.85fr;
+  gap: 16px;
+  align-items: stretch;
+}
+.ez-arena-board {
+  background: rgba(15, 23, 42, 0.76);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 18px;
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+.ez-arena-board-head {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; color: #94a3b8;
+}
+.ez-arena-diff-tag {
+  padding: 2px 8px; border-radius: 999px; background: rgba(34, 211, 238, 0.14); color: #67e8f9;
+}
+
+.ez-circuit-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.ez-arena-node {
+  position: relative;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  padding: 11px 6px; border-radius: 14px;
+  border: 1.5px solid rgba(148, 163, 184, 0.24);
+  background: linear-gradient(160deg, rgba(30, 41, 59, 0.92), rgba(15, 23, 42, 0.95));
+  color: #e2e8f0;
+  animation: ezSlideIn 260ms cubic-bezier(.2, .8, .2, 1) both;
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+.ez-arena-node:hover { transform: translateY(-3px); border-color: #22d3ee; }
+.ez-arena-node-top { display: inline-flex; align-items: center; gap: 3px; font-size: 0.68rem; color: #94a3b8; font-weight: 800; }
+.ez-arena-node-num { font-size: 1.25rem; font-family: var(--font-mono); line-height: 1.05; color: #ffffff; }
+.ez-arena-node-sub { font-size: 0.64rem; font-weight: 700; color: #94a3b8; white-space: nowrap; }
+
+.ez-arena-node.passed {
+  border-color: #10b981;
+  background: linear-gradient(160deg, rgba(16, 185, 129, 0.25), rgba(6, 78, 59, 0.55));
+}
+.ez-arena-node.passed .ez-arena-node-sub { color: #6ee7b7; }
+.ez-arena-node.current {
+  border-color: #f59e0b;
+  background: linear-gradient(160deg, rgba(245, 158, 11, 0.28), rgba(120, 53, 15, 0.45));
+  animation: ezArenaPulse 2s ease-in-out infinite;
+}
+.ez-arena-node.boss {
+  border-color: #fbbf24;
+  background: linear-gradient(160deg, rgba(251, 191, 36, 0.24), rgba(120, 53, 15, 0.55));
+}
+.ez-arena-node.focused {
+  outline: 2px solid #22d3ee;
+  outline-offset: 2px;
+}
+.ez-arena-node.locked {
+  opacity: 0.48;
+  border-style: dashed;
+}
+
+.ez-arena-briefing {
+  background: linear-gradient(160deg, rgba(30, 41, 59, 0.85), rgba(15, 23, 42, 0.92));
+  border: 1.5px solid rgba(34, 211, 238, 0.28);
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ez-briefing-badge-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ez-briefing-chip {
+  font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; padding: 4px 10px; border-radius: 999px;
+}
+.ez-briefing-chip.open { background: rgba(16, 185, 129, 0.18); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.4); }
+.ez-briefing-chip.boss { background: rgba(245, 158, 11, 0.2); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.5); }
+.ez-briefing-chip.locked { background: rgba(148, 163, 184, 0.15); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.3); }
+.ez-briefing-xp { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 800; color: #f59e0b; }
+.ez-briefing-title { margin: 0; font-size: 1.18rem; color: #ffffff; }
+.ez-briefing-desc { margin: 0; font-size: 0.82rem; color: #cbd5e1; line-height: 1.5; }
+
+.ez-briefing-stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+}
+.ez-briefing-stats > div {
+  padding: 8px; border-radius: 10px; background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(148, 163, 184, 0.16);
+  text-align: center;
+}
+.ez-briefing-stats small { display: block; font-size: 0.62rem; letter-spacing: 0.08em; color: #94a3b8; font-weight: 700; }
+.ez-briefing-stats strong { font-size: 0.92rem; color: #ffffff; }
+
+.ez-arena-deploy-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; padding: 13px 16px; border-radius: 12px; border: none;
+  background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+  color: #0f172a; font-weight: 900; font-size: 0.92rem; letter-spacing: 0.05em;
+  box-shadow: 0 6px 20px -4px rgba(245, 158, 11, 0.55);
+}
+.ez-arena-deploy-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.ez-arena-deploy-btn.locked {
+  background: rgba(51, 65, 85, 0.85); color: #94a3b8; box-shadow: none;
+}
+.ez-arena-jump-btn {
+  border: none; background: transparent; color: #67e8f9; font-size: 0.78rem; font-weight: 700; padding: 2px 0; text-align: center;
+}
+
+@media (max-width: 820px) {
+  .ez-arena-shell { padding: 14px; border-radius: 18px; }
+  .ez-arena-deck { grid-template-columns: 1fr; }
+  .ez-circuit-grid { grid-template-columns: repeat(5, 1fr); gap: 7px; }
+  .ez-arena-node { padding: 8px 4px; border-radius: 11px; }
+  .ez-arena-node-num { font-size: 1.02rem; }
+}

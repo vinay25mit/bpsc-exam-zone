@@ -163,10 +163,11 @@ function shuffleArr(list) {
 
 export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }) {
   const [lang, setLang] = useState(() => localStorage.getItem('bez_q_lang') || 'hi');
-  const [selectedGameId, setSelectedGameId] = useState(null); // null -> Game Catalog | gameId -> Level Map
+  const [selectedGameId, setSelectedGameId] = useState(null); // null -> Game Catalog | gameId -> Battle Arena Map
   const [selectedTopicId, setSelectedTopicId] = useState('all'); // 'all' | 'bihar' | 'history' | ...
-  const [selectedTierIdx, setSelectedTierIdx] = useState(0); // 0..4 (Lv 1-30 .. Lv 121-150)
-  const [activeLevel, setActiveLevel] = useState(null); // null -> Level Map | number -> Playing Level!
+  const [selectedSectorIdx, setSelectedSectorIdx] = useState(0); // 0..14 (15 Sectors × 10 Missions = 150 Levels!)
+  const [focusedLevel, setFocusedLevel] = useState(1); // Mission currently highlighted in Briefing HUD
+  const [activeLevel, setActiveLevel] = useState(null); // null -> Arena Map | number -> Playing Level!
   const [stats, setStats] = useState(loadGameStats);
   const [lockToast, setLockToast] = useState('');
 
@@ -596,7 +597,14 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
                   key={g.id}
                   type="button"
                   className="ez-game-card"
-                  onClick={() => { setSelectedGameId(g.id); setSelectedTierIdx(0); setActiveLevel(null); setLockToast(''); }}
+                  onClick={() => {
+                    const nextHigh = getGameHighestUnlockedLevel(stats, pKey, LEVELS_PER_TOPIC);
+                    setSelectedGameId(g.id);
+                    setSelectedSectorIdx(Math.min(14, Math.floor((nextHigh - 1) / 10)));
+                    setFocusedLevel(nextHigh);
+                    setActiveLevel(null);
+                    setLockToast('');
+                  }}
                 >
                   <div className="ez-game-card-top">
                     <span className="ez-game-icon" style={{ background: `${g.accent}1a`, color: g.accent }}>
@@ -620,7 +628,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
   }
 
   /* ============================================================================
-   * 2. ANIMATED SKILL-TREE WINDING PATH DIAGRAM (8 TOPICS × 150 LEVELS + 75% LOCKS)
+   * 2. CODINGAME-STYLE COMPACT TACTICAL BATTLE ARENA (15 SECTORS × 10 MISSIONS = 150 LEVELS)
    * ============================================================================ */
   const activeMeta = GAME_MODES.find((g) => g.id === selectedGameId);
   if (!activeLevel) {
@@ -629,38 +637,20 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     const highestUnlocked = getGameHighestUnlockedLevel(stats, pKey, totalLv);
     const clearedTotal = Object.values(stats.levelProgress?.[pKey] || {}).filter((r) => r.passed).length;
     const masteryPct = Math.round((clearedTotal / totalLv) * 100);
-    const activeTier = LEVEL_TIERS[selectedTierIdx] || LEVEL_TIERS[0];
-    const tierLevels = Array.from(
-      { length: activeTier.end - activeTier.start + 1 },
-      (_, i) => activeTier.start + i,
-    );
 
-    // Build winding S-curve node offsets (percent X along the visual path diagram)
-    const xPattern = [50, 26, 18, 32, 62, 78, 68, 42, 22, 50];
-    const rowStepPx = 86;
-    const svgHeight = tierLevels.length * rowStepPx + 40;
-    const pathPoints = tierLevels.map((lv, i) => ({
-      lv,
-      xPct: xPattern[i % xPattern.length],
-      y: i * rowStepPx + 44,
-    }));
+    const sectorCount = 15; // 15 Sectors × 10 Missions = 150 Levels (compact 2×5 grid, ZERO scrolling!)
+    const safeSector = Math.max(0, Math.min(sectorCount - 1, selectedSectorIdx));
+    const sectorStart = safeSector * 10 + 1;
+    const sectorLevels = Array.from({ length: 10 }, (_, i) => sectorStart + i);
 
-    const buildSmoothSvgPath = (pts) => {
-      if (pts.length < 2) return '';
-      let d = `M ${pts[0].xPct} ${pts[0].y}`;
-      for (let i = 0; i < pts.length - 1; i += 1) {
-        const p1 = pts[i];
-        const p2 = pts[i + 1];
-        const midY = (p1.y + p2.y) / 2;
-        d += ` C ${p1.xPct} ${midY}, ${p2.xPct} ${midY}, ${p2.xPct} ${p2.y}`;
-      }
-      return d;
-    };
-
-    const fullPathD = buildSmoothSvgPath(pathPoints);
-    const ringR = 26;
-    const ringC = 2 * Math.PI * ringR;
-    const ringDash = ringC - (masteryPct / 100) * ringC;
+    const previewLv = (focusedLevel >= sectorStart && focusedLevel < sectorStart + 10)
+      ? focusedLevel
+      : (highestUnlocked >= sectorStart && highestUnlocked < sectorStart + 10 ? highestUnlocked : sectorStart);
+    const previewUnlocked = isGameLevelUnlocked(stats, pKey, previewLv);
+    const previewRec = stats.levelProgress?.[pKey]?.[previewLv];
+    const previewDiff = getLevelDifficulty(previewLv, totalLv);
+    const previewIsBoss = previewLv % 10 === 0;
+    const previewXp = previewDiff === 'hard' ? 200 : previewDiff === 'medium' ? 150 : 100;
 
     return (
       <div className="ez-arcade-wrap">
@@ -669,56 +659,38 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
             <ArrowLeft size={15} /> All 9 Games
           </button>
           <span className="ez-aqi-pill good">
-            {activeTopicMeta.emoji} {lang === 'hi' ? activeTopicMeta.labelHi : activeTopicMeta.label} · Lv {highestUnlocked}/{totalLv}
+            {activeTopicMeta.emoji} {lang === 'hi' ? activeTopicMeta.labelHi : activeTopicMeta.label} · {clearedTotal}/{totalLv} Cleared ({masteryPct}%)
           </span>
         </div>
 
-        <div className="ez-card ez-arcade-hero">
-          {/* Topic Mastery Hero Banner with SVG Radial Diagram */}
-          <div className="ez-roadmap-header">
-            <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-              <div className="ez-roadmap-ring-wrap">
-                <svg width="64" height="64" viewBox="0 0 64 64">
-                  <circle cx="32" cy="32" r={ringR} fill="none" stroke="rgba(26,23,20,0.1)" strokeWidth="6" />
-                  <circle
-                    cx="32"
-                    cy="32"
-                    r={ringR}
-                    fill="none"
-                    stroke={activeTopicMeta.accent}
-                    strokeWidth="6"
-                    strokeLinecap="round"
-                    strokeDasharray={ringC}
-                    strokeDashoffset={ringDash}
-                    transform="rotate(-90 32 32)"
-                    style={{ transition: 'stroke-dashoffset 500ms ease' }}
-                  />
-                </svg>
-                <div className="ez-roadmap-ring-txt">
-                  <strong>{masteryPct}%</strong>
-                </div>
+        {/* CODINGAME-INSPIRED COMPACT BATTLE ARENA SHELL */}
+        <div className="ez-arena-shell ez-animate-slide">
+          <div className="ez-arena-scanline" aria-hidden="true" />
+
+          {/* Top Command Header */}
+          <div className="ez-arena-topbar">
+            <div>
+              <div className="ez-arena-kicker">
+                <span className="ez-arena-live-dot" />
+                BATTLE ARENA · {activeMeta?.title?.toUpperCase()} · 150 MISSIONS
               </div>
-              <div>
-                <span className="ez-aqi-pill info">{activeMeta?.title} · 150 Levels / Topic</span>
-                <h1 style={{ margin: '6px 0 2px', fontSize: 'clamp(1.25rem, 2.5vw, 1.7rem)' }}>
-                  {activeTopicMeta.emoji} {lang === 'hi' ? activeTopicMeta.labelHi : activeTopicMeta.label} Skill Roadmap
-                </h1>
-                <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.82rem' }}>
-                  Score <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong> on each level to unlock the next · Every 10th level is a 👑 Boss Milestone!
-                </p>
+              <h1 className="ez-arena-title">
+                {activeTopicMeta.emoji} {lang === 'hi' ? activeTopicMeta.labelHi : activeTopicMeta.label}
+              </h1>
+            </div>
+            <div className="ez-arena-meter">
+              <div className="ez-arena-meter-label">
+                <span>TOPIC MASTERY</span>
+                <strong>{masteryPct}% ({clearedTotal}/150)</strong>
+              </div>
+              <div className="ez-arena-meter-track">
+                <div className="ez-arena-meter-fill" style={{ width: `${Math.max(2, masteryPct)}%` }} />
               </div>
             </div>
-            <button
-              type="button"
-              className="ez-btn ez-btn-emerald"
-              onClick={() => startGameLevel(selectedGameId, highestUnlocked, selectedTopicId)}
-            >
-              <Play size={15} /> Continue Lv {highestUnlocked}
-            </button>
           </div>
 
           {/* 8 Topic Selector Pills */}
-          <div className="ez-topic-strip" role="tablist" aria-label="Choose Exam Topic">
+          <div className="ez-arena-topics" role="tablist" aria-label="Choose Exam Topic">
             {GAME_TOPICS.map((t) => {
               const tKey = getProgressGameKey(selectedGameId, t.id);
               const tCleared = Object.values(stats.levelProgress?.[tKey] || {}).filter((r) => r.passed).length;
@@ -729,103 +701,163 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
                   type="button"
                   role="tab"
                   aria-selected={isSelected}
-                  className={`ez-topic-pill${isSelected ? ' active' : ''}`}
-                  style={isSelected ? { borderColor: t.accent, background: `${t.accent}18`, color: t.accent } : undefined}
+                  className={`ez-arena-topic-chip${isSelected ? ' active' : ''}`}
                   onClick={() => {
                     setSelectedTopicId(t.id);
                     const nextHigh = getGameHighestUnlockedLevel(stats, tKey, LEVELS_PER_TOPIC);
-                    setSelectedTierIdx(Math.min(4, Math.floor((nextHigh - 1) / 30)));
+                    setSelectedSectorIdx(Math.min(14, Math.floor((nextHigh - 1) / 10)));
+                    setFocusedLevel(nextHigh);
                     setLockToast('');
                   }}
                 >
                   <span>{t.emoji}</span>
-                  <strong>{lang === 'hi' ? t.labelHi : t.label}</strong>
-                  <small>{tCleared}/150</small>
+                  <span>{lang === 'hi' ? t.labelHi : t.label}</span>
+                  <small>{tCleared}</small>
                 </button>
               );
             })}
           </div>
 
-          {/* 5 Tier Tabs (Lv 1–30 .. Lv 121–150) */}
-          <div className="ez-tier-tabs">
-            {LEVEL_TIERS.map((tier) => (
-              <button
-                key={tier.id}
-                type="button"
-                className={`ez-tier-tab${selectedTierIdx === tier.id ? ' active' : ''}`}
-                style={selectedTierIdx === tier.id ? { borderColor: tier.color, background: `${tier.color}18`, color: tier.color } : undefined}
-                onClick={() => setSelectedTierIdx(tier.id)}
-              >
-                <strong>{tier.label}</strong>
-                <small>{tier.badge}</small>
-              </button>
-            ))}
-          </div>
-
-          {lockToast && <div className="ez-greeting-banner skip ez-animate-pop">{lockToast}</div>}
-
-          {/* Animated Winding SVG Skill-Tree Path Diagram */}
-          <div className="ez-winding-stage" style={{ height: svgHeight }}>
-            <svg
-              className="ez-winding-svg"
-              viewBox={`0 0 100 ${svgHeight}`}
-              preserveAspectRatio="none"
-              aria-hidden="true"
-            >
-              <path d={fullPathD} fill="none" stroke="var(--border-strong)" strokeWidth="2.4" strokeLinecap="round" strokeDasharray="3 3" />
-              <path
-                d={fullPathD}
-                fill="none"
-                stroke={activeTier.color}
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                className="ez-winding-flow"
-              />
-            </svg>
-
-            {pathPoints.map(({ lv, xPct, y }, idx) => {
-              const unlocked = isGameLevelUnlocked(stats, pKey, lv);
-              const rec = stats.levelProgress?.[pKey]?.[lv];
-              const isBoss = lv % 10 === 0;
-              const isCurrent = unlocked && !rec?.passed && lv === highestUnlocked;
-              const stars = rec?.bestPercent >= 95 ? '★★★' : rec?.bestPercent >= 85 ? '★★' : rec?.passed ? '★' : '';
-
+          {/* Compact 15-Sector Paginator Strip (10 Levels per Sector = Zero Vertical Bloat!) */}
+          <div className="ez-arena-sectors" aria-label="Mission Sectors">
+            {Array.from({ length: sectorCount }, (_, sIdx) => {
+              const start = sIdx * 10 + 1;
+              const end = start + 9;
+              const sectorUnlocked = isGameLevelUnlocked(stats, pKey, start);
+              const sectorCleared = Array.from({ length: 10 }, (_, k) => stats.levelProgress?.[pKey]?.[start + k]?.passed).filter(Boolean).length;
               return (
-                <div
-                  key={lv}
-                  className="ez-path-node-wrap"
-                  style={{ left: `${xPct}%`, top: `${y}px`, animationDelay: `${Math.min(idx * 22, 420)}ms` }}
+                <button
+                  key={sIdx}
+                  type="button"
+                  className={`ez-sector-pill${safeSector === sIdx ? ' active' : ''}${sectorCleared === 10 ? ' done' : ''}${!sectorUnlocked ? ' locked' : ''}`}
+                  onClick={() => {
+                    setSelectedSectorIdx(sIdx);
+                    setFocusedLevel(start);
+                  }}
                 >
-                  {isCurrent && <span className="ez-node-callout ez-animate-pop">PLAY ▶</span>}
-                  <button
-                    type="button"
-                    className={[
-                      'ez-path-node',
-                      !unlocked ? 'locked' : '',
-                      rec?.passed ? 'passed' : '',
-                      isCurrent ? 'current' : '',
-                      isBoss ? 'boss' : '',
-                    ].filter(Boolean).join(' ')}
-                    onClick={() => startGameLevel(selectedGameId, lv, selectedTopicId)}
-                    title={unlocked ? `Play Level ${lv}` : `Locked: Score 75% on Level ${lv - 1}`}
-                  >
-                    <span className="ez-path-icon">
-                      {!unlocked ? <Lock size={16} /> : isBoss ? '👑' : rec?.passed ? '✓' : '▶'}
-                    </span>
-                    <strong>{lv}</strong>
-                  </button>
-                  <div className="ez-path-caption">
-                    {rec?.passed ? (
-                      <span className="ez-path-stars">{stars} {rec.bestPercent}%</span>
-                    ) : isBoss ? (
-                      <span className="ez-path-boss-tag">Boss Lv {lv}</span>
-                    ) : (
-                      <span>{unlocked ? `Level ${lv}` : '75% 🔒'}</span>
-                    )}
-                  </div>
-                </div>
+                  <span>{!sectorUnlocked ? '🔒' : sectorCleared === 10 ? '★' : `S${sIdx + 1}`}</span>
+                  <small>{start}–{end}</small>
+                </button>
               );
             })}
+          </div>
+
+          {lockToast && <div className="ez-arena-alert ez-animate-pop">{lockToast}</div>}
+
+          {/* MAIN 2-COLUMN COMPACT BATTLE DECK: 2x5 CIRCUIT BOARD + MISSION BRIEFING HUD */}
+          <div className="ez-arena-deck">
+            {/* LEFT: Compact 2×5 Tactical Circuit Grid (Fits in 1 Screen!) */}
+            <div className="ez-arena-board">
+              <div className="ez-arena-board-head">
+                <span>SECTOR {safeSector + 1} · LEVELS {sectorStart}–{sectorStart + 9}</span>
+                <span className="ez-arena-diff-tag">{previewDiff.toUpperCase()} TIER</span>
+              </div>
+
+              <div className="ez-circuit-grid">
+                {sectorLevels.map((lv, i) => {
+                  const unlocked = isGameLevelUnlocked(stats, pKey, lv);
+                  const rec = stats.levelProgress?.[pKey]?.[lv];
+                  const isBoss = lv % 10 === 0;
+                  const isCurrent = lv === highestUnlocked;
+                  const isSelectedNode = lv === previewLv;
+                  const stars = rec?.bestPercent >= 95 ? '★★★' : rec?.bestPercent >= 85 ? '★★' : rec?.passed ? '★' : '';
+
+                  return (
+                    <button
+                      key={lv}
+                      type="button"
+                      style={{ animationDelay: `${i * 30}ms` }}
+                      className={[
+                        'ez-arena-node',
+                        !unlocked ? 'locked' : '',
+                        rec?.passed ? 'passed' : '',
+                        isCurrent ? 'current' : '',
+                        isBoss ? 'boss' : '',
+                        isSelectedNode ? 'focused' : '',
+                      ].filter(Boolean).join(' ')}
+                      onClick={() => {
+                        setFocusedLevel(lv);
+                        if (isSelectedNode && unlocked) {
+                          startGameLevel(selectedGameId, lv, selectedTopicId);
+                        } else if (!unlocked) {
+                          setLockToast(`🔒 Level ${lv} locked — score ≥ ${MASTERY_UNLOCK_THRESHOLD}% on Level ${lv - 1} to unlock!`);
+                          window.setTimeout(() => setLockToast(''), 3000);
+                        }
+                      }}
+                      onDoubleClick={() => startGameLevel(selectedGameId, lv, selectedTopicId)}
+                    >
+                      <span className="ez-arena-node-top">
+                        {!unlocked ? <Lock size={13} /> : isBoss ? '👑' : rec?.passed ? '✓' : '⚡'}
+                        <small>{isBoss ? 'BOSS' : `LV`}</small>
+                      </span>
+                      <strong className="ez-arena-node-num">{lv}</strong>
+                      <span className="ez-arena-node-sub">
+                        {rec?.passed ? `${stars} ${rec.bestPercent}%` : unlocked ? 'READY' : '75% 🔒'}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* RIGHT: CodinGame-Style Live Mission Briefing HUD */}
+            <div className="ez-arena-briefing">
+              <div className="ez-briefing-badge-row">
+                <span className={`ez-briefing-chip ${previewIsBoss ? 'boss' : previewUnlocked ? 'open' : 'locked'}`}>
+                  {previewIsBoss ? '👑 SECTOR BOSS MISSION' : previewUnlocked ? '⚡ MISSION READY' : '🔒 LOCKED MISSION'}
+                </span>
+                <span className="ez-briefing-xp">+{previewXp} XP</span>
+              </div>
+
+              <h2 className="ez-briefing-title">
+                Level {previewLv} · {activeMeta?.title}
+              </h2>
+              <p className="ez-briefing-desc">
+                {previewUnlocked
+                  ? `Topic: ${activeTopicMeta.label} · Clear with ≥ ${MASTERY_UNLOCK_THRESHOLD}% accuracy to unlock Level ${Math.min(totalLv, previewLv + 1)}.`
+                  : `Complete Level ${previewLv - 1} with at least ${MASTERY_UNLOCK_THRESHOLD}% accuracy to unlock this mission.`}
+              </p>
+
+              <div className="ez-briefing-stats">
+                <div>
+                  <small>DIFFICULTY</small>
+                  <strong style={{ textTransform: 'capitalize' }}>{previewDiff}</strong>
+                </div>
+                <div>
+                  <small>BEST SCORE</small>
+                  <strong>{previewRec?.bestPercent ? `${previewRec.bestPercent}%` : '—'}</strong>
+                </div>
+                <div>
+                  <small>UNLOCK RULE</small>
+                  <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                className={`ez-arena-deploy-btn${!previewUnlocked ? ' locked' : ''}`}
+                onClick={() => startGameLevel(selectedGameId, previewLv, selectedTopicId)}
+              >
+                {previewUnlocked ? (
+                  <><Play size={18} /> DEPLOY LEVEL {previewLv}</>
+                ) : (
+                  <><Lock size={17} /> LOCKED (CLEAR LV {previewLv - 1})</>
+                )}
+              </button>
+
+              {previewLv !== highestUnlocked && (
+                <button
+                  type="button"
+                  className="ez-arena-jump-btn"
+                  onClick={() => {
+                    setSelectedSectorIdx(Math.min(14, Math.floor((highestUnlocked - 1) / 10)));
+                    setFocusedLevel(highestUnlocked);
+                  }}
+                >
+                  Jump to Current Active Mission (Level {highestUnlocked}) →
+                </button>
+              )}
+            </div>
           </div>
         </div>
       </div>
