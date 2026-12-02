@@ -1,0 +1,3211 @@
+{
+  "id": "bpsc-2020-dec-official",
+  "exam": "bpsc",
+  "year": 2020,
+  "shift": "27 Dec 2020 Sitting (Series A)",
+  "title": "BPSC Prelims 2020 (27 Dec 2020) — Official GS Paper",
+  "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/General-Studies-2.pdf",
+  "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2021/NB-2021-03-24-02.pdf",
+  "officialCount": 150,
+  "questionCount": 123,
+  "questions": [
+    {
+      "id": "bpsc-2020-dec-q2",
+      "qNo": 2,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The total resistance of a circuit having two parallel resistors is 1•403 kilo-ohm. If one of the resistors is kilo-ohm, then the other resistor will be",
+      "questionEn": "The total resistance of a circuit having two parallel resistors is 1•403 kilo-ohm. If one of the resistors is kilo-ohm, then the other resistor will be",
+      "options": {
+        "A": "1 •403 kilo-ohm",
+        "B": "kilo-ohm",
+        "C": "3403 kilo-ohm",
+        "D": "4•70 kilo-ohm",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "1 •403 kilo-ohm",
+        "B": "kilo-ohm",
+        "C": "3403 kilo-ohm",
+        "D": "4•70 kilo-ohm",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q4",
+      "qNo": 4,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Faraday constant",
+      "questionEn": "Faraday constant",
+      "options": {
+        "A": "depends on the amount of the electrolyte",
+        "B": "depends on the current passed in the electrolyte",
+        "C": "depends on the volume of the solvent in which the electrolyte is dissolved",
+        "D": "is a universal constant",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A"
+      },
+      "optionsEn": {
+        "A": "depends on the amount of the electrolyte",
+        "B": "depends on the current passed in the electrolyte",
+        "C": "depends on the volume of the solvent in which the electrolyte is dissolved",
+        "D": "is a universal constant",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q5",
+      "qNo": 5,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "'Light-year' is a unit of",
+      "questionEn": "'Light-year' is a unit of",
+      "options": {
+        "A": "time",
+        "B": "speed",
+        "C": "distance",
+        "D": "intensity of light",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "time",
+        "B": "speed",
+        "C": "distance",
+        "D": "intensity of light",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q6",
+      "qNo": 6,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following does not change when light travels from one medium to another?",
+      "questionEn": "Which of the following does not change when light travels from one medium to another?",
+      "options": {
+        "A": "Velocity",
+        "B": "Wavelength",
+        "C": "Frequency",
+        "D": "Refractive index",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Velocity",
+        "B": "Wavelength",
+        "C": "Frequency",
+        "D": "Refractive index",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q7",
+      "qNo": 7,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The velocity of electromagnetic waves is -1",
+      "questionEn": "The velocity of electromagnetic waves is -1",
+      "options": {
+        "A": "ms",
+        "B": "3 107 -1 x ms",
+        "C": "3 106 -1 x ms",
+        "D": "3 105 -1 x ms",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "ms",
+        "B": "3 107 -1 x ms",
+        "C": "3 106 -1 x ms",
+        "D": "3 105 -1 x ms",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q8",
+      "qNo": 8,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The first man who placed his foot on the moon is",
+      "questionEn": "The first man who placed his foot on the moon is",
+      "options": {
+        "A": "Leonov",
+        "B": "Neil Armstrong",
+        "C": "Michael Collins",
+        "D": "James Van Allen",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Leonov",
+        "B": "Neil Armstrong",
+        "C": "Michael Collins",
+        "D": "James Van Allen",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q9",
+      "qNo": 9,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The number of neutrons in the nucleus of plutonium nuclide (94Pu242) is",
+      "questionEn": "The number of neutrons in the nucleus of plutonium nuclide (94Pu242) is",
+      "options": {
+        "A": "94",
+        "B": "148",
+        "C": "242",
+        "D": "336",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "94",
+        "B": "148",
+        "C": "242",
+        "D": "336",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q10",
+      "qNo": 10,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The highest viscosity among the following is of",
+      "questionEn": "The highest viscosity among the following is of",
+      "options": {
+        "A": "water",
+        "B": "air",
+        "C": "blood",
+        "D": "honey",
+        "E": "None of the above/More than one of the above"
+      },
+      "optionsEn": {
+        "A": "water",
+        "B": "air",
+        "C": "blood",
+        "D": "honey",
+        "E": "None of the above/More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q11",
+      "qNo": 11,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Milk is a poor source of",
+      "questionEn": "Milk is a poor source of",
+      "options": {
+        "A": "calcium",
+        "B": "protein",
+        "C": "vitamin C",
+        "D": "carbohydrate",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "calcium",
+        "B": "protein",
+        "C": "vitamin C",
+        "D": "carbohydrate",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q13",
+      "qNo": 13,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Glucose is converted to ethyl alcohol by the enzyme",
+      "questionEn": "Glucose is converted to ethyl alcohol by the enzyme",
+      "options": {
+        "A": "maltase",
+        "B": "invertase",
+        "C": "zymase",
+        "D": "diastase",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "maltase",
+        "B": "invertase",
+        "C": "zymase",
+        "D": "diastase",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q15",
+      "qNo": 15,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The incomplete burning of petrol and diesel produces",
+      "questionEn": "The incomplete burning of petrol and diesel produces",
+      "options": {
+        "A": "nitric oxide",
+        "B": "nitrogen dioxide",
+        "C": "carbon dioxide",
+        "D": "carbon monoxide",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "nitric oxide",
+        "B": "nitrogen dioxide",
+        "C": "carbon dioxide",
+        "D": "carbon monoxide",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q16",
+      "qNo": 16,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The pH of a solution changes from 3 to 6. The H + ion concentration will",
+      "questionEn": "The pH of a solution changes from 3 to 6. The H + ion concentration will",
+      "options": {
+        "A": "increase 3 times",
+        "B": "decrease 3 times",
+        "C": "decrease 10 times",
+        "D": "decrease 1000 times",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "increase 3 times",
+        "B": "decrease 3 times",
+        "C": "decrease 10 times",
+        "D": "decrease 1000 times",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q17",
+      "qNo": 17,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "A mixture of sand and naphthalene can be separated by",
+      "questionEn": "A mixture of sand and naphthalene can be separated by",
+      "options": {
+        "A": "sublimation",
+        "B": "distillation",
+        "C": "chromatography",
+        "D": "fractional distillation",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "sublimation",
+        "B": "distillation",
+        "C": "chromatography",
+        "D": "fractional distillation",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q20",
+      "qNo": 20,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The poorest conductor of heat among the following is",
+      "questionEn": "The poorest conductor of heat among the following is",
+      "options": {
+        "A": "copper",
+        "B": "lead",
+        "C": "mercury",
+        "D": "zinc",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 6"
+      },
+      "optionsEn": {
+        "A": "copper",
+        "B": "lead",
+        "C": "mercury",
+        "D": "zinc",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 6"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q21",
+      "qNo": 21,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The vitamin which is effective in blood clotting is",
+      "questionEn": "The vitamin which is effective in blood clotting is",
+      "options": {
+        "A": "vitamin A",
+        "B": "vitamin B",
+        "C": "vitamin D",
+        "D": "vitamin K",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "vitamin A",
+        "B": "vitamin B",
+        "C": "vitamin D",
+        "D": "vitamin K",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q22",
+      "qNo": 22,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The female sex hormone is",
+      "questionEn": "The female sex hormone is",
+      "options": {
+        "A": "estrogen",
+        "B": "androgen",
+        "C": "insulin",
+        "D": "oxytocin",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "estrogen",
+        "B": "androgen",
+        "C": "insulin",
+        "D": "oxytocin",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q24",
+      "qNo": 24,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The malfunctioning of thyroid gland is due to the deficiency of",
+      "questionEn": "The malfunctioning of thyroid gland is due to the deficiency of",
+      "options": {
+        "A": "vitan-xin A",
+        "B": "calcium",
+        "C": "iodine",
+        "D": "Iron",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "vitan-xin A",
+        "B": "calcium",
+        "C": "iodine",
+        "D": "Iron",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q25",
+      "qNo": 25,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The sensitive area of the human",
+      "questionEn": "The sensitive area of the human",
+      "options": {
+        "A": "tongue to bitterness is",
+        "B": "middle part",
+        "C": "posterior part",
+        "D": "edge",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "tongue to bitterness is",
+        "B": "middle part",
+        "C": "posterior part",
+        "D": "edge",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q27",
+      "qNo": 27,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The sweetest sugar among the following is",
+      "questionEn": "The sweetest sugar among the following is",
+      "options": {
+        "A": "fructose",
+        "B": "glucose",
+        "C": "maltose",
+        "D": "sucrose",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 8"
+      },
+      "optionsEn": {
+        "A": "fructose",
+        "B": "glucose",
+        "C": "maltose",
+        "D": "sucrose",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 8"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q28",
+      "qNo": 28,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Among the following, which is not a true fruit?",
+      "questionEn": "Among the following, which is not a true fruit?",
+      "options": {
+        "A": "Apple",
+        "B": "Grape",
+        "C": "Date",
+        "D": "Plum",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Apple",
+        "B": "Grape",
+        "C": "Date",
+        "D": "Plum",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q29",
+      "qNo": 29,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Legumes are highly nutritious because they are rich in",
+      "questionEn": "Legumes are highly nutritious because they are rich in",
+      "options": {
+        "A": "fat",
+        "B": "protein",
+        "C": "011",
+        "D": "starch",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "fat",
+        "B": "protein",
+        "C": "011",
+        "D": "starch",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q30",
+      "qNo": 30,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Clove, a spice, is obtained from which part of the plant?",
+      "questionEn": "Clove, a spice, is obtained from which part of the plant?",
+      "options": {
+        "A": "Fruit",
+        "B": "Stem",
+        "C": "Root",
+        "D": "Flower bud",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Fruit",
+        "B": "Stem",
+        "C": "Root",
+        "D": "Flower bud",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q31",
+      "qNo": 31,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who has been appointed by the Board of Control for Cricket in India as the Head of All India Women's Selection Committee?",
+      "questionEn": "Who has been appointed by the Board of Control for Cricket in India as the Head of All India Women's Selection Committee?",
+      "options": {
+        "A": "Mithu Mukherjee",
+        "B": "Neetu David",
+        "C": "Renu Margrate",
+        "D": "V. Kalpana",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Mithu Mukherjee",
+        "B": "Neetu David",
+        "C": "Renu Margrate",
+        "D": "V. Kalpana",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q32",
+      "qNo": 32,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who has won the Women's Singles US Open Tennis Tournament, 2020?",
+      "questionEn": "Who has won the Women's Singles US Open Tennis Tournament, 2020?",
+      "options": {
+        "A": "Naomi Osaka",
+        "B": "Bianca Andreescu",
+        "C": "Sofia Kenin",
+        "D": "K. Pliskova",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Naomi Osaka",
+        "B": "Bianca Andreescu",
+        "C": "Sofia Kenin",
+        "D": "K. Pliskova",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q33",
+      "qNo": 33,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which athlete scored first position in the London Marathon held on 4th October, 2020?",
+      "questionEn": "Which athlete scored first position in the London Marathon held on 4th October, 2020?",
+      "options": {
+        "A": "Eliud Kipchoge",
+        "B": "Shura Kitata",
+        "C": "Vincent Kipchumba",
+        "D": "Sisay Lemma",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Eliud Kipchoge",
+        "B": "Shura Kitata",
+        "C": "Vincent Kipchumba",
+        "D": "Sisay Lemma",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q34",
+      "qNo": 34,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which Indian cricketer along with M. S. Dhoni announced retirement from the international cricket on 15th August, 2020?",
+      "questionEn": "Which Indian cricketer along with M. S. Dhoni announced retirement from the international cricket on 15th August, 2020?",
+      "options": {
+        "A": "Suresh Raina",
+        "B": "Harbhajan Singh",
+        "C": "Bhuvneshwar Kumar",
+        "D": "Rohit Sharma",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A"
+      },
+      "optionsEn": {
+        "A": "Suresh Raina",
+        "B": "Harbhajan Singh",
+        "C": "Bhuvneshwar Kumar",
+        "D": "Rohit Sharma",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q35",
+      "qNo": 35,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who has been appointed as the Chairperson of the National School of Drama recently?",
+      "questionEn": "Who has been appointed as the Chairperson of the National School of Drama recently?",
+      "options": {
+        "A": "Mahesh Bhatt",
+        "B": "Akshay Kumar",
+        "C": "Anupam Kher",
+        "D": "Paresh Rawal",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Mahesh Bhatt",
+        "B": "Akshay Kumar",
+        "C": "Anupam Kher",
+        "D": "Paresh Rawal",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q36",
+      "qNo": 36,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who is the Chairman of the Defence Research and Development Organization?",
+      "questionEn": "Who is the Chairman of the Defence Research and Development Organization?",
+      "options": {
+        "A": "Surjeet Singh Deswal",
+        "B": "Dr. G. Satheesh Reddy",
+        "C": "Arvind Saxena",
+        "D": "Charanjit Singh Attra",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Surjeet Singh Deswal",
+        "B": "Dr. G. Satheesh Reddy",
+        "C": "Arvind Saxena",
+        "D": "Charanjit Singh Attra",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q37",
+      "qNo": 37,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "For which discipline, Dr. Bushra Ateeq and Dr. Ritesh Agarwal have been selected for Shanti Swarup Bhatnagar Prize, 2020?",
+      "questionEn": "For which discipline, Dr. Bushra Ateeq and Dr. Ritesh Agarwal have been selected for Shanti Swarup Bhatnagar Prize, 2020?",
+      "options": {
+        "A": "Chemical Sciences",
+        "B": "Physical Sciences",
+        "C": "Medical Sciences",
+        "D": "Mathematical Sciences",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Chemical Sciences",
+        "B": "Physical Sciences",
+        "C": "Medical Sciences",
+        "D": "Mathematical Sciences",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q38",
+      "qNo": 38,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who has been selected for the Nobel Peace Prize, 2020?",
+      "questionEn": "Who has been selected for the Nobel Peace Prize, 2020?",
+      "options": {
+        "A": "European Union",
+        "B": "World Food Programme",
+        "C": "Robert B. Wilson",
+        "D": "Paul R. Milgrom",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "European Union",
+        "B": "World Food Programme",
+        "C": "Robert B. Wilson",
+        "D": "Paul R. Milgrom",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q39",
+      "qNo": 39,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which Indian film actor has been included in the Time Magazine's list of hundred most influential people of 2020?",
+      "questionEn": "Which Indian film actor has been included in the Time Magazine's list of hundred most influential people of 2020?",
+      "options": {
+        "A": "Ayushmann Khurrana",
+        "B": "Shahrukh Khan",
+        "C": "Ajay Devgan",
+        "D": "Sunny Deol",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Ayushmann Khurrana",
+        "B": "Shahrukh Khan",
+        "C": "Ajay Devgan",
+        "D": "Sunny Deol",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q40",
+      "qNo": 40,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "How many Indian beaches have been recommended for the Blue Flag Certification recently?",
+      "questionEn": "How many Indian beaches have been recommended for the Blue Flag Certification recently?",
+      "options": {
+        "A": "Six",
+        "B": "Seven",
+        "C": "Eight",
+        "D": "Nine",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Six",
+        "B": "Seven",
+        "C": "Eight",
+        "D": "Nine",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q41",
+      "qNo": 41,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Ram Vilas Paswan started his political career from which political party?",
+      "questionEn": "Ram Vilas Paswan started his political career from which political party?",
+      "options": {
+        "A": "Janata Party",
+        "B": "Bharatiya Lok Dal",
+        "C": "Samyukta Socialist Party",
+        "D": "Praja Socialist Party",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Janata Party",
+        "B": "Bharatiya Lok Dal",
+        "C": "Samyukta Socialist Party",
+        "D": "Praja Socialist Party",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q42",
+      "qNo": 42,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "When did the Election Commission of India issue a Press Note for the General Election to the Legislative Assembly of Bihar, 2020?",
+      "questionEn": "When did the Election Commission of India issue a Press Note for the General Election to the Legislative Assembly of Bihar, 2020?",
+      "options": {
+        "A": "23rd September, 2020",
+        "B": "24th September, 2020",
+        "C": "25th September, 2020",
+        "D": "26th September, 2020",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 12"
+      },
+      "optionsEn": {
+        "A": "23rd September, 2020",
+        "B": "24th September, 2020",
+        "C": "25th September, 2020",
+        "D": "26th September, 2020",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 12"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q43",
+      "qNo": 43,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "In which State, 'Ghar Tak Fiber' Scheme has been launched on 21st September, 2020 through a video conference?",
+      "questionEn": "In which State, 'Ghar Tak Fiber' Scheme has been launched on 21st September, 2020 through a video conference?",
+      "options": {
+        "A": "Uttar Pradesh",
+        "B": "Madhya Pradesh",
+        "C": "Blhar",
+        "D": "Karnataka",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Uttar Pradesh",
+        "B": "Madhya Pradesh",
+        "C": "Blhar",
+        "D": "Karnataka",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q44",
+      "qNo": 44,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Bihar politician Late Raghuvansh Prasad Singh was for the first time elected to which Lok Sabha?",
+      "questionEn": "Bihar politician Late Raghuvansh Prasad Singh was for the first time elected to which Lok Sabha?",
+      "options": {
+        "A": "Tenth Lok Sabha",
+        "B": "Eleventh Lok Sabha",
+        "C": "Twelfth Lok Sabha",
+        "D": "Thirteenth Lok Sabha",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Tenth Lok Sabha",
+        "B": "Eleventh Lok Sabha",
+        "C": "Twelfth Lok Sabha",
+        "D": "Thirteenth Lok Sabha",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q45",
+      "qNo": 45,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which among the following is not a member of the Quadrilateral Security Dialogue—an informal strategic forum?",
+      "questionEn": "Which among the following is not a member of the Quadrilateral Security Dialogue—an informal strategic forum?",
+      "options": {
+        "A": "India",
+        "B": "Japan",
+        "C": "China",
+        "D": "Australia",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "India",
+        "B": "Japan",
+        "C": "China",
+        "D": "Australia",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q46",
+      "qNo": 46,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who represented India's perspective in the Fifth BRICS Culture Ministers' Meeting held through a video conference in September 2020?",
+      "questionEn": "Who represented India's perspective in the Fifth BRICS Culture Ministers' Meeting held through a video conference in September 2020?",
+      "options": {
+        "A": "Prahlad Singh Patel",
+        "B": "Ramesh Pokhriyal Nishank",
+        "C": "Nitin Gadkari",
+        "D": "Ravi Shankar Prasad",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Prahlad Singh Patel",
+        "B": "Ramesh Pokhriyal Nishank",
+        "C": "Nitin Gadkari",
+        "D": "Ravi Shankar Prasad",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q47",
+      "qNo": 47,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Where was the 36th ASEAN Summit virtually held in June 2020?",
+      "questionEn": "Where was the 36th ASEAN Summit virtually held in June 2020?",
+      "options": {
+        "A": "Thailand",
+        "B": "Singapore",
+        "C": "Indonesia",
+        "D": "Vietnam",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Thailand",
+        "B": "Singapore",
+        "C": "Indonesia",
+        "D": "Vietnam",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q49",
+      "qNo": 49,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Recently in USA, 'Operation MAGA' is related to",
+      "questionEn": "Recently in USA, 'Operation MAGA' is related to",
+      "options": {
+        "A": "campaign against COVID-19",
+        "B": "Donald Trump's re-election campaign",
+        "C": "Joseph Biden's election campaign",
+        "D": "'make army great again' campaign",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 14"
+      },
+      "optionsEn": {
+        "A": "campaign against COVID-19",
+        "B": "Donald Trump's re-election campaign",
+        "C": "Joseph Biden's election campaign",
+        "D": "'make army great again' campaign",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 14"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q51",
+      "qNo": 51,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which was the first Arab state to sign peace deal with Israel?",
+      "questionEn": "Which was the first Arab state to sign peace deal with Israel?",
+      "options": {
+        "A": "Egot",
+        "B": "Jordan",
+        "C": "Bahrain",
+        "D": "Sudan",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Egot",
+        "B": "Jordan",
+        "C": "Bahrain",
+        "D": "Sudan",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q52",
+      "qNo": 52,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which country assumed the role of Chairman of the International Labour Organization's Governing Body for the period of October 2020 till June 2021?",
+      "questionEn": "Which country assumed the role of Chairman of the International Labour Organization's Governing Body for the period of October 2020 till June 2021?",
+      "options": {
+        "A": "Japan",
+        "B": "New Zealand",
+        "C": "Australia",
+        "D": "India",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Japan",
+        "B": "New Zealand",
+        "C": "Australia",
+        "D": "India",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q53",
+      "qNo": 53,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "'Operation My Saheli' launched in September 2020 aims",
+      "questionEn": "'Operation My Saheli' launched in September 2020 aims",
+      "options": {
+        "A": "to encourage self-defence education among girls",
+        "B": "to boost the security of women passengers in trains",
+        "C": "to explore new job opportunities for women",
+        "D": "to boost awareness against girl child labour",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "to encourage self-defence education among girls",
+        "B": "to boost the security of women passengers in trains",
+        "C": "to explore new job opportunities for women",
+        "D": "to boost awareness against girl child labour",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q54",
+      "qNo": 54,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "On the occasion of the first anniversary of the Fit India Movement, who gave the Mantra, 'Fitness Ki Dose, Aadha Ghanta Roz (Fitness Dose, Half an Hour Daily)'?",
+      "questionEn": "On the occasion of the first anniversary of the Fit India Movement, who gave the Mantra, 'Fitness Ki Dose, Aadha Ghanta Roz (Fitness Dose, Half an Hour Daily)'?",
+      "options": {
+        "A": "Prime Minister Narendra Modi",
+        "B": "Union Home Minister Amit Shah",
+        "C": "Union Health Minister Dr. Harsh Vardhan",
+        "D": "Yoga Guru Baba Ramdev",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Prime Minister Narendra Modi",
+        "B": "Union Home Minister Amit Shah",
+        "C": "Union Health Minister Dr. Harsh Vardhan",
+        "D": "Yoga Guru Baba Ramdev",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q55",
+      "qNo": 55,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "On the one hundred birth anniversary of Rajmata Vijaya Raje Scindia, Prime Minister Narendra Modi released a",
+      "questionEn": "On the one hundred birth anniversary of Rajmata Vijaya Raje Scindia, Prime Minister Narendra Modi released a",
+      "options": {
+        "A": "fifty rupees coin",
+        "B": "fifty rupees note",
+        "C": "one hundred rupees coin",
+        "D": "one hundred rupees note",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "fifty rupees coin",
+        "B": "fifty rupees note",
+        "C": "one hundred rupees coin",
+        "D": "one hundred rupees note",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q56",
+      "qNo": 56,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which State's short documentary film, Chi Lupo has won Dada Saheb Phalke Award, 2020?",
+      "questionEn": "Which State's short documentary film, Chi Lupo has won Dada Saheb Phalke Award, 2020?",
+      "options": {
+        "A": "Manipur",
+        "B": "Nagaland",
+        "C": "Meghalaya",
+        "D": "Arunachal Pradesh",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 16"
+      },
+      "optionsEn": {
+        "A": "Manipur",
+        "B": "Nagaland",
+        "C": "Meghalaya",
+        "D": "Arunachal Pradesh",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 16"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q57",
+      "qNo": 57,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which private sector bank has launched 'e-Kisaan Dhan' app for farmers?",
+      "questionEn": "Which private sector bank has launched 'e-Kisaan Dhan' app for farmers?",
+      "options": {
+        "A": "Axis Bank",
+        "B": "HDFC Bank",
+        "C": "IDBI Bank",
+        "D": "Kotak Mahindra Bank",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Axis Bank",
+        "B": "HDFC Bank",
+        "C": "IDBI Bank",
+        "D": "Kotak Mahindra Bank",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q58",
+      "qNo": 58,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "At the international airport of which city, India launched its first COVID-19 testing facility?",
+      "questionEn": "At the international airport of which city, India launched its first COVID-19 testing facility?",
+      "options": {
+        "A": "Kolkata",
+        "B": "Delhi",
+        "C": "Mumbai",
+        "D": "Bengaluru",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Kolkata",
+        "B": "Delhi",
+        "C": "Mumbai",
+        "D": "Bengaluru",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q59",
+      "qNo": 59,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Rafale fighter aircraft has been formally inducted into the Indian Air Force at which Air Force Station?",
+      "questionEn": "Rafale fighter aircraft has been formally inducted into the Indian Air Force at which Air Force Station?",
+      "options": {
+        "A": "Hindon",
+        "B": "Sarsawa",
+        "C": "Ambala",
+        "D": "Amritsar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Hindon",
+        "B": "Sarsawa",
+        "C": "Ambala",
+        "D": "Amritsar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q60",
+      "qNo": 60,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The name of India's first indigenous anti-radiation missile is",
+      "questionEn": "The name of India's first indigenous anti-radiation missile is",
+      "options": {
+        "A": "Tandav",
+        "B": "Trinetra",
+        "C": "Saksham",
+        "D": "Rudram",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Tandav",
+        "B": "Trinetra",
+        "C": "Saksham",
+        "D": "Rudram",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q61",
+      "qNo": 61,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "In which of the following Harappan cities, furrows of ploughed fields have been found?",
+      "questionEn": "In which of the following Harappan cities, furrows of ploughed fields have been found?",
+      "options": {
+        "A": "Kalibangan",
+        "B": "Dholavira",
+        "C": "Mohenjo-daro",
+        "D": "Lothal",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Kalibangan",
+        "B": "Dholavira",
+        "C": "Mohenjo-daro",
+        "D": "Lothal",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q64",
+      "qNo": 64,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following philosophies of India propounded the atom theory?",
+      "questionEn": "Which of the following philosophies of India propounded the atom theory?",
+      "options": {
+        "A": "Yoga",
+        "B": "Nyaya",
+        "C": "Sankhya",
+        "D": "Vaisheshika",
+        "E": "None of the above/More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Yoga",
+        "B": "Nyaya",
+        "C": "Sankhya",
+        "D": "Vaisheshika",
+        "E": "None of the above/More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q65",
+      "qNo": 65,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which Delhi Sultan is known for adopting the 'blood and iron' policy?",
+      "questionEn": "Which Delhi Sultan is known for adopting the 'blood and iron' policy?",
+      "options": {
+        "A": "Iltutmish",
+        "B": "Balban",
+        "C": "Ala-ud-din Khalji",
+        "D": "Muhammad bin Tughluq",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Iltutmish",
+        "B": "Balban",
+        "C": "Ala-ud-din Khalji",
+        "D": "Muhammad bin Tughluq",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q66",
+      "qNo": 66,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which medieval Indian empire was famous for elaborated local self-government?",
+      "questionEn": "Which medieval Indian empire was famous for elaborated local self-government?",
+      "options": {
+        "A": "Chalukya",
+        "B": "Chola",
+        "C": "Solanki",
+        "D": "Parmar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Chalukya",
+        "B": "Chola",
+        "C": "Solanki",
+        "D": "Parmar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q67",
+      "qNo": 67,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Pietra dura is related to which of the following?",
+      "questionEn": "Pietra dura is related to which of the following?",
+      "options": {
+        "A": "Decorating the walls with floral designs made of semi-precious stones",
+        "B": "Building sloping walls in Minars",
+        "C": "Use of arch in construction",
+        "D": "Use of marble in buildings",
+        "E": "None of the above/More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Decorating the walls with floral designs made of semi-precious stones",
+        "B": "Building sloping walls in Minars",
+        "C": "Use of arch in construction",
+        "D": "Use of marble in buildings",
+        "E": "None of the above/More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q68",
+      "qNo": 68,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which Mughal ruler established Karkhanas for painting?",
+      "questionEn": "Which Mughal ruler established Karkhanas for painting?",
+      "options": {
+        "A": "Humayun",
+        "B": "Akbar",
+        "C": "Jahangir",
+        "D": "Shah Jahan",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Humayun",
+        "B": "Akbar",
+        "C": "Jahangir",
+        "D": "Shah Jahan",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q69",
+      "qNo": 69,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The dual system of governance in Bengal was enforced by",
+      "questionEn": "The dual system of governance in Bengal was enforced by",
+      "options": {
+        "A": "Warren Hastings",
+        "B": "William Bentinck",
+        "C": "Robert Clive",
+        "D": "Lord Curzon",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 20"
+      },
+      "optionsEn": {
+        "A": "Warren Hastings",
+        "B": "William Bentinck",
+        "C": "Robert Clive",
+        "D": "Lord Curzon",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 20"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q70",
+      "qNo": 70,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who among the following participated in the Parliament of Religions held at Chicago in 1893?",
+      "questionEn": "Who among the following participated in the Parliament of Religions held at Chicago in 1893?",
+      "options": {
+        "A": "Dayananda Saraswati",
+        "B": "Swami Vivekananda",
+        "C": "Mahatma Gandhi",
+        "D": "Raja Rammohan Roy",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Dayananda Saraswati",
+        "B": "Swami Vivekananda",
+        "C": "Mahatma Gandhi",
+        "D": "Raja Rammohan Roy",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q71",
+      "qNo": 71,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who established Swaraj Party in 1923?",
+      "questionEn": "Who established Swaraj Party in 1923?",
+      "options": {
+        "A": "Mahatma Gandhi",
+        "B": "Vallabhbhai Patel",
+        "C": "C. R. Das and Motilal Nehru",
+        "D": "B. R. Ambedkar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Mahatma Gandhi",
+        "B": "Vallabhbhai Patel",
+        "C": "C. R. Das and Motilal Nehru",
+        "D": "B. R. Ambedkar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q72",
+      "qNo": 72,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who wrote the famous play, Neel Darpan in which oppression of indigo farmers is displayed?",
+      "questionEn": "Who wrote the famous play, Neel Darpan in which oppression of indigo farmers is displayed?",
+      "options": {
+        "A": "Sharat Chandra Chatterjee",
+        "B": "Rabindranath Tagore",
+        "C": "Barindra Ghosh",
+        "D": "Dinabandhu Mitra",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Sharat Chandra Chatterjee",
+        "B": "Rabindranath Tagore",
+        "C": "Barindra Ghosh",
+        "D": "Dinabandhu Mitra",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q73",
+      "qNo": 73,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The famous Battle of Wandiwash in 1760 was fought by the British against whom?",
+      "questionEn": "The famous Battle of Wandiwash in 1760 was fought by the British against whom?",
+      "options": {
+        "A": "The French",
+        "B": "Spain",
+        "C": "Mysore",
+        "D": "Carnatic",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "The French",
+        "B": "Spain",
+        "C": "Mysore",
+        "D": "Carnatic",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q74",
+      "qNo": 74,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following Acts introduced separate electorate system in India?",
+      "questionEn": "Which of the following Acts introduced separate electorate system in India?",
+      "options": {
+        "A": "The Regulating Act, 1773",
+        "B": "The Charter Act, 1833",
+        "C": "The Pitt's India Act, 1784",
+        "D": "The Indian Councils Act, 1909",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "The Regulating Act, 1773",
+        "B": "The Charter Act, 1833",
+        "C": "The Pitt's India Act, 1784",
+        "D": "The Indian Councils Act, 1909",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q75",
+      "qNo": 75,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Koi Mutiny of 1831 under Buddho Bhagat took place in which of the following regions?",
+      "questionEn": "Koi Mutiny of 1831 under Buddho Bhagat took place in which of the following regions?",
+      "options": {
+        "A": "Kutch",
+        "B": "Singhbhum",
+        "C": "Western Ghats",
+        "D": "Satara",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Kutch",
+        "B": "Singhbhum",
+        "C": "Western Ghats",
+        "D": "Satara",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q76",
+      "qNo": 76,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who spearheaded the 1857 Revolt in Bihar?",
+      "questionEn": "Who spearheaded the 1857 Revolt in Bihar?",
+      "options": {
+        "A": "Nana Saheb",
+        "B": "Tatya Tope",
+        "C": "Kunwar Singh",
+        "D": "Maulavi Ahmadullah",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 22"
+      },
+      "optionsEn": {
+        "A": "Nana Saheb",
+        "B": "Tatya Tope",
+        "C": "Kunwar Singh",
+        "D": "Maulavi Ahmadullah",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 22"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q77",
+      "qNo": 77,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who drew Gandhiji's attention to the plight of indigo peasants in Champaran?",
+      "questionEn": "Who drew Gandhiji's attention to the plight of indigo peasants in Champaran?",
+      "options": {
+        "A": "Rajendra Prasad",
+        "B": "Anugrah Narayan Sinha",
+        "C": "Acharya Kripalani",
+        "D": "Raj Kumar Shukla",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Rajendra Prasad",
+        "B": "Anugrah Narayan Sinha",
+        "C": "Acharya Kripalani",
+        "D": "Raj Kumar Shukla",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q78",
+      "qNo": 78,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which was the first capital of ancient Mahajanapada Magadh?",
+      "questionEn": "Which was the first capital of ancient Mahajanapada Magadh?",
+      "options": {
+        "A": "Pataliputra",
+        "B": "Vaishali",
+        "C": "Champa",
+        "D": "Anga",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Pataliputra",
+        "B": "Vaishali",
+        "C": "Champa",
+        "D": "Anga",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "E",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E."
+    },
+    {
+      "id": "bpsc-2020-dec-q79",
+      "qNo": 79,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Swami Sahajananda was related to which of the following ?",
+      "questionEn": "Swami Sahajananda was related to which of the following ?",
+      "options": {
+        "A": "Tribal Movement in Bihar",
+        "B": "Labour Movement in Bihar",
+        "C": "Peasant Movement in Bihar",
+        "D": "Caste Movement in Bihar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Tribal Movement in Bihar",
+        "B": "Labour Movement in Bihar",
+        "C": "Peasant Movement in Bihar",
+        "D": "Caste Movement in Bihar",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q80",
+      "qNo": 80,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following was Gandhiji's first Satyagraha Movement in India in which he used Civil Disobedience?",
+      "questionEn": "Which of the following was Gandhiji's first Satyagraha Movement in India in which he used Civil Disobedience?",
+      "options": {
+        "A": "Champaran",
+        "B": "Kheda",
+        "C": "Ahmedabad",
+        "D": "Rowlatt Satyagraha",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Champaran",
+        "B": "Kheda",
+        "C": "Ahmedabad",
+        "D": "Rowlatt Satyagraha",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q81",
+      "qNo": 81,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The largest island of Japan in terms of the geographical area is",
+      "questionEn": "The largest island of Japan in terms of the geographical area is",
+      "options": {
+        "A": "Hokkaido",
+        "B": "Honshu",
+        "C": "Shikoku",
+        "D": "Kyushu",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Hokkaido",
+        "B": "Honshu",
+        "C": "Shikoku",
+        "D": "Kyushu",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q82",
+      "qNo": 82,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Greenland is a part of which one of the following countries?",
+      "questionEn": "Greenland is a part of which one of the following countries?",
+      "options": {
+        "A": "Denmark",
+        "B": "Finland",
+        "C": "Canada",
+        "D": "United Kingdom",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Denmark",
+        "B": "Finland",
+        "C": "Canada",
+        "D": "United Kingdom",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q83",
+      "qNo": 83,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one of the following countries of the world has the largest Indian population as on December 2018?",
+      "questionEn": "Which one of the following countries of the world has the largest Indian population as on December 2018?",
+      "options": {
+        "A": "United Arab Emirates",
+        "B": "Malaysia",
+        "C": "United Kingdom",
+        "D": "United States of America",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "United Arab Emirates",
+        "B": "Malaysia",
+        "C": "United Kingdom",
+        "D": "United States of America",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q84",
+      "qNo": 84,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Among the following countries, which country has recorded the highest annual gold output (in tonnes) in 2019?",
+      "questionEn": "Among the following countries, which country has recorded the highest annual gold output (in tonnes) in 2019?",
+      "options": {
+        "A": "Russia",
+        "B": "Australia",
+        "C": "China",
+        "D": "United States of America",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 24"
+      },
+      "optionsEn": {
+        "A": "Russia",
+        "B": "Australia",
+        "C": "China",
+        "D": "United States of America",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 24"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q85",
+      "qNo": 85,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Among the following continents, which one has the highest number of countries?",
+      "questionEn": "Among the following continents, which one has the highest number of countries?",
+      "options": {
+        "A": "Europe",
+        "B": "Asia",
+        "C": "Africa",
+        "D": "North America",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Europe",
+        "B": "Asia",
+        "C": "Africa",
+        "D": "North America",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q86",
+      "qNo": 86,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The State of India with the highest percentage of tribal population to its total population as per the 2011 Census is",
+      "questionEn": "The State of India with the highest percentage of tribal population to its total population as per the 2011 Census is",
+      "options": {
+        "A": "Arunachal Pradesh",
+        "B": "Nagaland",
+        "C": "Mizoram",
+        "D": "Meghalaya",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Arunachal Pradesh",
+        "B": "Nagaland",
+        "C": "Mizoram",
+        "D": "Meghalaya",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q87",
+      "qNo": 87,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one of the following coffee- growing areas is not in Karnataka?",
+      "questionEn": "Which one of the following coffee- growing areas is not in Karnataka?",
+      "options": {
+        "A": "Chikmagalur",
+        "B": "Coorg",
+        "C": "Baba Budangin",
+        "D": "Pulneys",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Chikmagalur",
+        "B": "Coorg",
+        "C": "Baba Budangin",
+        "D": "Pulneys",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q88",
+      "qNo": 88,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one of the following districts of India is the largest in terms of",
+      "questionEn": "Which one of the following districts of India is the largest in terms of",
+      "options": {
+        "A": "geographical area?",
+        "B": "Kutch",
+        "C": "Jaisalmer",
+        "D": "Barmer",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "geographical area?",
+        "B": "Kutch",
+        "C": "Jaisalmer",
+        "D": "Barmer",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q89",
+      "qNo": 89,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The State of India with maximum number of wildlife sanctuaries is",
+      "questionEn": "The State of India with maximum number of wildlife sanctuaries is",
+      "options": {
+        "A": "Karnataka",
+        "B": "Tamil Nadu",
+        "C": "Maharashtra",
+        "D": "Madhya Pradesh",
+        "E": "None of the above/More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Karnataka",
+        "B": "Tamil Nadu",
+        "C": "Maharashtra",
+        "D": "Madhya Pradesh",
+        "E": "None of the above/More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q91",
+      "qNo": 91,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Atal Tunnel is across which one of the following Himalayan ranges?",
+      "questionEn": "Atal Tunnel is across which one of the following Himalayan ranges?",
+      "options": {
+        "A": "Zanskar",
+        "B": "Western Pir Panjal",
+        "C": "Ladakh",
+        "D": "Eastern Pir Panjal",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 26"
+      },
+      "optionsEn": {
+        "A": "Zanskar",
+        "B": "Western Pir Panjal",
+        "C": "Ladakh",
+        "D": "Eastern Pir Panjal",
+        "E": "None of the above/ More than one of the above 13/FF/CC/rr-2020/37-A 26"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q92",
+      "qNo": 92,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "India's 13th major port is going to be set up in which State?",
+      "questionEn": "India's 13th major port is going to be set up in which State?",
+      "options": {
+        "A": "Kerala",
+        "B": "Gujarat",
+        "C": "Maharashtra",
+        "D": "Tamil Nadu",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Kerala",
+        "B": "Gujarat",
+        "C": "Maharashtra",
+        "D": "Tamil Nadu",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q93",
+      "qNo": 93,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one of the following States is a leading producer of solar energr in India?",
+      "questionEn": "Which one of the following States is a leading producer of solar energr in India?",
+      "options": {
+        "A": "Telangana",
+        "B": "Karnataka",
+        "C": "Andhra Pradesh",
+        "D": "Rajasthan",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Telangana",
+        "B": "Karnataka",
+        "C": "Andhra Pradesh",
+        "D": "Rajasthan",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q94",
+      "qNo": 94,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Among the following pairs of mineral and district, which one is correctly matched?",
+      "questionEn": "Among the following pairs of mineral and district, which one is correctly matched?",
+      "options": {
+        "A": "Limestone—Kaimur",
+        "B": "Mica—Bhagalpur",
+        "C": "Quartzite—Madhubani",
+        "D": "Lead-zinc—Gaya",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Limestone—Kaimur",
+        "B": "Mica—Bhagalpur",
+        "C": "Quartzite—Madhubani",
+        "D": "Lead-zinc—Gaya",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q95",
+      "qNo": 95,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one of the following pairs of industry and place is not correctly matched?",
+      "questionEn": "Which one of the following pairs of industry and place is not correctly matched?",
+      "options": {
+        "A": "Oil refinery—Barauni",
+        "B": "Cement—Banjari",
+        "C": "Fertilizer—Bhaurahi",
+        "D": "Wagon and engineering —Bhagalpur",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Oil refinery—Barauni",
+        "B": "Cement—Banjari",
+        "C": "Fertilizer—Bhaurahi",
+        "D": "Wagon and engineering —Bhagalpur",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q96",
+      "qNo": 96,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Piedmont Swamp Soil is found only in which one of the following districts of Bihar?",
+      "questionEn": "Piedmont Swamp Soil is found only in which one of the following districts of Bihar?",
+      "options": {
+        "A": "Madhubani",
+        "B": "Bhagalpur",
+        "C": "West Champaran",
+        "D": "Sitamarhi",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Madhubani",
+        "B": "Bhagalpur",
+        "C": "West Champaran",
+        "D": "Sitamarhi",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q98",
+      "qNo": 98,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Among the following pairs of tribe and district, which one is not correctly matched?",
+      "questionEn": "Among the following pairs of tribe and district, which one is not correctly matched?",
+      "options": {
+        "A": "Santhal—Banka",
+        "B": "Munda—Jamui",
+        "C": "Oraon—Supaul",
+        "D": "Kharwar—Bhagalpur",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Santhal—Banka",
+        "B": "Munda—Jamui",
+        "C": "Oraon—Supaul",
+        "D": "Kharwar—Bhagalpur",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q99",
+      "qNo": 99,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "What is the percentage of all types of forest area to the total geographical area of Bihar State?",
+      "questionEn": "What is the percentage of all types of forest area to the total geographical area of Bihar State?",
+      "options": {
+        "A": "7 27",
+        "B": "687",
+        "C": "321",
+        "D": "12•77",
+        "E": "None of the above/ More than one of the above 00. Which one of the following districts is having the only National Park of Bihar? Nalanda (B) Bhagalpur (C) West Champaran (D) East Champaran (E) None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "7 27",
+        "B": "687",
+        "C": "321",
+        "D": "12•77",
+        "E": "None of the above/ More than one of the above 00. Which one of the following districts is having the only National Park of Bihar? Nalanda (B) Bhagalpur (C) West Champaran (D) East Champaran (E) None of the above/ More than one of the above"
+      },
+      "correctAnswer": "E",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E."
+    },
+    {
+      "id": "bpsc-2020-dec-q101",
+      "qNo": 101,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who won the bid to construct the new Parliament building recently?",
+      "questionEn": "Who won the bid to construct the new Parliament building recently?",
+      "options": {
+        "A": "L&T Limited",
+        "B": "Reliance Projects Limited",
+        "C": "Tata Projects Limited",
+        "D": "The National Highways Authority of India",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "L&T Limited",
+        "B": "Reliance Projects Limited",
+        "C": "Tata Projects Limited",
+        "D": "The National Highways Authority of India",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q102",
+      "qNo": 102,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which Article in the Indian Constitution is related with the establishment of the Election Commission of India?",
+      "questionEn": "Which Article in the Indian Constitution is related with the establishment of the Election Commission of India?",
+      "options": {
+        "A": "Article 324",
+        "B": "Article 148",
+        "C": "Article 342",
+        "D": "Article 325",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Article 324",
+        "B": "Article 148",
+        "C": "Article 342",
+        "D": "Article 325",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q104",
+      "qNo": 104,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "What is meant by 'Rule of Law'?",
+      "questionEn": "What is meant by 'Rule of Law'?",
+      "options": {
+        "A": "One act for all and one judiciary for all",
+        "B": "One act for all and one State for",
+        "C": "One State for all and onc judiciary for all",
+        "D": "All acts for one and one judiciary for all",
+        "E": "None of the above/ More than one of the above LOS. Which Article gives the list of 29 functions to be performed by the Panchayati Raj Institutions? (A) Article 243(H) (B) Article 243(E) (C) Article 243(F) (D) Article 243(G) (E) None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "One act for all and one judiciary for all",
+        "B": "One act for all and one State for",
+        "C": "One State for all and onc judiciary for all",
+        "D": "All acts for one and one judiciary for all",
+        "E": "None of the above/ More than one of the above LOS. Which Article gives the list of 29 functions to be performed by the Panchayati Raj Institutions? (A) Article 243(H) (B) Article 243(E) (C) Article 243(F) (D) Article 243(G) (E) None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q106",
+      "qNo": 106,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "When was the Citizenship (Amendment) Act passed?",
+      "questionEn": "When was the Citizenship (Amendment) Act passed?",
+      "options": {
+        "A": "11th December, 2018",
+        "B": "11th December, 2019",
+        "C": "11th October, 2019",
+        "D": "11th October, 2020",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "11th December, 2018",
+        "B": "11th December, 2019",
+        "C": "11th October, 2019",
+        "D": "11th October, 2020",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q107",
+      "qNo": 107,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The legislative origins of the 73rd Constitutional Amendment Act can be traced back to which Constitutional Amendment Bill?",
+      "questionEn": "The legislative origins of the 73rd Constitutional Amendment Act can be traced back to which Constitutional Amendment Bill?",
+      "options": {
+        "A": "61st Constitutional Amendment Bill",
+        "B": "62nd Constitutional Arnendment Bill",
+        "C": "63rd Constitutional Amendment Bill",
+        "D": "64th Constitutional Amendment Bill",
+        "E": "None of the above/ More than one of the above 13/FF/ccær-2020/37-A 32"
+      },
+      "optionsEn": {
+        "A": "61st Constitutional Amendment Bill",
+        "B": "62nd Constitutional Arnendment Bill",
+        "C": "63rd Constitutional Amendment Bill",
+        "D": "64th Constitutional Amendment Bill",
+        "E": "None of the above/ More than one of the above 13/FF/ccær-2020/37-A 32"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q108",
+      "qNo": 108,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which company established its factory in 1632 at Patna, Bihar?",
+      "questionEn": "Which company established its factory in 1632 at Patna, Bihar?",
+      "options": {
+        "A": "British East India Company",
+        "B": "Dutch East India Company",
+        "C": "Portuguese East India Company",
+        "D": "French East India Company",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "British East India Company",
+        "B": "Dutch East India Company",
+        "C": "Portuguese East India Company",
+        "D": "French East India Company",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q109",
+      "qNo": 109,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one of the following is not the characteristic of decentralization?",
+      "questionEn": "Which one of the following is not the characteristic of decentralization?",
+      "options": {
+        "A": "Autonomy",
+        "B": "People's participation",
+        "C": "To instil non-confidence among local communities",
+        "D": "To empower local communities",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Autonomy",
+        "B": "People's participation",
+        "C": "To instil non-confidence among local communities",
+        "D": "To empower local communities",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q110",
+      "qNo": 110,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which Act is not the landmark in the development of the Constitution during the British Rule?",
+      "questionEn": "Which Act is not the landmark in the development of the Constitution during the British Rule?",
+      "options": {
+        "A": "The Regulating Act, 1773",
+        "B": "The Charter Act, 1833",
+        "C": "The Government of India Act, 1919",
+        "D": "The Protection of Civil Rights Act, 1955",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "The Regulating Act, 1773",
+        "B": "The Charter Act, 1833",
+        "C": "The Government of India Act, 1919",
+        "D": "The Protection of Civil Rights Act, 1955",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q111",
+      "qNo": 111,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one among the following is not an objective of food management in India?",
+      "questionEn": "Which one among the following is not an objective of food management in India?",
+      "options": {
+        "A": "Distribution of food grains",
+        "B": "Procurement of food grains",
+        "C": "Maintenance of food grains buffer stock",
+        "D": "Export of food grains",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Distribution of food grains",
+        "B": "Procurement of food grains",
+        "C": "Maintenance of food grains buffer stock",
+        "D": "Export of food grains",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q112",
+      "qNo": 112,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Revenue deficit in India implies that",
+      "questionEn": "Revenue deficit in India implies that",
+      "options": {
+        "A": "the Indian Government needs to borrow in order to finance its expenses which will create capital assets",
+        "B": "the Indian Government needs to borrow in order to finance its expenses which do not create capital assets",
+        "C": "the Indian Government needs to borrow from the Reserve Bank of India against government securities",
+        "D": "the Indian Government needs to borrow from international financial institutions",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "the Indian Government needs to borrow in order to finance its expenses which will create capital assets",
+        "B": "the Indian Government needs to borrow in order to finance its expenses which do not create capital assets",
+        "C": "the Indian Government needs to borrow from the Reserve Bank of India against government securities",
+        "D": "the Indian Government needs to borrow from international financial institutions",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q113",
+      "qNo": 113,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following countries is India's top trading partner in 2019-20?",
+      "questionEn": "Which of the following countries is India's top trading partner in 2019-20?",
+      "options": {
+        "A": "USA",
+        "B": "China",
+        "C": "UAE",
+        "D": "Saudi Arabia",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "USA",
+        "B": "China",
+        "C": "UAE",
+        "D": "Saudi Arabia",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q114",
+      "qNo": 114,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following infrastructure sectors of India is related with Bharatmala Project?",
+      "questionEn": "Which of the following infrastructure sectors of India is related with Bharatmala Project?",
+      "options": {
+        "A": "Telecom sector",
+        "B": "Railways",
+        "C": "Road infrastructure",
+        "D": "Port sector",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 34"
+      },
+      "optionsEn": {
+        "A": "Telecom sector",
+        "B": "Railways",
+        "C": "Road infrastructure",
+        "D": "Port sector",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 34"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q115",
+      "qNo": 115,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following agencies releases the index of industrial production to measure industrial performance in India?",
+      "questionEn": "Which of the following agencies releases the index of industrial production to measure industrial performance in India?",
+      "options": {
+        "A": "The National Sample Survey Office (NSSO)",
+        "B": "The Reserve Bank of India (RBI)",
+        "C": "The Central Statistics Office (CSO)",
+        "D": "The Indian Statistical Institute (ISI)",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "The National Sample Survey Office (NSSO)",
+        "B": "The Reserve Bank of India (RBI)",
+        "C": "The Central Statistics Office (CSO)",
+        "D": "The Indian Statistical Institute (ISI)",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q116",
+      "qNo": 116,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "According to the Ease of Doing Business Report, 2020, India improved their rank from",
+      "questionEn": "According to the Ease of Doing Business Report, 2020, India improved their rank from",
+      "options": {
+        "A": "77 in previous year to 63rd position",
+        "B": "130 in previous year to 100th position",
+        "C": "100 in previous year to 77th position",
+        "D": "77 in previous year to 67th position",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "77 in previous year to 63rd position",
+        "B": "130 in previous year to 100th position",
+        "C": "100 in previous year to 77th position",
+        "D": "77 in previous year to 67th position",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q117",
+      "qNo": 117,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "To improve institutionar agricultural credit flow, what credit target for 2020—21 has been fixed in the Union Budget of India?",
+      "questionEn": "To improve institutionar agricultural credit flow, what credit target for 2020—21 has been fixed in the Union Budget of India?",
+      "options": {
+        "A": "10 lakh crore",
+        "B": "13•5 lakh crore",
+        "C": "15 lakh crore",
+        "D": "16•5 lakh crore",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "10 lakh crore",
+        "B": "13•5 lakh crore",
+        "C": "15 lakh crore",
+        "D": "16•5 lakh crore",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q118",
+      "qNo": 118,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The objective of PM-KUSUM Scheme is to reduce farmers' dependence on",
+      "questionEn": "The objective of PM-KUSUM Scheme is to reduce farmers' dependence on",
+      "options": {
+        "A": "monsoon for irrigation",
+        "B": "to reduce farmers' dependence on moneylenders for credit",
+        "C": "promotion of floriculture in India",
+        "D": "to remove farmers' dependence on diesel and kerosene and to link pump sets to solar energt",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "monsoon for irrigation",
+        "B": "to reduce farmers' dependence on moneylenders for credit",
+        "C": "promotion of floriculture in India",
+        "D": "to remove farmers' dependence on diesel and kerosene and to link pump sets to solar energt",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q119",
+      "qNo": 119,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following commercial banks of India comes in top 100 global banks?",
+      "questionEn": "Which of the following commercial banks of India comes in top 100 global banks?",
+      "options": {
+        "A": "ICICI Bank",
+        "B": "SBI",
+        "C": "HDFC Bank",
+        "D": "Kotak Mahindra Bank",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "ICICI Bank",
+        "B": "SBI",
+        "C": "HDFC Bank",
+        "D": "Kotak Mahindra Bank",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q120",
+      "qNo": 120,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The Government of India announced a new scheme 'NIRVIK' in the Budget for 2020—21. Which of the following sectors of economy will take the benefit from this scheme?",
+      "questionEn": "The Government of India announced a new scheme 'NIRVIK' in the Budget for 2020—21. Which of the following sectors of economy will take the benefit from this scheme?",
+      "options": {
+        "A": "Agriculture sector",
+        "B": "Industrial sector",
+        "C": "Health sector",
+        "D": "Export sector",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Agriculture sector",
+        "B": "Industrial sector",
+        "C": "Health sector",
+        "D": "Export sector",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q121",
+      "qNo": 121,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Bihar Government has introduced the Comprehensive Financial Management System (CFMS) on 1st April, 2019. This system will make all financial activities in",
+      "questionEn": "Bihar Government has introduced the Comprehensive Financial Management System (CFMS) on 1st April, 2019. This system will make all financial activities in",
+      "options": {
+        "A": "the State online and paperless",
+        "B": "will solve the problem of NPA of banks",
+        "C": "will ensure effective implemen- tation of State projects",
+        "D": "will manage State Government finances including local bodies",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "the State online and paperless",
+        "B": "will solve the problem of NPA of banks",
+        "C": "will ensure effective implemen- tation of State projects",
+        "D": "will manage State Government finances including local bodies",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "E",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E."
+    },
+    {
+      "id": "bpsc-2020-dec-q122",
+      "qNo": 122,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The Government of India conferred the Krishi Karman Award to Bihar State on 2nd January, 2020. This award was given for",
+      "questionEn": "The Government of India conferred the Krishi Karman Award to Bihar State on 2nd January, 2020. This award was given for",
+      "options": {
+        "A": "production and productivity of maize and wheat",
+        "B": "food grain production",
+        "C": "production of rice",
+        "D": "production of oilseeds",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 36 23. Bihar Government launched a new scheme 'Satat Jivikoparjan Yojana' in August 2018. The objective of this scheme is (A) to provide unemployment allowance to youth (B) to provide employment in rural areas through local bodies (C) to provide sustainable income generating assets to extremely poor households (D) to provide free training for skill upgradation of youth (E) None of the above/ More than one of the above 24. Which of the following is not included in Seven Resolves (Saat Nishchay) of Bihar Government? Women employment (B) Clean drinking water (C) Supply of electricity to all households (D) Child welfare (E) None of the above/ More than one of the above 25. The per capita Net State Domestic Product at constant prices for Bihar is less than the country. In the year 2018—19, it was 75 percent of the national average (B) 60 percent of the national average (C) 50 percent of the national average (D) 33 percent of the national average (E) None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "production and productivity of maize and wheat",
+        "B": "food grain production",
+        "C": "production of rice",
+        "D": "production of oilseeds",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 36 23. Bihar Government launched a new scheme 'Satat Jivikoparjan Yojana' in August 2018. The objective of this scheme is (A) to provide unemployment allowance to youth (B) to provide employment in rural areas through local bodies (C) to provide sustainable income generating assets to extremely poor households (D) to provide free training for skill upgradation of youth (E) None of the above/ More than one of the above 24. Which of the following is not included in Seven Resolves (Saat Nishchay) of Bihar Government? Women employment (B) Clean drinking water (C) Supply of electricity to all households (D) Child welfare (E) None of the above/ More than one of the above 25. The per capita Net State Domestic Product at constant prices for Bihar is less than the country. In the year 2018—19, it was 75 percent of the national average (B) 60 percent of the national average (C) 50 percent of the national average (D) 33 percent of the national average (E) None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q126",
+      "qNo": 126,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "In which of the following colleges, Gandhiji had studied?",
+      "questionEn": "In which of the following colleges, Gandhiji had studied?",
+      "options": {
+        "A": "Samaldas College, Bhavnagar",
+        "B": "Dharmendrasinhji College, Rajkot",
+        "C": "Gujarat College, Ahmedabad",
+        "D": "Bahauddin College, Junagadh",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Samaldas College, Bhavnagar",
+        "B": "Dharmendrasinhji College, Rajkot",
+        "C": "Gujarat College, Ahmedabad",
+        "D": "Bahauddin College, Junagadh",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q127",
+      "qNo": 127,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following persons had participated actively in the Revolt of 1857?",
+      "questionEn": "Which of the following persons had participated actively in the Revolt of 1857?",
+      "options": {
+        "A": "Nana Saheb (Kanpur)",
+        "B": "Begum Hazrat Mahal (Lucknow)",
+        "C": "Maulavi Ahmadullah (Faizabad)",
+        "D": "Begum Zeenat Mahal (Delhi)",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Nana Saheb (Kanpur)",
+        "B": "Begum Hazrat Mahal (Lucknow)",
+        "C": "Maulavi Ahmadullah (Faizabad)",
+        "D": "Begum Zeenat Mahal (Delhi)",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "E",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option E."
+    },
+    {
+      "id": "bpsc-2020-dec-q128",
+      "qNo": 128,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "About which Act, Jawaharlal Nehru had said, \"We were provided with a car with all brakes and no engine\"?",
+      "questionEn": "About which Act, Jawaharlal Nehru had said, \"We were provided with a car with all brakes and no engine\"?",
+      "options": {
+        "A": "Act of 1858",
+        "B": "Act of 1909",
+        "C": "Act of 1919",
+        "D": "Act of 1935",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Act of 1858",
+        "B": "Act of 1909",
+        "C": "Act of 1919",
+        "D": "Act of 1935",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option D."
+    },
+    {
+      "id": "bpsc-2020-dec-q129",
+      "qNo": 129,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "For how many days did Dandi March last?",
+      "questionEn": "For how many days did Dandi March last?",
+      "options": {
+        "A": "10 days",
+        "B": "20 days",
+        "C": "24 days",
+        "D": "30 days",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 38 30. Who is the author of the popular song, Sarfaroshi Ki Tamanna Ab Hamare Dil Mein Hai ? (A) Surya Sen (B) Chandra Shekhar Azad (C) Sardar Bhagat Singh (D) Ram Prasad Bismil (E) None of the above/ More than one of the above 31. Which movement was started as a reaction to the Partition of Bengal? (A) Non-Cooperation Movement (B) Civil Disobedience Movement Swadeshi Movement (D) Purna Swaraj Movement (E) None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "10 days",
+        "B": "20 days",
+        "C": "24 days",
+        "D": "30 days",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 38 30. Who is the author of the popular song, Sarfaroshi Ki Tamanna Ab Hamare Dil Mein Hai ? (A) Surya Sen (B) Chandra Shekhar Azad (C) Sardar Bhagat Singh (D) Ram Prasad Bismil (E) None of the above/ More than one of the above 31. Which movement was started as a reaction to the Partition of Bengal? (A) Non-Cooperation Movement (B) Civil Disobedience Movement Swadeshi Movement (D) Purna Swaraj Movement (E) None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q132",
+      "qNo": 132,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Who among the following advocates had appeared for the INA trials at Delhi in 1945-46?",
+      "questionEn": "Who among the following advocates had appeared for the INA trials at Delhi in 1945-46?",
+      "options": {
+        "A": "Dr. Rajendra Prasad",
+        "B": "Bhulabhai Desai",
+        "C": "K. M. Munshi",
+        "D": "Sardar Patel",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Dr. Rajendra Prasad",
+        "B": "Bhulabhai Desai",
+        "C": "K. M. Munshi",
+        "D": "Sardar Patel",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q133",
+      "qNo": 133,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Where did Madam Cama unfurl India's tricolour flag of freedom?",
+      "questionEn": "Where did Madam Cama unfurl India's tricolour flag of freedom?",
+      "options": {
+        "A": "Paris",
+        "B": "London",
+        "C": "Stuttgart",
+        "D": "Geneva",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Paris",
+        "B": "London",
+        "C": "Stuttgart",
+        "D": "Geneva",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q134",
+      "qNo": 134,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which of the following pairs is correct?",
+      "questionEn": "Which of the following pairs is correct?",
+      "options": {
+        "A": "Vinoba Bhave—-Second Individual Satyagrahi",
+        "B": "C. R. Das—Deshbandhu",
+        "C": "William Wedderburn—Congress President in 1907",
+        "D": "Shyamji Krishna Varma— Founder of India House in Paris",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Vinoba Bhave—-Second Individual Satyagrahi",
+        "B": "C. R. Das—Deshbandhu",
+        "C": "William Wedderburn—Congress President in 1907",
+        "D": "Shyamji Krishna Varma— Founder of India House in Paris",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q135",
+      "qNo": 135,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which day was declared as 'Purna Swaraj Day' by the Indian National Congress?",
+      "questionEn": "Which day was declared as 'Purna Swaraj Day' by the Indian National Congress?",
+      "options": {
+        "A": "26-01-1930",
+        "B": "15-08-1947",
+        "C": "30-01-1948",
+        "D": "31-12-1950",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "26-01-1930",
+        "B": "15-08-1947",
+        "C": "30-01-1948",
+        "D": "31-12-1950",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q136",
+      "qNo": 136,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "When was Bihar established?",
+      "questionEn": "When was Bihar established?",
+      "options": {
+        "A": "1911",
+        "B": "1912",
+        "C": "1913",
+        "D": "1914",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "1911",
+        "B": "1912",
+        "C": "1913",
+        "D": "1914",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q137",
+      "qNo": 137,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "In Tinkathia System in Bihar, how much land was to be reserved for indigo cultivation?",
+      "questionEn": "In Tinkathia System in Bihar, how much land was to be reserved for indigo cultivation?",
+      "options": {
+        "A": "01/10",
+        "B": "01/03",
+        "C": "03/20",
+        "D": "03/25",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A L38. Who was the first Chief Minister of Bihar? Shri Krishna Singh (B) Satya Pal Malik (C) Nitish Kumar (D) Rabri Devi (E) None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "01/10",
+        "B": "01/03",
+        "C": "03/20",
+        "D": "03/25",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A L38. Who was the first Chief Minister of Bihar? Shri Krishna Singh (B) Satya Pal Malik (C) Nitish Kumar (D) Rabri Devi (E) None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q139",
+      "qNo": 139,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Where was the first Congress Session in Bihar held?",
+      "questionEn": "Where was the first Congress Session in Bihar held?",
+      "options": {
+        "A": "Patna",
+        "B": "Gaya",
+        "C": "Muzaffarpur",
+        "D": "Darbhanga",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Patna",
+        "B": "Gaya",
+        "C": "Muzaffarpur",
+        "D": "Darbhanga",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q140",
+      "qNo": 140,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which title was given to Jayaprakash Narayan?",
+      "questionEn": "Which title was given to Jayaprakash Narayan?",
+      "options": {
+        "A": "Praja Hitechhu",
+        "B": "Lok Nayak",
+        "C": "Lokmanya",
+        "D": "Rashtra Nayak",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "Praja Hitechhu",
+        "B": "Lok Nayak",
+        "C": "Lokmanya",
+        "D": "Rashtra Nayak",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q144",
+      "qNo": 144,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "In a group of athletic teams in a school, 21 are in the basketball team, 26 in the hockey team and 29 in the football tearn. If 14 play hockey and basketball, 12 play football and basketball, 15 play hockey and football, 8 play all the three games, then how many play football only?",
+      "questionEn": "In a group of athletic teams in a school, 21 are in the basketball team, 26 in the hockey team and 29 in the football tearn. If 14 play hockey and basketball, 12 play football and basketball, 15 play hockey and football, 8 play all the three games, then how many play football only?",
+      "options": {
+        "A": "10",
+        "B": "29",
+        "C": "21",
+        "D": "18",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "10",
+        "B": "29",
+        "C": "21",
+        "D": "18",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    },
+    {
+      "id": "bpsc-2020-dec-q145",
+      "qNo": 145,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Mohan can do a bit of work in 25 days which can be completed by Sohan in 20 days. Both together labour for 5 days and afterward Mohan leaves off. How long will Sohan take to complete the remaining work?",
+      "questionEn": "Mohan can do a bit of work in 25 days which can be completed by Sohan in 20 days. Both together labour for 5 days and afterward Mohan leaves off. How long will Sohan take to complete the remaining work?",
+      "options": {
+        "A": "20 days",
+        "B": "11 days",
+        "C": "14 days",
+        "D": "21 days",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "20 days",
+        "B": "11 days",
+        "C": "14 days",
+        "D": "21 days",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q146",
+      "qNo": 146,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "A clock is started at 12:00 noon. By 10 minutes past 5:00, the hour hand has turned through",
+      "questionEn": "A clock is started at 12:00 noon. By 10 minutes past 5:00, the hour hand has turned through",
+      "options": {
+        "A": "1350",
+        "B": "1450",
+        "C": "155",
+        "D": "165",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "1350",
+        "B": "1450",
+        "C": "155",
+        "D": "165",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option C."
+    },
+    {
+      "id": "bpsc-2020-dec-q147",
+      "qNo": 147,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Which one of the following cannot be the square of a natural number?",
+      "questionEn": "Which one of the following cannot be the square of a natural number?",
+      "options": {
+        "A": "26569",
+        "B": "143642",
+        "C": "30976",
+        "D": "28561",
+        "E": "None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "26569",
+        "B": "143642",
+        "C": "30976",
+        "D": "28561",
+        "E": "None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q148",
+      "qNo": 148,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "Given that 217x+131y =913 131x+217y=827 then x and y are respectively",
+      "questionEn": "Given that 217x+131y =913 131x+217y=827 then x and y are respectively",
+      "options": {
+        "A": "5 and 7",
+        "B": "3 and 2",
+        "C": "-5 and -7",
+        "D": "2 and 5",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 44 (598 479) 2-(598 479) 2 + — 149. 598 x 479 (B) 10 (C) 132 (E) None of the above/ More than one of the above"
+      },
+      "optionsEn": {
+        "A": "5 and 7",
+        "B": "3 and 2",
+        "C": "-5 and -7",
+        "D": "2 and 5",
+        "E": "None of the above/ More than one of the above 13/FF/CC/PT-2020/37-A 44 (598 479) 2-(598 479) 2 + — 149. 598 x 479 (B) 10 (C) 132 (E) None of the above/ More than one of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option B."
+    },
+    {
+      "id": "bpsc-2020-dec-q150",
+      "qNo": 150,
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "question": "The population of a town is 176400. If it increases annually at the rate of 5%, then what will be its population after two years?",
+      "questionEn": "The population of a town is 176400. If it increases annually at the rate of 5%, then what will be its population after two years?",
+      "options": {
+        "A": "194481",
+        "B": "296841",
+        "C": "394481",
+        "D": "396841",
+        "E": "None of the above/ More than one of the above SPACE FOR ROUGH 13/FF/CC/PT-2020/37-A 46"
+      },
+      "optionsEn": {
+        "A": "194481",
+        "B": "296841",
+        "C": "394481",
+        "D": "396841",
+        "E": "None of the above/ More than one of the above SPACE FOR ROUGH 13/FF/CC/PT-2020/37-A 46"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A.",
+      "explanationEn": "Official BPSC Final Answer Key (27 Dec 2020 Sitting (Series A)): Option A."
+    }
+  ]
+}

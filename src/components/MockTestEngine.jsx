@@ -27,7 +27,7 @@ import { shuffleWithRng } from '../utils/mcqLoader';
 import { getCachedEnglishQuestion, translateQuestionToEnglish } from '../utils/translator';
 import { DIFFICULTY_LEVELS, getAnswerGreeting, inferQuestionDifficulty } from '../data/gameContent';
 
-const OPTION_KEYS = ['A', 'B', 'C', 'D'];
+const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'];
 const SLICE_OPTIONS = [10, 20, 25, 50];
 
 function formatDuration(sec) {

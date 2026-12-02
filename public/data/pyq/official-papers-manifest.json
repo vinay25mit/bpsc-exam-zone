@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:03:50.860Z",
+  "updatedAt": "2026-12-02T11:14:07.182Z",
   "papers": [
     {
       "id": "bpsc-2025-jan-reexam-official",
@@ -38,6 +38,18 @@
       "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-01-17-02.pdf"
     },
     {
+      "id": "bpsc-2023-feb-official",
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "12 Feb 2023 Sitting (Series A)",
+      "title": "BPSC Prelims 2023 (12 Feb 2023) — Official GS Paper",
+      "officialCount": 150,
+      "questionCount": 135,
+      "path": "data/pyq/bpsc-2023-feb.json",
+      "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/General-Studies.pdf",
+      "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-03-17-02.pdf"
+    },
+    {
       "id": "bpsc-2023-sep-official",
       "exam": "bpsc",
       "year": 2023,
@@ -48,6 +60,30 @@
       "path": "data/pyq/bpsc-2023-sep.json",
       "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/NB-2023-09-30-01-1-1.pdf",
       "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-10-28-03.pdf"
+    },
+    {
+      "id": "bpsc-2022-sep-reexam-official",
+      "exam": "bpsc",
+      "year": 2022,
+      "shift": "30 Sep 2022 Re-Exam Sitting (Series A)",
+      "title": "BPSC Prelims 2022 (30 Sep 2022 — Re-Exam) — Official GS Paper",
+      "officialCount": 150,
+      "questionCount": 48,
+      "path": "data/pyq/bpsc-2022-sep-reexam.json",
+      "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/General-Studies-Re-Exam.pdf",
+      "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2022/NB-2022-11-17-02.pdf"
+    },
+    {
+      "id": "bpsc-2020-dec-official",
+      "exam": "bpsc",
+      "year": 2020,
+      "shift": "27 Dec 2020 Sitting (Series A)",
+      "title": "BPSC Prelims 2020 (27 Dec 2020) — Official GS Paper",
+      "officialCount": 150,
+      "questionCount": 123,
+      "path": "data/pyq/bpsc-2020-dec.json",
+      "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/General-Studies-2.pdf",
+      "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2021/NB-2021-03-24-02.pdf"
     }
   ]
 }
