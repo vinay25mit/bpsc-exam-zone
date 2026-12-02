@@ -243,10 +243,14 @@ export default function App() {
     setRoute({ view: 'games', id: 'games-arcade' });
   };
 
-  const openPyqExplorer = () => {
-    trackToolOpen('pyq-explorer', 'Multi-Exam PYQ Bank');
+  const [pyqInitialExam, setPyqInitialExam] = useState('all');
+
+  const openPyqExplorer = (examId = 'all') => {
+    const cleanExam = typeof examId === 'string' && examId ? examId : 'all';
+    setPyqInitialExam(cleanExam);
+    trackToolOpen('pyq-explorer', `Multi-Exam PYQ Bank (${cleanExam})`);
     window.location.hash = '#pyq';
-    setRoute({ view: 'pyq', id: 'pyq-explorer' });
+    setRoute({ view: 'pyq', id: cleanExam });
   };
 
   const startCustomPyqDataset = (ds) => {
@@ -357,7 +361,7 @@ export default function App() {
             <button type="button" className={`ez-nav-link${route.view === 'home' ? ' active' : ''}`} onClick={openHome}>
               Test Series
             </button>
-            <button type="button" className={`ez-nav-link${route.view === 'pyq' ? ' active' : ''}`} onClick={openPyqExplorer}>
+            <button type="button" className={`ez-nav-link${route.view === 'pyq' ? ' active' : ''}`} onClick={() => openPyqExplorer('all')}>
               <GraduationCap size={14} color="#2563eb" />
               PYQ Bank
             </button>
@@ -407,7 +411,9 @@ export default function App() {
       <main className="ez-container">
         {route.view === 'pyq' ? (
           <PyqExplorer
+            key={pyqInitialExam}
             manifest={manifest}
+            initialExam={pyqInitialExam}
             onBack={openHome}
             onStartCustomDataset={startCustomPyqDataset}
           />
@@ -474,14 +480,14 @@ export default function App() {
                   <span>Railway NTPC</span>
                 </div>
                 <div className="ez-hero-ctas">
-                  <button type="button" className="ez-btn ez-btn-primary ez-btn-lg" onClick={() => launchDailyChallenge(true)}>
-                    <Zap size={17} /> Today&apos;s 20-MCQ
+                  <button type="button" className="ez-btn ez-btn-primary ez-btn-lg" onClick={() => openPyqExplorer('all')}>
+                    <GraduationCap size={17} /> Last 20 Years PYQ Bank (2007–2026)
                   </button>
                   <button type="button" className="ez-btn ez-btn-emerald ez-btn-lg" onClick={openLiveGroup}>
                     <Users size={17} /> Live Group Test
                   </button>
-                  <button type="button" className="ez-btn ez-btn-outline ez-btn-lg" onClick={() => setChatDrawerOpen(true)}>
-                    <MessageCircle size={17} color="#059669" /> Live Chat ({onlineChatCount})
+                  <button type="button" className="ez-btn ez-btn-outline ez-btn-lg" onClick={() => launchDailyChallenge(true)}>
+                    <Zap size={17} color="#d97706" /> Today&apos;s 20-MCQ
                   </button>
                 </div>
               </div>
@@ -515,6 +521,49 @@ export default function App() {
                     <span>Bilingual CBT</span>
                   </div>
                 </div>
+              </div>
+            </section>
+
+            {/* PROMINENT LAST 20 YEARS PYQ SECTION ON HOME */}
+            <section className="ez-card" style={{ display: 'grid', gap: 12 }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+                <div>
+                  <span className="ez-aqi-pill good">📅 Last 20 Years PYQ Archive (2007–2026)</span>
+                  <h2 style={{ margin: '6px 0 2px', fontSize: '1.2rem' }}>Previous Year Questions — Year-wise &amp; Subject-wise</h2>
+                  <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.84rem' }}>
+                    Practice SSC, Railways, BPSC &amp; State PCS PYQs by Exam, Year (2007–2026), and Subject with instant search.
+                  </p>
+                </div>
+                <button type="button" className="ez-btn ez-btn-primary ez-btn-sm" onClick={() => openPyqExplorer('all')}>
+                  <GraduationCap size={14} /> Open Full PYQ Bank →
+                </button>
+              </div>
+              <div style={{ display: 'flex', gap: 7, flexWrap: 'wrap' }}>
+                {[
+                  { id: 'bpsc', label: 'BPSC (2007–2026)' },
+                  { id: 'ssc-cgl', label: 'SSC CGL' },
+                  { id: 'ssc-chsl', label: 'SSC CHSL' },
+                  { id: 'ssc-mts', label: 'SSC MTS' },
+                  { id: 'rrb-ntpc', label: 'Railway NTPC' },
+                  { id: 'rrb-group-d', label: 'Railway Group D' },
+                  { id: 'uppsc', label: 'UPPSC' },
+                  { id: 'mppsc', label: 'MPPSC' },
+                  { id: 'rpsc-ras', label: 'RPSC / RAS' },
+                  { id: 'jpsc', label: 'JPSC' },
+                  { id: 'ukpsc', label: 'UKPSC' },
+                  { id: 'bihar-si', label: 'Bihar SI' },
+                  { id: 'bssc', label: 'BSSC' },
+                ].map((ex) => (
+                  <button
+                    key={ex.id}
+                    type="button"
+                    className="ez-btn ez-btn-outline ez-btn-sm"
+                    style={{ borderRadius: 999 }}
+                    onClick={() => openPyqExplorer(ex.id)}
+                  >
+                    {ex.label}
+                  </button>
+                ))}
               </div>
             </section>
 
@@ -595,7 +644,7 @@ export default function App() {
                             <span>{sec.hindiName}</span>
                           </div>
                           <div className="ez-sec-meta">
-                            <span>{sec.chapters.length} Chapters · {sec.totalQuestions.toLocaleString()} Qs</span>
+                            <span>{sec.chapters.length} Chapters</span>
                             <div className="ez-progress-bar">
                               <span style={{ width: `${pct}%`, background: sec.accent }} />
                             </div>
@@ -833,7 +882,7 @@ export default function App() {
           <BookOpen size={18} />
           <span>Tests</span>
         </button>
-        <button type="button" className={route.view === 'pyq' ? 'active' : ''} onClick={openPyqExplorer}>
+        <button type="button" className={route.view === 'pyq' ? 'active' : ''} onClick={() => openPyqExplorer('all')}>
           <GraduationCap size={18} />
           <span>PYQs</span>
         </button>

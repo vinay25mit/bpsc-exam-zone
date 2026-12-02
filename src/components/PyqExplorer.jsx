@@ -26,11 +26,12 @@ import {
 } from '../data/pyqCatalog';
 import { createRng, loadQuestionSet, shuffleWithRng } from '../utils/mcqLoader';
 
-export default function PyqExplorer({ manifest, onBack, onStartCustomDataset }) {
-  const [selectedExam, setSelectedExam] = useState('all');
+export default function PyqExplorer({ manifest, initialExam = 'all', onBack, onStartCustomDataset }) {
+  const [selectedExam, setSelectedExam] = useState(initialExam || 'all');
   const [selectedYear, setSelectedYear] = useState('all');
   const [selectedSubject, setSelectedSubject] = useState('all');
   const [viewMode, setViewMode] = useState('year'); // 'year' | 'subject' | 'questions'
+  const [showAllPapers, setShowAllPapers] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [lang, setLang] = useState('en'); // 'hi' | 'en'
   const [customPyqs, setCustomPyqs] = useState(loadCustomPyqQuestions);
@@ -81,7 +82,7 @@ export default function PyqExplorer({ manifest, onBack, onStartCustomDataset }) 
       ? PYQ_EXAMS.filter((e) => e.id !== 'all')
       : PYQ_EXAMS.filter((e) => e.id === selectedExam);
     const yearsToShow = selectedYear === 'all'
-      ? PYQ_YEARS.slice(0, 8)
+      ? PYQ_YEARS
       : [Number(selectedYear)];
 
     const papers = [];
@@ -251,13 +252,13 @@ export default function PyqExplorer({ manifest, onBack, onStartCustomDataset }) 
 
         <div>
           <span className="ez-aqi-pill good">
-            <Sparkles size={13} /> Multi-Exam PYQ Explorer · {totalBankCount.toLocaleString()}+ Verified Questions
+            <Sparkles size={13} /> Last 20 Years PYQ Explorer (2007–2026)
           </span>
           <h1 style={{ margin: '8px 0 4px', fontSize: '1.45rem' }}>
-            SSC, Railways, BPSC &amp; State PCS PYQ Bank
+            SSC, Railways, BPSC &amp; State PCS PYQ Bank (2007–2026)
           </h1>
           <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.86rem' }}>
-            Filter previous-year &amp; exam-pattern questions by <strong>Exam</strong>, <strong>Year (2015–2026)</strong>, and <strong>Subject</strong> — with instant search and accurate Hindi/English proper-noun translations.
+            Filter previous-year &amp; exam-pattern questions by <strong>Exam</strong>, <strong>Year (Last 20 Years: 2007–2026)</strong>, and <strong>Subject</strong> — with instant search and accurate Hindi/English proper-noun translations.
           </p>
         </div>
 
@@ -287,7 +288,7 @@ export default function PyqExplorer({ manifest, onBack, onStartCustomDataset }) 
               aria-label="Filter by Year"
               style={{ width: '100%', padding: '9px 10px', borderRadius: 10, border: '1px solid var(--border-strong)', background: 'var(--surface-solid)', color: 'var(--text)' }}
             >
-              <option value="all">📅 All Years (2015–2026)</option>
+              <option value="all">📅 All 20 Years (2007–2026)</option>
               {PYQ_YEARS.map((y) => (
                 <option key={y} value={y}>{y} PYQs</option>
               ))}
@@ -350,7 +351,7 @@ export default function PyqExplorer({ manifest, onBack, onStartCustomDataset }) 
             </span>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 10 }}>
-            {yearWisePapers.slice(0, 36).map((paper) => (
+            {(showAllPapers || selectedExam !== 'all' ? yearWisePapers : yearWisePapers.slice(0, 40)).map((paper) => (
               <div
                 key={paper.id}
                 className="ez-test-row"
@@ -382,6 +383,15 @@ export default function PyqExplorer({ manifest, onBack, onStartCustomDataset }) 
               </div>
             ))}
           </div>
+          {selectedExam === 'all' && !showAllPapers && yearWisePapers.length > 40 && (
+            <button
+              type="button"
+              className="ez-btn ez-btn-outline"
+              onClick={() => setShowAllPapers(true)}
+            >
+              Show All {yearWisePapers.length} Year-wise Papers (2007–2026)
+            </button>
+          )}
         </div>
       )}
 
@@ -402,9 +412,9 @@ export default function PyqExplorer({ manifest, onBack, onStartCustomDataset }) 
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <strong>{subj.label}</strong>
-                    <span className="ez-aqi-pill good">{subj.questionCount} Qs</span>
+                    <span className="ez-aqi-pill good">{subj.setCount} Sets</span>
                   </div>
-                  <span className="ez-muted-copy" style={{ fontSize: '0.8rem' }}>{subj.hi} · {subj.setCount} Sets</span>
+                  <span className="ez-muted-copy" style={{ fontSize: '0.8rem' }}>{subj.hi} · 2007–2026 PYQ Practice</span>
                   <button
                     type="button"
                     className="ez-btn ez-btn-primary ez-btn-sm"
