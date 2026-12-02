@@ -2485,3 +2485,170 @@ a { color: inherit; text-decoration: none; }
   .ez-arena-node { padding: 8px 4px; border-radius: 11px; }
   .ez-arena-node-num { font-size: 1.02rem; }
 }
+
+
+/* ============================================================================
+ * SNAKING S-TRACK BOARD GAME LEVEL MAP (MATCHES WEBSITE PAPER & INK PALETTE)
+ * ============================================================================ */
+.ez-board-shell {
+  border-radius: 26px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  display: grid;
+  gap: 12px;
+}
+.ez-board-header {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding-bottom: 12px; border-bottom: 1px solid var(--border);
+}
+.ez-board-mastery { font-size: 0.8rem; color: var(--muted); text-align: right; }
+
+.ez-board-tabs {
+  display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin;
+}
+.ez-board-tab {
+  display: flex; flex-direction: column; align-items: center; gap: 1px;
+  min-width: 58px; padding: 6px 8px; border-radius: 12px; flex-shrink: 0;
+  border: 1.5px solid var(--border); background: var(--surface-soft);
+  color: var(--text-soft); font-size: 0.74rem; font-weight: 800;
+}
+.ez-board-tab small { font-size: 0.64rem; color: var(--muted); font-family: var(--font-mono); }
+.ez-board-tab.active {
+  border-color: var(--emerald); background: rgba(14, 124, 58, 0.12); color: var(--emerald);
+}
+.ez-board-tab.done { border-color: rgba(14, 124, 58, 0.45); color: var(--emerald); }
+.ez-board-tab.locked { opacity: 0.52; }
+
+.ez-board-canvas {
+  position: relative;
+  border-radius: 24px;
+  padding: 28px 20px;
+  background:
+    radial-gradient(500px 220px at 15% 10%, rgba(14, 124, 58, 0.08), transparent 65%),
+    radial-gradient(500px 220px at 88% 92%, rgba(217, 119, 6, 0.09), transparent 65%),
+    var(--bg);
+  border: 1.5px solid var(--border-strong);
+  display: grid;
+  gap: 34px;
+  overflow: hidden;
+}
+.ez-board-track-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+.ez-board-row {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  align-items: center;
+}
+.ez-board-tile-slot {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.ez-board-pawn {
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  background: var(--text);
+  color: var(--bg);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  animation: ezBobFloat 1.5s ease-in-out infinite;
+}
+
+.ez-board-tile {
+  width: 100%;
+  max-width: 128px;
+  min-height: 86px;
+  padding: 8px 6px;
+  border-radius: 18px;
+  border: 2px solid var(--border-strong);
+  background: var(--surface-solid);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: 0 5px 0 var(--border-strong);
+  animation: ezSlideIn 260ms cubic-bezier(.2, .8, .2, 1) both;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+.ez-board-tile:hover { transform: translateY(-3px); }
+.ez-board-tile:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--border-strong); }
+
+/* Soft warm board-game stepping-stone tints harmonized with Paper & Ink */
+.ez-board-tile.t1 { background: #fffdf8; border-color: #d6c7b2; }
+.ez-board-tile.t2 { background: #f3faf5; border-color: #b7dec4; }
+.ez-board-tile.t3 { background: #fef9ec; border-color: #ebd39a; }
+.ez-board-tile.t4 { background: #f3f7fd; border-color: #bfd4f2; }
+.ez-board-tile.t5 { background: #fdf4f1; border-color: #ecc4b7; }
+[data-theme='dark'] .ez-board-tile { background: #1f1b17; border-color: #3b342c; }
+
+.ez-board-tile-badge { font-size: 0.64rem; font-weight: 800; letter-spacing: 0.04em; color: var(--muted); }
+.ez-board-tile-num { font-size: 1.35rem; font-weight: 800; font-family: var(--font-display); line-height: 1.05; font-variant-numeric: tabular-nums; }
+.ez-board-tile-sub { font-size: 0.68rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
+
+.ez-board-tile.passed {
+  background: linear-gradient(155deg, #10b981 0%, #0e7c3a 100%) !important;
+  border-color: #0a5f2b !important;
+  color: #ffffff !important;
+  box-shadow: 0 5px 0 #074720;
+}
+.ez-board-tile.passed .ez-board-tile-badge,
+.ez-board-tile.passed .ez-board-tile-sub { color: #d1fae5; }
+
+.ez-board-tile.current {
+  border-color: var(--emerald) !important;
+  box-shadow: 0 5px 0 #0a5f2b, 0 0 0 4px rgba(14, 124, 58, 0.22);
+}
+.ez-board-tile.boss {
+  background: linear-gradient(155deg, #fef3c7 0%, #fde68a 100%) !important;
+  border-color: #d97706 !important;
+  color: #78350f !important;
+  box-shadow: 0 5px 0 #b45309;
+}
+.ez-board-tile.boss .ez-board-tile-badge,
+.ez-board-tile.boss .ez-board-tile-sub { color: #92400e; }
+
+.ez-board-tile.focused {
+  outline: 2.5px solid var(--text);
+  outline-offset: 2px;
+}
+.ez-board-tile.locked {
+  opacity: 0.62;
+  border-style: dashed;
+  box-shadow: 0 3px 0 var(--border);
+}
+
+.ez-board-footer {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 12px 14px; border-radius: 16px; background: var(--surface-soft); border: 1px solid var(--border);
+}
+.ez-board-footer-info { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 0.84rem; color: var(--text-soft); }
+
+@media (max-width: 640px) {
+  .ez-board-shell { padding: 14px; }
+  .ez-board-canvas { padding: 22px 10px; gap: 24px; }
+  .ez-board-row { gap: 7px; }
+  .ez-board-tile { min-height: 70px; padding: 6px 3px; border-radius: 13px; }
+  .ez-board-tile-num { font-size: 1.05rem; }
+  .ez-board-tile-badge { font-size: 0.56rem; }
+  .ez-board-tile-sub { font-size: 0.6rem; }
+}
