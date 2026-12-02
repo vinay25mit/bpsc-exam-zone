@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adhikariprep-v4';
+const CACHE_NAME = 'adhikariprep-v5';
 const SHELL_URLS = [
   '/',
   '/index.html',

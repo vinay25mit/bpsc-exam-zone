@@ -1,8 +1,16 @@
 import { getTodayKey } from './analytics';
+import { getActiveScopeKey } from './auth';
 
-const PROGRESS_KEY = 'bez_progress_v1';
-const FAVS_KEY = 'bez_favorites_v1';
-const RECENT_KEY = 'bez_recent_v1';
+export const MASTERY_UNLOCK_THRESHOLD = 75;
+
+function scopedKey(baseName) {
+  const scope = getActiveScopeKey();
+  if (scope === 'guest') {
+    if (baseName === 'mp_history') return 'bez_multiplayer_history_v1';
+    return `bez_${baseName}_v1`;
+  }
+  return `bez_${scope}_${baseName}_v1`;
+}
 
 const DEFAULT_PROGRESS = {
   completedSets: {},
@@ -38,7 +46,7 @@ function writeJson(key, value) {
 }
 
 export function loadProgress() {
-  const saved = readJson(PROGRESS_KEY, null);
+  const saved = readJson(scopedKey('progress'), null);
   if (!saved) return { ...DEFAULT_PROGRESS };
   return {
     completedSets: saved.completedSets || {},
@@ -71,7 +79,6 @@ export function recordTestCompletion({
   const today = getTodayKey();
   const yesterday = getYesterdayKey();
 
-  // Update daily study streak
   const streak = { ...progress.streak };
   if (streak.lastActiveDate !== today) {
     if (streak.lastActiveDate === yesterday) {
@@ -83,7 +90,6 @@ export function recordTestCompletion({
     streak.lastActiveDate = today;
   }
 
-  // Update aggregate stats
   const totals = {
     testsCompleted: (progress.totals.testsCompleted || 0) + 1,
     questionsAttempted: (progress.totals.questionsAttempted || 0) + attempted,
@@ -97,12 +103,14 @@ export function recordTestCompletion({
     const prev = completedSets[setId] || {
       attempts: 0,
       bestPercent: 0,
+      bestAccuracy: 0,
       bestScore: -9999,
       maxScore: total,
     };
     completedSets[setId] = {
       attempts: prev.attempts + 1,
       bestPercent: Math.max(prev.bestPercent || 0, percent),
+      bestAccuracy: Math.max(prev.bestAccuracy || 0, accuracy || percent),
       bestScore: Math.max(prev.bestScore ?? -9999, score),
       maxScore,
       lastPercent: percent,
@@ -128,34 +136,64 @@ export function recordTestCompletion({
   }
 
   const next = { completedSets, dailyChallenges, streak, totals };
-  writeJson(PROGRESS_KEY, next);
+  writeJson(scopedKey('progress'), next);
   return next;
 }
 
 export function loadFavorites() {
-  return readJson(FAVS_KEY, []);
+  return readJson(scopedKey('favorites'), []);
 }
 
 export function saveFavorites(list) {
-  writeJson(FAVS_KEY, list);
+  writeJson(scopedKey('favorites'), list);
 }
 
 export function loadRecentSets() {
-  return readJson(RECENT_KEY, []);
+  return readJson(scopedKey('recent'), []);
 }
 
 export function saveRecentSets(list) {
-  writeJson(RECENT_KEY, list);
+  writeJson(scopedKey('recent'), list);
+}
+
+export function getDisplayStreak(progress) {
+  const s = progress?.streak;
+  if (!s || !s.lastActiveDate) return 0;
+  const today = getTodayKey();
+  const yesterday = getYesterdayKey();
+  if (s.lastActiveDate === today || s.lastActiveDate === yesterday) return s.current || 0;
+  return 0;
+}
+
+/* ============================================================================
+ * 75% CHAPTER COMPLETION LOCK LOGIC
+ * ============================================================================ */
+export function getChapterCompletionPercent(chapter, progress) {
+  const tests = chapter?.tests || [];
+  if (!tests.length) return 100;
+  const doneCount = tests.filter((t) => {
+    const rec = progress?.completedSets?.[t.id];
+    return Boolean(rec && (rec.bestPercent >= 50 || rec.attempts >= 1));
+  }).length;
+  return Math.round((doneCount / tests.length) * 100);
+}
+
+export function isChapterUnlocked(chapters, chIdx, progress) {
+  if (chIdx <= 0) return { unlocked: true, prevPct: 100, prevName: '' };
+  const prevChapter = chapters[chIdx - 1];
+  const prevPct = getChapterCompletionPercent(prevChapter, progress);
+  return {
+    unlocked: prevPct >= MASTERY_UNLOCK_THRESHOLD,
+    prevPct,
+    prevName: prevChapter?.name || `Chapter ${chIdx}`,
+  };
 }
 
 /* ============================================================================
  * LOCAL MULTIPLAYER STANDING & MATCH HISTORY (100% localStorage)
  * ============================================================================ */
-const MP_HISTORY_KEY = 'bez_multiplayer_history_v1';
-const GAME_STATS_KEY = 'bez_game_stats_v1';
-
 export function loadMultiplayerHistory() {
-  const list = readJson(MP_HISTORY_KEY, []);
+  const list = readJson(scopedKey('mp_history'), []);
   return Array.isArray(list) ? list : [];
 }
 
@@ -202,7 +240,7 @@ export function recordMultiplayerMatch({
     playedAt: new Date().toISOString(),
   };
   const next = [entry, ...filtered].slice(0, 50);
-  writeJson(MP_HISTORY_KEY, next);
+  writeJson(scopedKey('mp_history'), next);
   return next;
 }
 
@@ -223,38 +261,119 @@ export function getMultiplayerStanding(history = loadMultiplayerHistory()) {
   return { matches, wins, podiums, totalPoints, bestRank, firstBonuses, avgAccuracy, tier };
 }
 
+/* ============================================================================
+ * GAMES ARCADE LEVEL MASTERY (30–50 LEVELS PER GAME + 75% UNLOCK GATE)
+ * ============================================================================ */
 export function loadGameStats() {
-  const saved = readJson(GAME_STATS_KEY, null);
+  const saved = readJson(scopedKey('game_stats'), null);
   return {
     totalXp: Number(saved?.totalXp) || 0,
     sessionsPlayed: Number(saved?.sessionsPlayed) || 0,
     bestStreak: Number(saved?.bestStreak) || 0,
     highScores: saved?.highScores || {},
+    // levelProgress: { [gameId]: { [levelNumber]: { bestPercent, bestScore, attempts, passed } } }
+    levelProgress: saved?.levelProgress || {},
   };
 }
 
-export function recordGameSession({ gameId, score = 0, xpEarned = 0, maxStreak = 0 }) {
+export function isGameLevelUnlocked(gameStats, gameId, levelNumber) {
+  if (levelNumber <= 1) return true;
+  const prevRec = gameStats?.levelProgress?.[gameId]?.[levelNumber - 1];
+  return Boolean(prevRec && Number(prevRec.bestPercent) >= MASTERY_UNLOCK_THRESHOLD);
+}
+
+export function getGameHighestUnlockedLevel(gameStats, gameId, totalLevels = 36) {
+  let highest = 1;
+  for (let lv = 2; lv <= totalLevels; lv += 1) {
+    if (isGameLevelUnlocked(gameStats, gameId, lv)) highest = lv;
+    else break;
+  }
+  return highest;
+}
+
+export function recordGameSession({ gameId, level = 1, percent = 100, score = 0, xpEarned = 0, maxStreak = 0 }) {
   const prev = loadGameStats();
   const nextHigh = { ...(prev.highScores || {}) };
   if (gameId) {
     nextHigh[gameId] = Math.max(Number(nextHigh[gameId]) || 0, Number(score) || 0);
   }
+  const nextLevelProgress = { ...(prev.levelProgress || {}) };
+  if (gameId && level >= 1) {
+    const gameLevels = { ...(nextLevelProgress[gameId] || {}) };
+    const existing = gameLevels[level] || { bestPercent: 0, bestScore: 0, attempts: 0 };
+    const bestPercent = Math.max(Number(existing.bestPercent) || 0, Math.min(100, Math.max(0, Math.round(Number(percent) || 0))));
+    gameLevels[level] = {
+      bestPercent,
+      bestScore: Math.max(Number(existing.bestScore) || 0, Number(score) || 0),
+      attempts: (existing.attempts || 0) + 1,
+      passed: bestPercent >= MASTERY_UNLOCK_THRESHOLD,
+      lastPlayedAt: new Date().toISOString(),
+    };
+    nextLevelProgress[gameId] = gameLevels;
+  }
+
   const next = {
     totalXp: prev.totalXp + Math.max(0, Math.round(Number(xpEarned) || 0)),
     sessionsPlayed: prev.sessionsPlayed + 1,
     bestStreak: Math.max(prev.bestStreak, Number(maxStreak) || 0),
     highScores: nextHigh,
+    levelProgress: nextLevelProgress,
   };
-  writeJson(GAME_STATS_KEY, next);
+  writeJson(scopedKey('game_stats'), next);
   return next;
 }
 
-export function getDisplayStreak(progress) {
-  if (!progress?.streak?.lastActiveDate) return 0;
-  const today = getTodayKey();
-  const yesterday = getYesterdayKey();
-  if (progress.streak.lastActiveDate === today || progress.streak.lastActiveDate === yesterday) {
-    return progress.streak.current || 0;
+/* ============================================================================
+ * OVERALL USER PERFORMANCE PERCENTAGE (CBT + GAMES + MULTIPLAYER)
+ * ============================================================================ */
+export function computeOverallPerformance(progress, gameStats, mpHistory = []) {
+  const scores = [];
+
+  // 1. CBT Test accuracy
+  const cbtAttempted = Number(progress?.totals?.questionsAttempted) || 0;
+  const cbtCorrect = Number(progress?.totals?.questionsCorrect) || 0;
+  const cbtPct = cbtAttempted > 0 ? Math.round((cbtCorrect / cbtAttempted) * 100) : null;
+  if (cbtPct !== null) scores.push(cbtPct);
+
+  // 2. Games Arcade level average %
+  const levelPcts = [];
+  for (const gameObj of Object.values(gameStats?.levelProgress || {})) {
+    for (const rec of Object.values(gameObj || {})) {
+      if (rec && Number.isFinite(rec.bestPercent)) levelPcts.push(rec.bestPercent);
+    }
   }
-  return 0;
+  const gamesPct = levelPcts.length > 0
+    ? Math.round(levelPcts.reduce((a, b) => a + b, 0) / levelPcts.length)
+    : null;
+  if (gamesPct !== null) scores.push(gamesPct);
+
+  // 3. Multiplayer average accuracy
+  const mpPct = mpHistory.length > 0
+    ? Math.round(mpHistory.reduce((s, m) => s + (Number(m.accuracy) || 0), 0) / mpHistory.length)
+    : null;
+  if (mpPct !== null) scores.push(mpPct);
+
+  const overallPercent = scores.length > 0
+    ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length)
+    : 0;
+
+  let verdict = 'Start Practicing';
+  let tone = 'info';
+  if (scores.length > 0) {
+    if (overallPercent >= 90) { verdict = 'Top 1% Officer'; tone = 'good'; }
+    else if (overallPercent >= 75) { verdict = 'Exam Ready'; tone = 'good'; }
+    else if (overallPercent >= 50) { verdict = 'Developing'; tone = 'warn'; }
+    else { verdict = 'Needs Focus'; tone = 'danger'; }
+  }
+
+  return {
+    overallPercent,
+    cbtPct: cbtPct ?? 0,
+    gamesPct: gamesPct ?? 0,
+    mpPct: mpPct ?? 0,
+    levelsCleared: levelPcts.filter((p) => p >= MASTERY_UNLOCK_THRESHOLD).length,
+    totalActivities: (progress?.totals?.testsCompleted || 0) + (gameStats?.sessionsPlayed || 0) + mpHistory.length,
+    verdict,
+    tone,
+  };
 }

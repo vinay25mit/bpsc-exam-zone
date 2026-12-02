@@ -18,6 +18,8 @@ import {
   Laptop,
   Leaf,
   Loader2,
+  Lock,
+  Mail,
   MapPin,
   MessageCircle,
   Moon,
@@ -40,14 +42,21 @@ import { initExternalAnalytics, trackSiteVisit, trackToolOpen } from './utils/an
 import { buildDailyChallengeSet, loadManifest, loadQuestionSet } from './utils/mcqLoader';
 import { buildOrganizedSyllabus } from './utils/syllabusOrganizer';
 import {
+  computeOverallPerformance,
   getDisplayStreak,
+  isChapterUnlocked,
   loadFavorites,
+  loadGameStats,
+  loadMultiplayerHistory,
   loadProgress,
   loadRecentSets,
+  MASTERY_UNLOCK_THRESHOLD,
   recordTestCompletion,
   saveFavorites,
   saveRecentSets,
 } from './utils/storage';
+import { getActiveUser } from './utils/auth';
+import EmailAuthModal from './components/EmailAuthModal';
 import MockTestEngine from './components/MockTestEngine';
 import LiveAspirantChat from './components/LiveAspirantChat';
 import LiveGroupBattle from './components/LiveGroupBattle';
@@ -110,10 +119,29 @@ export default function App() {
   const [onlineChatCount, setOnlineChatCount] = useState(1);
   const [pendingQuestionShare, setPendingQuestionShare] = useState(null);
 
-  // Student Progress & Visits
+  // Student Progress, Free Email Auth & Overall Performance %
+  const [currentUser, setCurrentUser] = useState(getActiveUser);
+  const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [chapterLockMsg, setChapterLockMsg] = useState('');
   const [progress, setProgress] = useState(loadProgress);
   const [favorites, setFavorites] = useState(loadFavorites);
   const [recentIds, setRecentIds] = useState(loadRecentSets);
+  const [gameStats, setGameStats] = useState(loadGameStats);
+  const [mpHistory, setMpHistory] = useState(loadMultiplayerHistory);
+
+  const overallPerf = useMemo(
+    () => computeOverallPerformance(progress, gameStats, mpHistory),
+    [progress, gameStats, mpHistory],
+  );
+
+  const reloadUserScopedData = (nextUser) => {
+    setCurrentUser(nextUser);
+    setProgress(loadProgress());
+    setFavorites(loadFavorites());
+    setRecentIds(loadRecentSets());
+    setGameStats(loadGameStats());
+    setMpHistory(loadMultiplayerHistory());
+  };
 
   useEffect(() => {
     initExternalAnalytics();
@@ -335,6 +363,23 @@ export default function App() {
           <div className="ez-nav-actions">
             <button
               type="button"
+              className="ez-aqi-pill good"
+              onClick={() => setAuthModalOpen(true)}
+              title="Overall Performance & Free Email Account"
+              style={{ cursor: 'pointer' }}
+            >
+              <Award size={13} /> {overallPerf.overallPercent}%
+            </button>
+            <button
+              type="button"
+              className="ez-btn ez-btn-outline ez-btn-sm"
+              onClick={() => setAuthModalOpen(true)}
+            >
+              <Mail size={14} />
+              <span className="ez-hide-xs">{currentUser ? currentUser.name.split(' ')[0] : 'Email Login'}</span>
+            </button>
+            <button
+              type="button"
               className="ez-icon-btn"
               onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
               title="Toggle Light / Night Study Mode"
@@ -348,7 +393,7 @@ export default function App() {
 
       <main className="ez-container">
         {route.view === 'games' ? (
-          <LearningGamesArcade manifest={manifest} onBack={openHome} />
+          <LearningGamesArcade manifest={manifest} onBack={openHome} onStatsUpdated={(st) => setGameStats(st)} />
         ) : route.view === 'live' ? (
           <LiveGroupBattle
             manifest={manifest}
@@ -390,6 +435,33 @@ export default function App() {
         ) : (
           /* ===================== STRUCTURED EXAM PORTAL HOME ===================== */
           <div className="ez-home-stack">
+            {/* OVERALL PERFORMANCE % STRIP (AQI-BHARAT EDITORIAL GAUGE) */}
+            <section className="ez-card ez-perf-strip">
+              <div className="ez-perf-left">
+                <div className={`ez-perf-ring ${overallPerf.tone}`}>
+                  <strong>{overallPerf.overallPercent}%</strong>
+                  <span>Overall</span>
+                </div>
+                <div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                    <span className="ez-ink-pill">{currentUser ? `👤 ${currentUser.name}` : '👤 Guest Aspirant'}</span>
+                    <span className={`ez-aqi-pill ${overallPerf.tone}`}>{overallPerf.verdict}</span>
+                  </div>
+                  <p className="ez-muted-copy" style={{ margin: '5px 0 0', fontSize: '0.82rem' }}>
+                    CBT Accuracy: <strong>{overallPerf.cbtPct}%</strong> · Games Mastery: <strong>{overallPerf.gamesPct}%</strong> · Multiplayer: <strong>{overallPerf.mpPct}%</strong> · Levels Cleared (≥75%): <strong>{overallPerf.levelsCleared}</strong>
+                  </p>
+                </div>
+              </div>
+              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                <button type="button" className="ez-btn ez-btn-primary ez-btn-sm" onClick={openGamesArcade}>
+                  <Gamepad2 size={14} /> 9 Visual Games (330+ Levels)
+                </button>
+                <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => setAuthModalOpen(true)}>
+                  <Mail size={14} /> {currentUser ? 'Account / Backup' : 'Free Email Login'}
+                </button>
+              </div>
+            </section>
+
             {/* AUTHENTIC BPSC & GOVT EXAM HERO */}
             <section className="ez-hero">
               <div className="ez-hero-left">
@@ -612,28 +684,51 @@ export default function App() {
                         </div>
                       </div>
 
+                      {chapterLockMsg && (
+                        <div className="ez-greeting-banner skip ez-animate-pop" style={{ marginBottom: 12 }}>
+                          <Lock size={15} /> <span>{chapterLockMsg}</span>
+                        </div>
+                      )}
+
                       <div className="ez-accordion-stack">
                         {activeSection.chapters.map((chapter, chIdx) => {
                           const visibleTests = filterTestsByStatus(chapter.tests);
                           const chDone = chapter.tests.filter((t) => progress.completedSets?.[t.id]).length;
                           const chPct = chapter.tests.length > 0 ? Math.round((chDone / chapter.tests.length) * 100) : 0;
-                          const isExpanded = Boolean(expandedChapters[chapter.id]);
+                          const lockState = isChapterUnlocked(activeSection.chapters, chIdx, progress);
+                          const isExpanded = lockState.unlocked && Boolean(expandedChapters[chapter.id]);
 
                           return (
-                            <div key={chapter.id} className="ez-card ez-chapter-card">
+                            <div key={chapter.id} className={`ez-card ez-chapter-card${!lockState.unlocked ? ' is-locked' : ''}`}>
                               <button
                                 type="button"
                                 className="ez-chapter-toggle"
-                                onClick={() => setExpandedChapters((prev) => ({ ...prev, [chapter.id]: !isExpanded }))}
+                                onClick={() => {
+                                  if (!lockState.unlocked) {
+                                    setChapterLockMsg(`Chapter ${chIdx + 1} is locked! Complete at least ${MASTERY_UNLOCK_THRESHOLD}% of "${lockState.prevName}" first (currently ${lockState.prevPct}%).`);
+                                    window.setTimeout(() => setChapterLockMsg(''), 3800);
+                                    return;
+                                  }
+                                  setChapterLockMsg('');
+                                  setExpandedChapters((prev) => ({ ...prev, [chapter.id]: !isExpanded }));
+                                }}
                               >
                                 <div className="ez-chapter-title-group">
-                                  <span className="ez-chapter-index" style={{ background: activeSection.softBg, color: activeSection.accent }}>
-                                    Ch {String(chIdx + 1).padStart(2, '0')}
+                                  <span className="ez-chapter-index" style={{ background: lockState.unlocked ? activeSection.softBg : 'rgba(107,100,92,0.14)', color: lockState.unlocked ? activeSection.accent : 'var(--muted)' }}>
+                                    {lockState.unlocked ? `Ch ${String(chIdx + 1).padStart(2, '0')}` : <Lock size={14} />}
                                   </span>
                                   <div>
                                     <h3>{chapter.name} <span className="ez-hindi-sub">({chapter.hindiName})</span></h3>
                                     <div className="ez-sub-meta">
-                                      {chapter.tests.length} Tests · {chapter.totalQuestions.toLocaleString()} MCQs · <strong>{chDone}/{chapter.tests.length} Completed ({chPct}%)</strong>
+                                      {!lockState.unlocked ? (
+                                        <span style={{ color: 'var(--amber)', fontWeight: 600 }}>
+                                          🔒 Locked — Reach {MASTERY_UNLOCK_THRESHOLD}% in Ch {String(chIdx).padStart(2, '0')} ({lockState.prevPct}% done)
+                                        </span>
+                                      ) : (
+                                        <>
+                                          {chapter.tests.length} Tests · {chapter.totalQuestions.toLocaleString()} MCQs · <strong>{chDone}/{chapter.tests.length} Completed ({chPct}%)</strong>
+                                        </>
+                                      )}
                                     </div>
                                   </div>
                                 </div>
@@ -641,7 +736,7 @@ export default function App() {
                                   <div className="ez-progress-bar compact">
                                     <span style={{ width: `${chPct}%`, background: activeSection.accent }} />
                                   </div>
-                                  {isExpanded ? <ChevronDown size={18} /> : <ChevronRight size={18} />}
+                                  {!lockState.unlocked ? <Lock size={16} color="var(--muted)" /> : isExpanded ? <ChevronDown size={18} /> : <ChevronRight size={18} />}
                                 </div>
                               </button>
 
@@ -770,6 +865,15 @@ export default function App() {
           <span>Chat</span>
         </button>
       </nav>
+
+      {authModalOpen && (
+        <EmailAuthModal
+          user={currentUser}
+          overallPerf={overallPerf}
+          onClose={() => setAuthModalOpen(false)}
+          onAuthChanged={reloadUserScopedData}
+        />
+      )}
 
       {/* CLEAN PROFESSIONAL FOOTER (Crawlable Static Links for Google SEO & AdSense Approval) */}
       <footer className="ez-footer no-print">

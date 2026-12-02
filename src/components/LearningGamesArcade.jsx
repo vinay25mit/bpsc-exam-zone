@@ -7,15 +7,19 @@ import {
   Clock,
   Flame,
   Gamepad2,
+  Grid,
   Heart,
+  HelpCircle,
   Languages,
   Layers,
   ListOrdered,
+  Lock,
   Play,
   RotateCcw,
   Shield,
   Sparkles,
   Trophy,
+  Type,
   XCircle,
   Zap,
 } from 'lucide-react';
@@ -28,19 +32,59 @@ import {
   MATCH_PAIR_DECKS,
   TRUE_FALSE_BANK,
 } from '../data/gameContent';
+import {
+  buildCrosswordLevel,
+  buildMemoryFlipLevel,
+  buildWordleLevel,
+  GAME_LEVEL_COUNTS,
+  getLevelDifficulty,
+} from '../data/gameLevels';
 import { buildDailyChallengeSet } from '../utils/mcqLoader';
-import { loadGameStats, recordGameSession } from '../utils/storage';
+import {
+  getGameHighestUnlockedLevel,
+  isGameLevelUnlocked,
+  loadGameStats,
+  MASTERY_UNLOCK_THRESHOLD,
+  recordGameSession,
+} from '../utils/storage';
 import { trackToolOpen } from '../utils/analytics';
 
 const GAME_MODES = [
+  {
+    id: 'crossword',
+    title: 'Visual Exam Crossword',
+    titleHi: 'विजुअल वर्ग पहेली (Crossword)',
+    desc: 'Interactive 2D letter grid with emoji clues across Bihar, Polity, History & Science',
+    icon: Grid,
+    accent: '#0e7c3a',
+    badge: `🧩 ${GAME_LEVEL_COUNTS.crossword} Levels`,
+  },
+  {
+    id: 'word-builder',
+    title: 'Exam Wordle / Spell GK',
+    titleHi: 'शब्द पहेली (Exam Wordle)',
+    desc: 'Visual clue + tap letter tiles to spell high-yield BPSC & SSC terms',
+    icon: Type,
+    accent: '#2563eb',
+    badge: `🔤 ${GAME_LEVEL_COUNTS['word-builder']} Levels`,
+  },
+  {
+    id: 'memory-flip',
+    title: 'Visual Memory Flip',
+    titleHi: 'मेमोरी फ्लिप कार्ड्स',
+    desc: 'Flip visual cards to pair icons, articles, rivers & vitamins in minimum moves',
+    icon: Sparkles,
+    accent: '#d97706',
+    badge: `🃏 ${GAME_LEVEL_COUNTS['memory-flip']} Levels`,
+  },
   {
     id: 'rapid-fire',
     title: 'Rapid-Fire Blitz',
     titleHi: '60-सेकंड रैपिड फायर',
     desc: '60-second MCQ sprint · Streak combos & speed XP',
     icon: Zap,
-    accent: '#f59e0b',
-    badge: '⚡ 60s Sprint',
+    accent: '#ea580c',
+    badge: `⚡ ${GAME_LEVEL_COUNTS['rapid-fire']} Levels`,
   },
   {
     id: 'survival-mode',
@@ -48,8 +92,8 @@ const GAME_MODES = [
     titleHi: 'सर्वाइवल मोड (3 लाइफ)',
     desc: 'Keep going until 3 wrong · Skip safely with 0 penalty',
     icon: Heart,
-    accent: '#e11d48',
-    badge: '❤️ Endless',
+    accent: '#be123c',
+    badge: `❤️ ${GAME_LEVEL_COUNTS['survival-mode']} Levels`,
   },
   {
     id: 'match-pairs',
@@ -57,8 +101,8 @@ const GAME_MODES = [
     titleHi: 'जोड़ी मिलाओ (Match Pairs)',
     desc: 'Connect Articles, Bihar Districts, Battles & Vitamins',
     icon: Layers,
-    accent: '#2563eb',
-    badge: '🧩 Interactive',
+    accent: '#0369a1',
+    badge: `🔗 ${GAME_LEVEL_COUNTS['match-pairs']} Levels`,
   },
   {
     id: 'true-false',
@@ -66,8 +110,8 @@ const GAME_MODES = [
     titleHi: 'सही या गलत (True/False)',
     desc: 'One-tap high-yield fact verification with explanations',
     icon: CheckCircle2,
-    accent: '#10b981',
-    badge: '✅ Instant',
+    accent: '#059669',
+    badge: `✅ ${GAME_LEVEL_COUNTS['true-false']} Levels`,
   },
   {
     id: 'assertion-reason',
@@ -76,7 +120,7 @@ const GAME_MODES = [
     desc: 'BPSC / UPSC analytical statement reasoning challenge',
     icon: Shield,
     accent: '#7c3aed',
-    badge: '🧠 Officer Pro',
+    badge: `🧠 ${GAME_LEVEL_COUNTS['assertion-reason']} Levels`,
   },
   {
     id: 'chronology-game',
@@ -84,8 +128,8 @@ const GAME_MODES = [
     titleHi: 'कालक्रम सजाओ (Timeline)',
     desc: 'Tap historic & constitutional events in exact year order',
     icon: ListOrdered,
-    accent: '#0ea5e9',
-    badge: '⏳ Timeline',
+    accent: '#0284c7',
+    badge: `⏳ ${GAME_LEVEL_COUNTS['chronology-game']} Levels`,
   },
 ];
 
@@ -113,13 +157,14 @@ function shuffleArr(list) {
   return copy;
 }
 
-export default function LearningGamesArcade({ manifest, onBack }) {
+export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }) {
   const [lang, setLang] = useState(() => localStorage.getItem('bez_q_lang') || 'hi');
-  const [difficulty, setDifficulty] = useState('medium');
-  const [activeGame, setActiveGame] = useState(null); // null | gameId
+  const [selectedGameId, setSelectedGameId] = useState(null); // null -> Game Catalog | gameId -> Level Map
+  const [activeLevel, setActiveLevel] = useState(null); // null -> Level Map | number -> Playing Level!
   const [stats, setStats] = useState(loadGameStats);
+  const [lockToast, setLockToast] = useState('');
 
-  // Shared game session state
+  // Shared session state
   const [loading, setLoading] = useState(false);
   const [score, setScore] = useState(0);
   const [xpEarned, setXpEarned] = useState(0);
@@ -127,38 +172,52 @@ export default function LearningGamesArcade({ manifest, onBack }) {
   const [maxStreak, setMaxStreak] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
   const [wrongCount, setWrongCount] = useState(0);
-  const [skippedCount, setSkippedCount] = useState(0);
-  const [greeting, setGreeting] = useState(null); // { type, text }
+  const [greeting, setGreeting] = useState(null);
   const [finished, setFinished] = useState(false);
+  const [finalPercent, setFinalPercent] = useState(0);
 
-  // Rapid-Fire & Survival MCQ state
+  // Visual Crossword state
+  const [cwData, setCwData] = useState(null);
+  const [cwInputs, setCwInputs] = useState({}); // { "r-c": "A" }
+  const [cwChecked, setCwChecked] = useState(false);
+
+  // Wordle / Word-Builder state
+  const [wbData, setWbData] = useState(null);
+  const [wbTiles, setWbTiles] = useState([]);
+  const [wbPickedIdxs, setWbPickedIdxs] = useState([]);
+  const [wbStatus, setWbStatus] = useState(''); // '' | 'won' | 'wrong'
+
+  // Visual Memory Flip state
+  const [mfData, setMfData] = useState(null);
+  const [mfFlipped, setMfFlipped] = useState([]);
+  const [mfMatched, setMfMatched] = useState([]);
+  const [mfMoves, setMfMoves] = useState(0);
+
+  // MCQ / Rapid-Fire / Survival state
   const [mcqPool, setMcqPool] = useState([]);
   const [qIdx, setQIdx] = useState(0);
   const [selectedOpt, setSelectedOpt] = useState('');
   const [timeLeft, setTimeLeft] = useState(60);
   const [hearts, setHearts] = useState(3);
 
-  // Match Pairs state
-  const [pairDeckIdx, setPairDeckIdx] = useState(0);
+  // Match Pairs / True-False / AR / Chronology state
   const [leftItems, setLeftItems] = useState([]);
   const [rightItems, setRightItems] = useState([]);
   const [selectedLeft, setSelectedLeft] = useState(null);
   const [matchedIds, setMatchedIds] = useState([]);
   const [wrongPairFlash, setWrongPairFlash] = useState(null);
-
-  // True/False & Assertion-Reason state
   const [tfItems, setTfItems] = useState([]);
   const [arItems, setArItems] = useState([]);
   const [revealed, setRevealed] = useState(false);
-
-  // Chronology state
-  const [chronoIdx, setChronoIdx] = useState(0);
+  const [chronoSet, setChronoSet] = useState(null);
   const [chronoChoices, setChronoChoices] = useState([]);
   const [chronoPicked, setChronoPicked] = useState([]);
   const [chronoChecked, setChronoChecked] = useState(false);
 
   const qStartRef = useRef(Date.now());
-  const diffMeta = useMemo(() => DIFFICULTY_LEVELS.find((d) => d.id === difficulty) || DIFFICULTY_LEVELS[1], [difficulty]);
+  const totalLevelsForSelected = selectedGameId ? (GAME_LEVEL_COUNTS[selectedGameId] || 36) : 36;
+  const activeDiff = activeLevel ? getLevelDifficulty(activeLevel, totalLevelsForSelected) : 'medium';
+  const diffMeta = useMemo(() => DIFFICULTY_LEVELS.find((d) => d.id === activeDiff) || DIFFICULTY_LEVELS[1], [activeDiff]);
 
   const toggleLang = (next) => {
     setLang(next);
@@ -172,9 +231,9 @@ export default function LearningGamesArcade({ manifest, onBack }) {
     setMaxStreak(0);
     setCorrectCount(0);
     setWrongCount(0);
-    setSkippedCount(0);
     setGreeting(null);
     setFinished(false);
+    setFinalPercent(0);
     setQIdx(0);
     setSelectedOpt('');
     setRevealed(false);
@@ -183,30 +242,72 @@ export default function LearningGamesArcade({ manifest, onBack }) {
     qStartRef.current = Date.now();
   };
 
-  const finishGame = (finalScore = score, finalXp = xpEarned, finalMaxStreak = maxStreak) => {
+  const completeLevel = ({ pct, finalScore, finalXp, finalMaxStreak }) => {
+    const safePct = Math.min(100, Math.max(0, Math.round(Number(pct) || 0)));
+    setFinalPercent(safePct);
     setFinished(true);
     const updated = recordGameSession({
-      gameId: activeGame,
-      score: finalScore,
-      xpEarned: finalXp,
-      maxStreak: finalMaxStreak,
+      gameId: selectedGameId,
+      level: activeLevel || 1,
+      percent: safePct,
+      score: finalScore ?? score,
+      xpEarned: finalXp ?? xpEarned,
+      maxStreak: finalMaxStreak ?? maxStreak,
     });
     setStats(updated);
+    onStatsUpdated?.(updated);
   };
 
-  const launchGame = async (gameId) => {
-    trackToolOpen(gameId, GAME_MODES.find((g) => g.id === gameId)?.title || gameId);
+  const startGameLevel = async (gameId, lvNum) => {
+    if (!isGameLevelUnlocked(stats, gameId, lvNum)) {
+      setLockToast(`🔒 Level ${lvNum} is locked! Score at least ${MASTERY_UNLOCK_THRESHOLD}% on Level ${lvNum - 1} to unlock.`);
+      window.setTimeout(() => setLockToast(''), 3200);
+      return;
+    }
+    setLockToast('');
+    trackToolOpen(gameId, `${GAME_MODES.find((g) => g.id === gameId)?.title || gameId} Lv ${lvNum}`);
     resetSession();
-    setActiveGame(gameId);
+    setSelectedGameId(gameId);
+    setActiveLevel(lvNum);
+
+    if (gameId === 'crossword') {
+      const data = buildCrosswordLevel(lvNum);
+      setCwData(data);
+      // Pre-fill 1 starting letter of the anchor word so players immediately see how it works!
+      const anchor = data.clues[0];
+      setCwInputs(anchor ? { [`${anchor.row}-${anchor.col}`]: anchor.word[0] } : {});
+      setCwChecked(false);
+      return;
+    }
+
+    if (gameId === 'word-builder') {
+      const data = buildWordleLevel(lvNum);
+      setWbData(data);
+      const letters = data.word.split('').map((ch, idx) => ({ id: idx, ch }));
+      setWbTiles(shuffleArr(letters));
+      setWbPickedIdxs([]);
+      setWbStatus('');
+      return;
+    }
+
+    if (gameId === 'memory-flip') {
+      const data = buildMemoryFlipLevel(lvNum);
+      setMfData(data);
+      setMfFlipped([]);
+      setMfMatched([]);
+      setMfMoves(0);
+      return;
+    }
 
     if (gameId === 'rapid-fire' || gameId === 'survival-mode') {
       setLoading(true);
       try {
         const ds = await buildDailyChallengeSet(manifest, { useDailySeed: false, count: 40 });
         const all = ds?.questions || [];
-        const filtered = all.filter((q) => inferQuestionDifficulty(q) === difficulty);
-        const pool = filtered.length >= 10 ? shuffleArr(filtered) : shuffleArr(all);
-        setMcqPool(pool);
+        const lvDiff = getLevelDifficulty(lvNum, GAME_LEVEL_COUNTS[gameId]);
+        const byDiff = all.filter((q) => inferQuestionDifficulty(q) === lvDiff);
+        const pool = (byDiff.length >= 8 ? byDiff : all).slice(0, 8);
+        setMcqPool(shuffleArr(pool));
       } catch {
         setMcqPool([]);
       } finally {
@@ -216,264 +317,236 @@ export default function LearningGamesArcade({ manifest, onBack }) {
     }
 
     if (gameId === 'match-pairs') {
-      const matchingDecks = MATCH_PAIR_DECKS.filter((d) => d.difficulty === difficulty);
-      const deck = matchingDecks[0] || MATCH_PAIR_DECKS[0];
-      const dIdx = MATCH_PAIR_DECKS.indexOf(deck);
-      loadPairDeck(dIdx >= 0 ? dIdx : 0);
+      const deck = MATCH_PAIR_DECKS[(lvNum - 1) % MATCH_PAIR_DECKS.length];
+      setLeftItems(shuffleArr(deck.pairs));
+      setRightItems(shuffleArr(deck.pairs));
+      setSelectedLeft(null);
+      setMatchedIds([]);
+      setWrongPairFlash(null);
       return;
     }
 
     if (gameId === 'true-false') {
-      const byDiff = TRUE_FALSE_BANK.filter((item) => item.difficulty === difficulty);
-      const rest = TRUE_FALSE_BANK.filter((item) => item.difficulty !== difficulty);
-      setTfItems([...shuffleArr(byDiff), ...shuffleArr(rest)].slice(0, 10));
+      const rotated = [...TRUE_FALSE_BANK.slice((lvNum - 1) % TRUE_FALSE_BANK.length), ...TRUE_FALSE_BANK].slice(0, 6);
+      setTfItems(rotated);
       return;
     }
 
     if (gameId === 'assertion-reason') {
-      setArItems(shuffleArr(ASSERTION_REASON_BANK));
+      const rotated = [...ASSERTION_REASON_BANK.slice((lvNum - 1) % ASSERTION_REASON_BANK.length), ...ASSERTION_REASON_BANK].slice(0, 4);
+      setArItems(rotated);
       return;
     }
 
     if (gameId === 'chronology-game') {
-      loadChronoSet(0);
+      const set = CHRONOLOGY_SETS[(lvNum - 1) % CHRONOLOGY_SETS.length];
+      setChronoSet(set);
+      setChronoChoices(shuffleArr(set.events));
+      setChronoPicked([]);
+      setChronoChecked(false);
     }
   };
 
-  const loadPairDeck = (idx) => {
-    const safeIdx = idx % MATCH_PAIR_DECKS.length;
-    const deck = MATCH_PAIR_DECKS[safeIdx];
-    setPairDeckIdx(safeIdx);
-    setLeftItems(shuffleArr(deck.pairs));
-    setRightItems(shuffleArr(deck.pairs));
-    setSelectedLeft(null);
-    setMatchedIds([]);
-    setWrongPairFlash(null);
-  };
-
-  const loadChronoSet = (idx) => {
-    const safeIdx = idx % CHRONOLOGY_SETS.length;
-    const set = CHRONOLOGY_SETS[safeIdx];
-    setChronoIdx(safeIdx);
-    setChronoChoices(shuffleArr(set.events));
-    setChronoPicked([]);
-    setChronoChecked(false);
-  };
-
-  // 60-second Rapid-Fire countdown
+  // Rapid-Fire 60s countdown
   useEffect(() => {
-    if (activeGame !== 'rapid-fire' || finished || loading) return undefined;
+    if (selectedGameId !== 'rapid-fire' || !activeLevel || finished || loading) return undefined;
     const id = window.setInterval(() => {
       setTimeLeft((prev) => {
         if (prev <= 1) {
           window.clearInterval(id);
-          finishGame();
+          const pct = mcqPool.length > 0 ? Math.round((correctCount / mcqPool.length) * 100) : 0;
+          completeLevel({ pct, finalScore: score, finalXp: xpEarned, finalMaxStreak: maxStreak });
           return 0;
         }
         return prev - 1;
       });
     }, 1000);
     return () => window.clearInterval(id);
-  }, [activeGame, finished, loading]);
+  }, [selectedGameId, activeLevel, finished, loading, correctCount, mcqPool.length, score, xpEarned, maxStreak]);
 
-  const handleMcqAnswer = (optKey) => {
-    if (selectedOpt || !mcqPool[qIdx]) return;
-    const q = mcqPool[qIdx];
-    const isCorrect = optKey === q.correctAnswer;
-    const elapsedMs = Date.now() - qStartRef.current;
-    const isFast = elapsedMs < 5500;
-    setSelectedOpt(optKey);
+  /* ---------------- CROSSWORD HANDLERS ---------------- */
+  const handleCwCellChange = (r, c, val) => {
+    const ch = String(val || '').replace(/[^a-zA-Z]/g, '').slice(-1).toUpperCase();
+    setCwInputs((prev) => ({ ...prev, [`${r}-${c}`]: ch }));
+    setCwChecked(false);
+  };
 
-    if (isCorrect) {
-      const nextStreak = streak + 1;
-      const nextMax = Math.max(maxStreak, nextStreak);
-      const pts = Math.round((10 + (isFast ? 5 : 0) + Math.min(10, nextStreak * 2)) * diffMeta.xpMult);
-      const nextScore = score + pts;
-      const nextXp = xpEarned + pts;
-      setStreak(nextStreak);
-      setMaxStreak(nextMax);
-      setCorrectCount((c) => c + 1);
-      setScore(nextScore);
-      setXpEarned(nextXp);
-      setGreeting({
-        type: 'correct',
-        text: `${getAnswerGreeting({ type: 'correct', streak: nextStreak, fast: isFast, lang, seed: qIdx })} (+${pts} XP)`,
-      });
-      window.setTimeout(() => {
-        if (qIdx + 1 >= mcqPool.length) {
-          finishGame(nextScore, nextXp, nextMax);
-        } else {
-          setQIdx((i) => i + 1);
-          setSelectedOpt('');
-          qStartRef.current = Date.now();
-        }
-      }, activeGame === 'rapid-fire' ? 650 : 1050);
-    } else {
-      const nextScore = Math.max(0, score - 2);
-      setStreak(0);
-      setWrongCount((w) => w + 1);
-      setScore(nextScore);
-      setGreeting({
-        type: 'wrong',
-        text: `${getAnswerGreeting({ type: 'wrong', lang, seed: qIdx })} (−2 pts · Ans: ${q.correctAnswer})`,
-      });
-      if (activeGame === 'survival-mode') {
-        const nextHearts = hearts - 1;
-        setHearts(nextHearts);
-        if (nextHearts <= 0) {
-          window.setTimeout(() => finishGame(nextScore, xpEarned, maxStreak), 1100);
+  const revealCwHint = () => {
+    if (!cwData) return;
+    for (let r = 0; r < cwData.rows; r += 1) {
+      for (let c = 0; c < cwData.cols; c += 1) {
+        const sol = cwData.solutionGrid[r][c];
+        if (sol && cwInputs[`${r}-${c}`] !== sol) {
+          setCwInputs((prev) => ({ ...prev, [`${r}-${c}`]: sol }));
           return;
         }
       }
-      window.setTimeout(() => {
-        if (qIdx + 1 >= mcqPool.length) {
-          finishGame(nextScore, xpEarned, maxStreak);
-        } else {
-          setQIdx((i) => i + 1);
-          setSelectedOpt('');
-          qStartRef.current = Date.now();
-        }
-      }, activeGame === 'rapid-fire' ? 850 : 1350);
     }
   };
 
-  const handleMcqSkip = () => {
-    if (selectedOpt || !mcqPool[qIdx]) return;
-    setSkippedCount((s) => s + 1);
-    setGreeting({ type: 'skip', text: getAnswerGreeting({ type: 'skip', lang, seed: qIdx }) });
-    if (qIdx + 1 >= mcqPool.length) {
-      finishGame();
-    } else {
-      setQIdx((i) => i + 1);
-      setSelectedOpt('');
-      qStartRef.current = Date.now();
+  const checkCrossword = () => {
+    if (!cwData) return;
+    let totalCells = 0;
+    let correctCells = 0;
+    for (let r = 0; r < cwData.rows; r += 1) {
+      for (let c = 0; c < cwData.cols; c += 1) {
+        const sol = cwData.solutionGrid[r][c];
+        if (!sol) continue;
+        totalCells += 1;
+        if ((cwInputs[`${r}-${c}`] || '').toUpperCase() === sol) correctCells += 1;
+      }
     }
+    setCwChecked(true);
+    const pct = totalCells > 0 ? Math.round((correctCells / totalCells) * 100) : 0;
+    const pts = Math.round(pct * diffMeta.xpMult);
+    setCorrectCount(correctCells);
+    setWrongCount(totalCells - correctCells);
+    setScore(pts);
+    setXpEarned(pts);
+    if (pct >= MASTERY_UNLOCK_THRESHOLD) {
+      setGreeting({ type: 'correct', text: `${getAnswerGreeting({ type: 'correct', streak: 3, lang, seed: activeLevel })} (${pct}%)` });
+      window.setTimeout(() => completeLevel({ pct, finalScore: pts, finalXp: pts, finalMaxStreak: 3 }), 900);
+    } else {
+      setGreeting({ type: 'wrong', text: `You got ${pct}% — reach ${MASTERY_UNLOCK_THRESHOLD}% to unlock Level ${activeLevel + 1}! Use Hint if stuck.` });
+    }
+  };
+
+  /* ---------------- WORD BUILDER / EXAM WORDLE HANDLERS ---------------- */
+  const handleWbTapTile = (tileId) => {
+    if (wbStatus === 'won') return;
+    if (wbPickedIdxs.includes(tileId)) {
+      setWbPickedIdxs((prev) => prev.filter((id) => id !== tileId));
+    } else {
+      setWbPickedIdxs((prev) => [...prev, tileId]);
+    }
+    setWbStatus('');
+  };
+
+  const checkWordBuilder = () => {
+    if (!wbData) return;
+    const guess = wbPickedIdxs.map((id) => wbTiles.find((t) => t.id === id)?.ch || '').join('');
+    if (guess === wbData.word) {
+      setWbStatus('won');
+      const pts = Math.round(100 * diffMeta.xpMult);
+      setScore(pts);
+      setXpEarned(pts);
+      setCorrectCount(1);
+      setGreeting({ type: 'correct', text: `${getAnswerGreeting({ type: 'correct', streak: 3, lang, seed: activeLevel })} (+${pts} XP)` });
+      window.setTimeout(() => completeLevel({ pct: 100, finalScore: pts, finalXp: pts, finalMaxStreak: 1 }), 850);
+    } else {
+      setWbStatus('wrong');
+      setWrongCount((w) => w + 1);
+      setGreeting({ type: 'wrong', text: getAnswerGreeting({ type: 'wrong', lang, seed: wrongCount }) });
+    }
+  };
+
+  /* ---------------- VISUAL MEMORY FLIP HANDLERS ---------------- */
+  const handleMemoryFlip = (uid) => {
+    if (!mfData || mfMatched.includes(uid) || mfFlipped.includes(uid) || mfFlipped.length >= 2) return;
+    const nextFlipped = [...mfFlipped, uid];
+    setMfFlipped(nextFlipped);
+
+    if (nextFlipped.length === 2) {
+      const nextMoves = mfMoves + 1;
+      setMfMoves(nextMoves);
+      const c1 = mfData.cards.find((c) => c.uid === nextFlipped[0]);
+      const c2 = mfData.cards.find((c) => c.uid === nextFlipped[1]);
+      if (c1 && c2 && c1.pairId === c2.pairId) {
+        const nextMatched = [...mfMatched, c1.uid, c2.uid];
+        setMfMatched(nextMatched);
+        setMfFlipped([]);
+        setCorrectCount((c) => c + 1);
+        setGreeting({ type: 'correct', text: getAnswerGreeting({ type: 'correct', streak: nextMatched.length / 2, lang, seed: nextMoves }) });
+        if (nextMatched.length >= mfData.cards.length) {
+          // Score >= 75% easily achievable when moves <= pairCount * 2.5
+          const ideal = mfData.pairCount;
+          const pct = Math.max(60, Math.min(100, Math.round((ideal / Math.max(ideal, nextMoves * 0.65)) * 100)));
+          const pts = Math.round(pct * diffMeta.xpMult);
+          window.setTimeout(() => completeLevel({ pct, finalScore: pts, finalXp: pts, finalMaxStreak: ideal }), 650);
+        }
+      } else {
+        setWrongCount((w) => w + 1);
+        window.setTimeout(() => setMfFlipped([]), 750);
+      }
+    }
+  };
+
+  /* ---------------- MCQ (RAPID-FIRE / SURVIVAL) HANDLERS ---------------- */
+  const handleMcqAnswer = (optKey) => {
+    if (selectedOpt || !mcqPool[qIdx]) return;
+    const q = mcqPool[qIdx];
+    const ok = optKey === q.correctAnswer;
+    setSelectedOpt(optKey);
+
+    const nextCorrect = correctCount + (ok ? 1 : 0);
+    const nextWrong = wrongCount + (ok ? 0 : 1);
+    const nextStreak = ok ? streak + 1 : 0;
+    const nextMax = Math.max(maxStreak, nextStreak);
+    const pts = ok ? Math.round(15 * diffMeta.xpMult) : 0;
+    const nextScore = ok ? score + pts : Math.max(0, score - 2);
+    const nextXp = xpEarned + pts;
+
+    setCorrectCount(nextCorrect);
+    setWrongCount(nextWrong);
+    setStreak(nextStreak);
+    setMaxStreak(nextMax);
+    setScore(nextScore);
+    setXpEarned(nextXp);
+    setGreeting({
+      type: ok ? 'correct' : 'wrong',
+      text: getAnswerGreeting({ type: ok ? 'correct' : 'wrong', streak: nextStreak, lang, seed: qIdx }),
+    });
+
+    if (!ok && selectedGameId === 'survival-mode') {
+      const nextHearts = hearts - 1;
+      setHearts(nextHearts);
+      if (nextHearts <= 0) {
+        const pct = mcqPool.length > 0 ? Math.round((nextCorrect / mcqPool.length) * 100) : 0;
+        window.setTimeout(() => completeLevel({ pct, finalScore: nextScore, finalXp: nextXp, finalMaxStreak: nextMax }), 950);
+        return;
+      }
+    }
+
+    window.setTimeout(() => {
+      if (qIdx + 1 >= mcqPool.length) {
+        const pct = mcqPool.length > 0 ? Math.round((nextCorrect / mcqPool.length) * 100) : 0;
+        completeLevel({ pct, finalScore: nextScore, finalXp: nextXp, finalMaxStreak: nextMax });
+      } else {
+        setQIdx((i) => i + 1);
+        setSelectedOpt('');
+        qStartRef.current = Date.now();
+      }
+    }, 750);
   };
 
   const handlePairRightTap = (rightItem) => {
     if (!selectedLeft || matchedIds.includes(rightItem.id)) return;
     if (selectedLeft.id === rightItem.id) {
       const nextMatched = [...matchedIds, rightItem.id];
-      const nextStreak = streak + 1;
-      const nextMax = Math.max(maxStreak, nextStreak);
+      const nextCorrect = correctCount + 1;
       const pts = Math.round(15 * diffMeta.xpMult);
-      const nextScore = score + pts;
-      const nextXp = xpEarned + pts;
       setMatchedIds(nextMatched);
       setSelectedLeft(null);
-      setStreak(nextStreak);
-      setMaxStreak(nextMax);
-      setCorrectCount((c) => c + 1);
-      setScore(nextScore);
-      setXpEarned(nextXp);
-      setGreeting({
-        type: 'correct',
-        text: `${getAnswerGreeting({ type: 'correct', streak: nextStreak, lang, seed: nextMatched.length })} (+${pts} XP)`,
-      });
+      setCorrectCount(nextCorrect);
+      setScore((s) => s + pts);
+      setXpEarned((x) => x + pts);
+      setGreeting({ type: 'correct', text: getAnswerGreeting({ type: 'correct', streak: nextMatched.length, lang, seed: nextMatched.length }) });
       if (nextMatched.length >= leftItems.length) {
-        window.setTimeout(() => finishGame(nextScore, nextXp, nextMax), 700);
+        const pct = Math.round((nextCorrect / Math.max(1, nextCorrect + wrongCount)) * 100);
+        window.setTimeout(() => completeLevel({ pct, finalScore: score + pts, finalXp: xpEarned + pts, finalMaxStreak: nextMatched.length }), 650);
       }
     } else {
-      setStreak(0);
       setWrongCount((w) => w + 1);
-      setScore((s) => Math.max(0, s - 3));
       setWrongPairFlash(rightItem.id);
       setGreeting({ type: 'wrong', text: getAnswerGreeting({ type: 'wrong', lang, seed: wrongCount }) });
       window.setTimeout(() => setWrongPairFlash(null), 500);
     }
   };
 
-  const handleTrueFalse = (choice) => {
-    if (revealed || !tfItems[qIdx]) return;
-    const item = tfItems[qIdx];
-    const ok = choice === item.answer;
-    setRevealed(true);
-    if (ok) {
-      const nextStreak = streak + 1;
-      const nextMax = Math.max(maxStreak, nextStreak);
-      const pts = Math.round(12 * diffMeta.xpMult);
-      setStreak(nextStreak);
-      setMaxStreak(nextMax);
-      setCorrectCount((c) => c + 1);
-      setScore((s) => s + pts);
-      setXpEarned((x) => x + pts);
-      setGreeting({
-        type: 'correct',
-        text: `${getAnswerGreeting({ type: 'correct', streak: nextStreak, lang, seed: qIdx })} (+${pts} XP)`,
-      });
-    } else {
-      setStreak(0);
-      setWrongCount((w) => w + 1);
-      setScore((s) => Math.max(0, s - 3));
-      setGreeting({ type: 'wrong', text: getAnswerGreeting({ type: 'wrong', lang, seed: qIdx }) });
-    }
-  };
-
-  const handleArSelect = (letter) => {
-    if (revealed || !arItems[qIdx]) return;
-    const item = arItems[qIdx];
-    const ok = letter === item.correct;
-    setSelectedOpt(letter);
-    setRevealed(true);
-    if (ok) {
-      const nextStreak = streak + 1;
-      const nextMax = Math.max(maxStreak, nextStreak);
-      const pts = Math.round(20 * diffMeta.xpMult);
-      setStreak(nextStreak);
-      setMaxStreak(nextMax);
-      setCorrectCount((c) => c + 1);
-      setScore((s) => s + pts);
-      setXpEarned((x) => x + pts);
-      setGreeting({
-        type: 'correct',
-        text: `${getAnswerGreeting({ type: 'correct', streak: nextStreak, lang, seed: qIdx })} (+${pts} XP)`,
-      });
-    } else {
-      setStreak(0);
-      setWrongCount((w) => w + 1);
-      setScore((s) => Math.max(0, s - 4));
-      setGreeting({ type: 'wrong', text: getAnswerGreeting({ type: 'wrong', lang, seed: qIdx }) });
-    }
-  };
-
-  const handleChronoTap = (ev) => {
-    if (chronoChecked) return;
-    if (chronoPicked.some((p) => p.id === ev.id)) {
-      setChronoPicked((prev) => prev.filter((p) => p.id !== ev.id));
-    } else {
-      setChronoPicked((prev) => [...prev, ev]);
-    }
-  };
-
-  const verifyChronology = () => {
-    const set = CHRONOLOGY_SETS[chronoIdx];
-    if (!set || chronoPicked.length < set.events.length) return;
-    const expectedIds = set.events.map((e) => e.id);
-    const pickedIds = chronoPicked.map((e) => e.id);
-    const exactCorrect = expectedIds.every((id, i) => id === pickedIds[i]);
-    setChronoChecked(true);
-    if (exactCorrect) {
-      const pts = Math.round(30 * diffMeta.xpMult);
-      setCorrectCount((c) => c + 1);
-      setScore((s) => s + pts);
-      setXpEarned((x) => x + pts);
-      setStreak((st) => {
-        const next = st + 1;
-        setMaxStreak((m) => Math.max(m, next));
-        return next;
-      });
-      setGreeting({ type: 'correct', text: `${getAnswerGreeting({ type: 'correct', streak: streak + 1, lang, seed: chronoIdx })} (+${pts} XP)` });
-    } else {
-      setWrongCount((w) => w + 1);
-      setStreak(0);
-      setGreeting({ type: 'wrong', text: getAnswerGreeting({ type: 'wrong', lang, seed: chronoIdx }) });
-    }
-  };
-
   /* ============================================================================
-   * 1. GAMES ARCADE LOBBY
+   * 1. GAME CATALOG SCREEN (ALL 9 GAMES WITH LEVEL PROGRESS COUNTS)
    * ============================================================================ */
-  if (!activeGame) {
+  if (!selectedGameId) {
     return (
       <div className="ez-arcade-wrap">
         <div className="ez-setup-nav">
@@ -481,52 +554,37 @@ export default function LearningGamesArcade({ manifest, onBack }) {
             <ArrowLeft size={15} /> Back to Home
           </button>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
-            <div className="ez-font-ctrl" role="group" aria-label="Game language">
+            <div className="ez-font-ctrl">
               <Languages size={13} />
               <button type="button" className={lang === 'hi' ? 'active' : ''} onClick={() => toggleLang('hi')}>हिन्दी</button>
               <button type="button" className={lang === 'en' ? 'active' : ''} onClick={() => toggleLang('en')}>EN</button>
             </div>
             <span className="ez-aqi-pill good"><Trophy size={13} /> {stats.totalXp} XP</span>
-            <span className="ez-aqi-pill warn"><Flame size={13} /> Best Streak: {stats.bestStreak}</span>
+            <span className="ez-aqi-pill warn"><Flame size={13} /> Streak: {stats.bestStreak}</span>
           </div>
         </div>
 
         <div className="ez-card ez-arcade-hero">
           <div className="ez-arcade-hero-top">
             <div>
-              <span className="ez-aqi-pill info"><Gamepad2 size={13} /> AdhikariPrep Interactive Learning Arcade</span>
-              <h1>Learn Faster with 6 Exam Game Patterns</h1>
-              <p>Zero-scroll mobile cards, instant greetings, combo streaks, and 3 difficulty levels built for BPSC, Bihar SI &amp; SSC retention.</p>
-            </div>
-            <div className="ez-diff-picker">
-              <span className="ez-diff-label">Choose Difficulty Level:</span>
-              <div className="ez-diff-pills">
-                {DIFFICULTY_LEVELS.map((d) => (
-                  <button
-                    key={d.id}
-                    type="button"
-                    className={`ez-diff-btn${difficulty === d.id ? ' active' : ''}`}
-                    style={difficulty === d.id ? { borderColor: d.color, background: `${d.color}18`, color: d.color } : undefined}
-                    onClick={() => setDifficulty(d.id)}
-                  >
-                    <strong>{lang === 'hi' ? d.labelHi : d.label}</strong>
-                    <small>{d.xpMult}x XP</small>
-                  </button>
-                ))}
-              </div>
+              <span className="ez-aqi-pill info"><Gamepad2 size={13} /> 9 Interactive Games · 330+ Unlockable Levels</span>
+              <h1>Visual Games Arcade (75% Mastery Unlock)</h1>
+              <p>Solve Visual Crosswords, Exam Wordle, Memory Flip Cards, Rapid-Fire &amp; more. Score <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong> on each level to unlock the next!</p>
             </div>
           </div>
 
           <div className="ez-arcade-grid">
             {GAME_MODES.map((g) => {
               const IconComp = g.icon;
-              const best = stats.highScores?.[g.id] || 0;
+              const totalLv = GAME_LEVEL_COUNTS[g.id] || 36;
+              const unlockedLv = getGameHighestUnlockedLevel(stats, g.id, totalLv);
+              const clearedCount = Object.values(stats.levelProgress?.[g.id] || {}).filter((r) => r.passed).length;
               return (
                 <button
                   key={g.id}
                   type="button"
                   className="ez-game-card"
-                  onClick={() => launchGame(g.id)}
+                  onClick={() => { setSelectedGameId(g.id); setActiveLevel(null); setLockToast(''); }}
                 >
                   <div className="ez-game-card-top">
                     <span className="ez-game-icon" style={{ background: `${g.accent}1a`, color: g.accent }}>
@@ -537,8 +595,8 @@ export default function LearningGamesArcade({ manifest, onBack }) {
                   <h3>{lang === 'hi' ? g.titleHi : g.title}</h3>
                   <p>{g.desc}</p>
                   <div className="ez-game-card-foot">
-                    <span>{best > 0 ? `🏆 Best: ${best} pts` : 'New Challenge'}</span>
-                    <span className="ez-game-play">Play <Play size={13} /></span>
+                    <span>🔓 Lv {unlockedLv}/{totalLv} · ✅ {clearedCount} cleared</span>
+                    <span className="ez-game-play">Levels <Play size={13} /></span>
                   </div>
                 </button>
               );
@@ -550,30 +608,101 @@ export default function LearningGamesArcade({ manifest, onBack }) {
   }
 
   /* ============================================================================
-   * 2. FINISHED SUMMARY CARD
+   * 2. LEVEL MAP SCREEN (30–50 LEVELS WITH 75% LOCK GATE 🔒)
+   * ============================================================================ */
+  const activeMeta = GAME_MODES.find((g) => g.id === selectedGameId);
+  if (!activeLevel) {
+    const totalLv = GAME_LEVEL_COUNTS[selectedGameId] || 36;
+    const lvArray = Array.from({ length: totalLv }, (_, i) => i + 1);
+    const highestUnlocked = getGameHighestUnlockedLevel(stats, selectedGameId, totalLv);
+
+    return (
+      <div className="ez-arcade-wrap">
+        <div className="ez-setup-nav">
+          <button type="button" className="ez-btn ez-btn-outline" onClick={() => setSelectedGameId(null)}>
+            <ArrowLeft size={15} /> All 9 Games
+          </button>
+          <span className="ez-aqi-pill good">Unlocked up to Level {highestUnlocked} / {totalLv}</span>
+        </div>
+
+        <div className="ez-card ez-arcade-hero">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginBottom: 14 }}>
+            <div>
+              <span className="ez-aqi-pill info">{activeMeta?.badge} · 75% Mastery Progression</span>
+              <h1 style={{ margin: '8px 0 4px' }}>{lang === 'hi' ? activeMeta?.titleHi : activeMeta?.title}</h1>
+              <p className="ez-muted-copy" style={{ margin: 0 }}>
+                Complete each level with <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong> to unlock the next level. Difficulty scales automatically from Easy → Medium → Hard.
+              </p>
+            </div>
+            <button type="button" className="ez-btn ez-btn-primary" onClick={() => startGameLevel(selectedGameId, highestUnlocked)}>
+              <Play size={15} /> Play Level {highestUnlocked}
+            </button>
+          </div>
+
+          {lockToast && <div className="ez-greeting-banner skip ez-animate-pop">{lockToast}</div>}
+
+          <div className="ez-level-map-grid">
+            {lvArray.map((lv) => {
+              const unlocked = isGameLevelUnlocked(stats, selectedGameId, lv);
+              const rec = stats.levelProgress?.[selectedGameId]?.[lv];
+              const diff = getLevelDifficulty(lv, totalLv);
+              return (
+                <button
+                  key={lv}
+                  type="button"
+                  className={`ez-level-node${!unlocked ? ' locked' : rec?.passed ? ' passed' : lv === highestUnlocked ? ' current' : ''}`}
+                  onClick={() => startGameLevel(selectedGameId, lv)}
+                >
+                  <span className="ez-lv-top">
+                    {!unlocked ? <Lock size={13} /> : rec?.passed ? '✅' : '▶'}
+                    <strong>Lv {lv}</strong>
+                  </span>
+                  <small>{rec?.bestPercent ? `${rec.bestPercent}%` : diff}</small>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  /* ============================================================================
+   * 3. LEVEL COMPLETE / RETRY CARD
    * ============================================================================ */
   if (finished) {
-    const activeMeta = GAME_MODES.find((g) => g.id === activeGame);
+    const passed = finalPercent >= MASTERY_UNLOCK_THRESHOLD;
+    const hasNext = activeLevel < (GAME_LEVEL_COUNTS[selectedGameId] || 36);
     return (
       <div className="ez-arcade-wrap">
         <div className="ez-card ez-game-result ez-animate-pop">
-          <div className="ez-game-result-icon">
-            <Trophy size={38} />
+          <div className="ez-game-result-icon" style={!passed ? { background: 'rgba(190,18,60,0.12)', color: 'var(--danger)' } : undefined}>
+            {passed ? <Trophy size={38} /> : <Lock size={34} />}
           </div>
-          <span className="ez-aqi-pill good">{activeMeta?.title} · {diffMeta.badge}</span>
-          <h2>{lang === 'hi' ? 'शानदार प्रदर्शन, अधिकारी! 🎉' : 'Awesome Session, Officer! 🎉'}</h2>
+          <span className={`ez-aqi-pill ${passed ? 'good' : 'danger'}`}>
+            {activeMeta?.title} · Level {activeLevel} ({finalPercent}%)
+          </span>
+          <h2>
+            {passed
+              ? (hasNext ? `🎉 Level ${activeLevel + 1} Unlocked!` : '👑 All Levels Mastered!')
+              : `Need ${MASTERY_UNLOCK_THRESHOLD}% to Unlock Level ${activeLevel + 1}`}
+          </h2>
           <div className="ez-kpi-row" style={{ justifyContent: 'center', margin: '14px 0' }}>
+            <div className="ez-kpi-box"><span>Accuracy</span><strong style={{ color: passed ? 'var(--emerald)' : 'var(--danger)' }}>{finalPercent}%</strong></div>
+            <div className="ez-kpi-box"><span>XP Earned</span><strong style={{ color: 'var(--emerald)' }}>+{xpEarned} XP</strong></div>
             <div className="ez-kpi-box"><span>Score</span><strong>{score}</strong></div>
-            <div className="ez-kpi-box"><span>XP Earned</span><strong style={{ color: '#10b981' }}>+{xpEarned} XP</strong></div>
-            <div className="ez-kpi-box"><span>Correct / Wrong</span><strong>{correctCount} / {wrongCount}</strong></div>
-            <div className="ez-kpi-box"><span>Best Streak</span><strong style={{ color: '#f59e0b' }}>🔥 {maxStreak}</strong></div>
           </div>
           <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <button type="button" className="ez-btn ez-btn-primary" onClick={() => launchGame(activeGame)}>
-              <RotateCcw size={15} /> Play Again
+            {passed && hasNext && (
+              <button type="button" className="ez-btn ez-btn-emerald" onClick={() => startGameLevel(selectedGameId, activeLevel + 1)}>
+                Next: Level {activeLevel + 1} <ArrowRight size={15} />
+              </button>
+            )}
+            <button type="button" className="ez-btn ez-btn-primary" onClick={() => startGameLevel(selectedGameId, activeLevel)}>
+              <RotateCcw size={15} /> Retry Level {activeLevel}
             </button>
-            <button type="button" className="ez-btn ez-btn-outline" onClick={() => setActiveGame(null)}>
-              <Gamepad2 size={15} /> All Games
+            <button type="button" className="ez-btn ez-btn-outline" onClick={() => setActiveLevel(null)}>
+              Level Map
             </button>
           </div>
         </div>
@@ -582,31 +711,20 @@ export default function LearningGamesArcade({ manifest, onBack }) {
   }
 
   /* ============================================================================
-   * 3. ACTIVE ZERO-SCROLL GAME ARENA
+   * 4. ACTIVE GAME ARENA (ZERO-SCROLL MOBILE)
    * ============================================================================ */
-  const activeMeta = GAME_MODES.find((g) => g.id === activeGame);
-
   return (
     <div className="ez-game-stage">
-      {/* Compact Sticky Top Bar */}
       <div className="ez-game-topbar">
-        <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => setActiveGame(null)}>
-          <ArrowLeft size={14} /> Games
+        <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => setActiveLevel(null)}>
+          <ArrowLeft size={14} /> Levels
         </button>
         <div className="ez-game-hud">
+          <span className="ez-ink-pill">Lv {activeLevel}</span>
           <span className="ez-aqi-pill info">{activeMeta?.title}</span>
-          {activeGame === 'rapid-fire' && (
-            <span className={`ez-aqi-pill ${timeLeft <= 10 ? 'danger' : 'warn'}`}>
-              <Clock size={13} /> {timeLeft}s
-            </span>
-          )}
-          {activeGame === 'survival-mode' && (
-            <span className="ez-aqi-pill danger">
-              {'❤️'.repeat(Math.max(0, hearts))}{'🖤'.repeat(Math.max(0, 3 - hearts))}
-            </span>
-          )}
+          {selectedGameId === 'rapid-fire' && <span className={`ez-aqi-pill ${timeLeft <= 10 ? 'danger' : 'warn'}`}><Clock size={13} /> {timeLeft}s</span>}
+          {selectedGameId === 'survival-mode' && <span className="ez-aqi-pill danger">{'❤️'.repeat(Math.max(0, hearts))}{'🖤'.repeat(Math.max(0, 3 - hearts))}</span>}
           <span className="ez-aqi-pill good">⭐ {score}</span>
-          {streak >= 2 && <span className="ez-aqi-pill warn ez-animate-pop">🔥 {streak}x</span>}
         </div>
         <div className="ez-font-ctrl">
           <button type="button" className={lang === 'hi' ? 'active' : ''} onClick={() => toggleLang('hi')}>हिन्दी</button>
@@ -614,45 +732,177 @@ export default function LearningGamesArcade({ manifest, onBack }) {
         </div>
       </div>
 
-      {/* Live Greeting Banner */}
       {greeting && (
-        <div key={`${greeting.type}-${qIdx}-${matchedIds.length}-${wrongCount}`} className={`ez-greeting-banner ${greeting.type} ez-animate-pop`}>
+        <div className={`ez-greeting-banner ${greeting.type} ez-animate-pop`}>
           <Sparkles size={15} />
           <span>{greeting.text}</span>
         </div>
       )}
 
-      {/* GAME A & B: RAPID-FIRE / SURVIVAL */}
-      {(activeGame === 'rapid-fire' || activeGame === 'survival-mode') && (
+      {/* GAME 1: VISUAL EXAM CROSSWORD */}
+      {selectedGameId === 'crossword' && cwData && (
+        <div className="ez-card ez-game-playcard ez-animate-slide">
+          <div className="ez-game-qmeta">
+            <strong>🧩 Visual Crossword · Level {activeLevel}</strong>
+            <span className="ez-aqi-pill warn">{diffMeta.badge}</span>
+          </div>
+          <div
+            className="ez-cw-grid"
+            style={{ gridTemplateColumns: `repeat(${cwData.cols}, minmax(26px, 38px))` }}
+          >
+            {cwData.solutionGrid.map((rowArr, r) => rowArr.map((sol, c) => {
+              if (!sol) return <div key={`${r}-${c}`} className="ez-cw-blank" />;
+              const val = cwInputs[`${r}-${c}`] || '';
+              const clueNum = cwData.clues.find((cl) => cl.row === r && cl.col === c)?.num;
+              const isOk = cwChecked && val.toUpperCase() === sol;
+              const isErr = cwChecked && val.toUpperCase() !== sol;
+              return (
+                <div key={`${r}-${c}`} className={`ez-cw-cell${isOk ? ' ok' : isErr ? ' err' : ''}`}>
+                  {clueNum && <span className="ez-cw-num">{clueNum}</span>}
+                  <input
+                    value={val}
+                    maxLength={1}
+                    aria-label={`Row ${r + 1} Column ${c + 1}`}
+                    onChange={(e) => handleCwCellChange(r, c, e.target.value)}
+                  />
+                </div>
+              );
+            }))}
+          </div>
+          <div className="ez-cw-clues">
+            {cwData.clues.map((cl) => (
+              <div key={`${cl.num}-${cl.dir}`} className="ez-cw-clue-row">
+                <span className="ez-cw-emoji">{cl.emoji}</span>
+                <div>
+                  <strong>{cl.num} {cl.dir === 'across' ? 'Across →' : 'Down ↓'} ({cl.word.length} letters)</strong>
+                  <div>{lang === 'hi' ? cl.clueHi : cl.clueEn}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="ez-game-bottom-bar">
+            <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={revealCwHint}>
+              <HelpCircle size={14} /> Reveal 1 Letter
+            </button>
+            <button type="button" className="ez-btn ez-btn-emerald ez-btn-sm" onClick={checkCrossword}>
+              <CheckCircle2 size={14} /> Check Crossword
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* GAME 2: EXAM WORDLE / WORD BUILDER */}
+      {selectedGameId === 'word-builder' && wbData && (
+        <div className="ez-card ez-game-playcard ez-animate-slide" style={{ textAlign: 'center' }}>
+          <div className="ez-game-qmeta">
+            <span>{wbData.subject}</span>
+            <span className="ez-aqi-pill info">{wbData.word.length} Letters</span>
+          </div>
+          <div style={{ fontSize: '3.2rem', lineHeight: 1.1 }}>{wbData.emoji}</div>
+          <div className="ez-game-qstem">{lang === 'hi' ? wbData.clueHi : wbData.clueEn}</div>
+          <div className="ez-wb-slots">
+            {wbData.word.split('').map((_, idx) => {
+              const tileId = wbPickedIdxs[idx];
+              const ch = tileId !== undefined ? wbTiles.find((t) => t.id === tileId)?.ch : '';
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  className={`ez-wb-slot${wbStatus === 'won' ? ' ok' : wbStatus === 'wrong' ? ' err ez-animate-shake' : ''}`}
+                  onClick={() => tileId !== undefined && handleWbTapTile(tileId)}
+                >
+                  {ch}
+                </button>
+              );
+            })}
+          </div>
+          <div className="ez-wb-keyboard">
+            {wbTiles.map((t) => {
+              const used = wbPickedIdxs.includes(t.id);
+              return (
+                <button
+                  key={t.id}
+                  type="button"
+                  disabled={used}
+                  className={`ez-wb-key${used ? ' used' : ''}`}
+                  onClick={() => handleWbTapTile(t.id)}
+                >
+                  {t.ch}
+                </button>
+              );
+            })}
+          </div>
+          <div className="ez-game-bottom-bar">
+            <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => setWbPickedIdxs([])}>
+              Clear
+            </button>
+            <button
+              type="button"
+              className="ez-btn ez-btn-emerald ez-btn-sm"
+              disabled={wbPickedIdxs.length < wbData.word.length}
+              onClick={checkWordBuilder}
+            >
+              Submit Word
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* GAME 3: VISUAL MEMORY FLIP CARDS */}
+      {selectedGameId === 'memory-flip' && mfData && (
+        <div className="ez-card ez-game-playcard">
+          <div className="ez-game-qmeta">
+            <strong>🃏 Flip &amp; Match ({mfMatched.length / 2} / {mfData.pairCount} Pairs)</strong>
+            <span>Moves: {mfMoves}</span>
+          </div>
+          <div className="ez-memory-grid">
+            {mfData.cards.map((card) => {
+              const isOpen = mfFlipped.includes(card.uid) || mfMatched.includes(card.uid);
+              const isDone = mfMatched.includes(card.uid);
+              return (
+                <button
+                  key={card.uid}
+                  type="button"
+                  className={`ez-memory-card${isOpen ? ' open' : ''}${isDone ? ' matched' : ''}`}
+                  onClick={() => handleMemoryFlip(card.uid)}
+                >
+                  {isOpen ? (
+                    <>
+                      <span style={{ fontSize: '1.4rem' }}>{card.emoji}</span>
+                      <span style={{ fontSize: '0.75rem', fontWeight: 700, lineHeight: 1.25 }}>
+                        {lang === 'hi' ? card.textHi : card.textEn}
+                      </span>
+                    </>
+                  ) : (
+                    <span style={{ fontSize: '1.4rem', opacity: 0.55 }}>❓</span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* GAMES 4 & 5: RAPID-FIRE & SURVIVAL */}
+      {(selectedGameId === 'rapid-fire' || selectedGameId === 'survival-mode') && (
         <div className="ez-card ez-game-playcard ez-animate-slide" key={`mcq-${qIdx}`}>
           {loading ? (
-            <div style={{ textAlign: 'center', padding: 36 }}>Loading questions…</div>
+            <div style={{ textAlign: 'center', padding: 30 }}>Loading Level {activeLevel}…</div>
           ) : mcqPool[qIdx] ? (
             <>
-              <div className="ez-game-qmeta">
-                <span>Q{qIdx + 1} / {mcqPool.length}</span>
-                <span className="ez-aqi-pill" style={{ background: `${diffMeta.color}18`, color: diffMeta.color }}>{diffMeta.badge}</span>
-              </div>
+              <div className="ez-game-qmeta"><span>Q{qIdx + 1} / {mcqPool.length}</span><span>{diffMeta.badge}</span></div>
               <div className="ez-game-qstem">{mcqPool[qIdx].question}</div>
               <div className="ez-options-list ez-compact-options">
                 {['A', 'B', 'C', 'D'].map((k) => {
                   const txt = mcqPool[qIdx].options?.[k];
                   if (!txt) return null;
-                  const isCorrect = mcqPool[qIdx].correctAnswer === k;
-                  const isChosen = selectedOpt === k;
                   let cls = '';
                   if (selectedOpt) {
-                    if (isCorrect) cls = ' correct';
-                    else if (isChosen) cls = ' wrong ez-animate-shake';
+                    if (mcqPool[qIdx].correctAnswer === k) cls = ' correct';
+                    else if (selectedOpt === k) cls = ' wrong ez-animate-shake';
                   }
                   return (
-                    <button
-                      key={k}
-                      type="button"
-                      className={`ez-option-card${cls}`}
-                      disabled={Boolean(selectedOpt)}
-                      onClick={() => handleMcqAnswer(k)}
-                    >
+                    <button key={k} type="button" disabled={Boolean(selectedOpt)} className={`ez-option-card${cls}`} onClick={() => handleMcqAnswer(k)}>
                       <span className="ez-opt-key">{k}</span>
                       <span className="ez-opt-text">{txt}</span>
                     </button>
@@ -660,166 +910,142 @@ export default function LearningGamesArcade({ manifest, onBack }) {
                 })}
               </div>
               <div className="ez-game-bottom-bar">
-                <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={handleMcqSkip} disabled={Boolean(selectedOpt)}>
-                  Skip (0 pts) <ArrowRight size={14} />
+                <button
+                  type="button"
+                  className="ez-btn ez-btn-outline ez-btn-sm"
+                  disabled={Boolean(selectedOpt)}
+                  onClick={() => {
+                    if (qIdx + 1 >= mcqPool.length) {
+                      const pct = Math.round((correctCount / Math.max(1, mcqPool.length)) * 100);
+                      completeLevel({ pct, finalScore: score, finalXp: xpEarned, finalMaxStreak: maxStreak });
+                    } else {
+                      setQIdx((i) => i + 1);
+                    }
+                  }}
+                >
+                  Skip (0 pts)
                 </button>
-                <button type="button" className="ez-btn ez-btn-emerald ez-btn-sm" onClick={() => finishGame()}>
-                  Finish Session
+                <button
+                  type="button"
+                  className="ez-btn ez-btn-emerald ez-btn-sm"
+                  onClick={() => {
+                    const pct = Math.round((correctCount / Math.max(1, mcqPool.length)) * 100);
+                    completeLevel({ pct, finalScore: score, finalXp: xpEarned, finalMaxStreak: maxStreak });
+                  }}
+                >
+                  Finish Level
                 </button>
               </div>
             </>
-          ) : (
-            <div style={{ textAlign: 'center', padding: 24 }}>No questions available.</div>
-          )}
+          ) : <div>No questions available.</div>}
         </div>
       )}
 
-      {/* GAME C: MATCH THE PAIRS */}
-      {activeGame === 'match-pairs' && (
+      {/* GAME 6: MATCH THE PAIRS */}
+      {selectedGameId === 'match-pairs' && (
         <div className="ez-card ez-game-playcard">
-          <div className="ez-game-qmeta">
-            <strong>{lang === 'hi' ? MATCH_PAIR_DECKS[pairDeckIdx]?.titleHi : MATCH_PAIR_DECKS[pairDeckIdx]?.title}</strong>
-            <div style={{ display: 'flex', gap: 6 }}>
-              {MATCH_PAIR_DECKS.map((d, idx) => (
+          <div className="ez-game-qmeta"><strong>Match the Pairs · Level {activeLevel}</strong><span>{matchedIds.length}/{leftItems.length}</span></div>
+          <div className="ez-match-grid">
+            <div className="ez-match-col">
+              {leftItems.map((item) => (
                 <button
-                  key={d.id}
+                  key={item.id}
                   type="button"
-                  className={`ez-chip-btn${pairDeckIdx === idx ? ' active' : ''}`}
-                  onClick={() => loadPairDeck(idx)}
+                  disabled={matchedIds.includes(item.id)}
+                  className={`ez-match-tile${matchedIds.includes(item.id) ? ' matched' : ''}${selectedLeft?.id === item.id ? ' active' : ''}`}
+                  onClick={() => setSelectedLeft(item)}
                 >
-                  Deck {idx + 1}
+                  {lang === 'hi' ? item.leftHi : item.leftEn}
+                </button>
+              ))}
+            </div>
+            <div className="ez-match-col">
+              {rightItems.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  disabled={matchedIds.includes(item.id)}
+                  className={`ez-match-tile${matchedIds.includes(item.id) ? ' matched' : ''}${wrongPairFlash === item.id ? ' wrong ez-animate-shake' : ''}`}
+                  onClick={() => handlePairRightTap(item)}
+                >
+                  {lang === 'hi' ? item.rightHi : item.rightEn}
                 </button>
               ))}
             </div>
           </div>
-          <p className="ez-muted-copy" style={{ margin: '0 0 10px' }}>
-            {lang === 'hi' ? 'बाईं ओर से एक कार्ड चुनें, फिर दाईं ओर सही जोड़ी पर टैप करें।' : 'Tap an item on the left, then tap its matching fact on the right.'}
-          </p>
-          <div className="ez-match-grid">
-            <div className="ez-match-col">
-              {leftItems.map((item) => {
-                const done = matchedIds.includes(item.id);
-                const active = selectedLeft?.id === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    disabled={done}
-                    className={`ez-match-tile${done ? ' matched' : ''}${active ? ' active' : ''}`}
-                    onClick={() => setSelectedLeft(item)}
-                  >
-                    {lang === 'hi' ? item.leftHi : item.leftEn}
-                  </button>
-                );
-              })}
-            </div>
-            <div className="ez-match-col">
-              {rightItems.map((item) => {
-                const done = matchedIds.includes(item.id);
-                const bad = wrongPairFlash === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    disabled={done}
-                    className={`ez-match-tile${done ? ' matched' : ''}${bad ? ' wrong ez-animate-shake' : ''}`}
-                    onClick={() => handlePairRightTap(item)}
-                  >
-                    {lang === 'hi' ? item.rightHi : item.rightEn}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
         </div>
       )}
 
-      {/* GAME D: TRUE / FALSE FLASH */}
-      {activeGame === 'true-false' && tfItems[qIdx] && (
+      {/* GAME 7: TRUE / FALSE */}
+      {selectedGameId === 'true-false' && tfItems[qIdx] && (
         <div className="ez-card ez-game-playcard ez-animate-slide" key={`tf-${qIdx}`}>
-          <div className="ez-game-qmeta">
-            <span>Fact {qIdx + 1} / {tfItems.length}</span>
-            <span className="ez-aqi-pill info">{tfItems[qIdx].difficulty.toUpperCase()}</span>
-          </div>
-          <div className="ez-game-qstem" style={{ fontSize: '1.12rem', textAlign: 'center', padding: '14px 4px' }}>
-            {lang === 'hi' ? tfItems[qIdx].hi : tfItems[qIdx].en}
-          </div>
+          <div className="ez-game-qmeta"><span>Fact {qIdx + 1} / {tfItems.length}</span><span>Level {activeLevel}</span></div>
+          <div className="ez-game-qstem" style={{ textAlign: 'center', padding: '10px 4px' }}>{lang === 'hi' ? tfItems[qIdx].hi : tfItems[qIdx].en}</div>
           <div className="ez-tf-actions">
             <button
               type="button"
               disabled={revealed}
               className={`ez-tf-btn true${revealed && tfItems[qIdx].answer ? ' correct' : ''}`}
-              onClick={() => handleTrueFalse(true)}
+              onClick={() => {
+                const ok = tfItems[qIdx].answer === true;
+                setRevealed(true);
+                if (ok) { setCorrectCount((c) => c + 1); setScore((s) => s + 15); setXpEarned((x) => x + 15); }
+                else setWrongCount((w) => w + 1);
+                setGreeting({ type: ok ? 'correct' : 'wrong', text: getAnswerGreeting({ type: ok ? 'correct' : 'wrong', lang, seed: qIdx }) });
+              }}
             >
-              <CheckCircle2 size={20} /> {lang === 'hi' ? 'सही (TRUE)' : 'TRUE'}
+              <CheckCircle2 size={18} /> TRUE
             </button>
             <button
               type="button"
               disabled={revealed}
               className={`ez-tf-btn false${revealed && !tfItems[qIdx].answer ? ' correct' : ''}`}
-              onClick={() => handleTrueFalse(false)}
+              onClick={() => {
+                const ok = tfItems[qIdx].answer === false;
+                setRevealed(true);
+                if (ok) { setCorrectCount((c) => c + 1); setScore((s) => s + 15); setXpEarned((x) => x + 15); }
+                else setWrongCount((w) => w + 1);
+                setGreeting({ type: ok ? 'correct' : 'wrong', text: getAnswerGreeting({ type: ok ? 'correct' : 'wrong', lang, seed: qIdx }) });
+              }}
             >
-              <XCircle size={20} /> {lang === 'hi' ? 'गलत (FALSE)' : 'FALSE'}
+              <XCircle size={18} /> FALSE
             </button>
           </div>
+          {revealed && <div className="ez-explanation-box ok"><p className="ez-exp-body">{lang === 'hi' ? tfItems[qIdx].expHi : tfItems[qIdx].expEn}</p></div>}
           {revealed && (
-            <div className="ez-explanation-box ok" style={{ marginTop: 12 }}>
-              <p className="ez-exp-body">{lang === 'hi' ? tfItems[qIdx].expHi : tfItems[qIdx].expEn}</p>
-            </div>
-          )}
-          <div className="ez-game-bottom-bar">
-            {!revealed ? (
-              <button
-                type="button"
-                className="ez-btn ez-btn-outline ez-btn-sm"
-                onClick={() => {
-                  setSkippedCount((s) => s + 1);
-                  setGreeting({ type: 'skip', text: getAnswerGreeting({ type: 'skip', lang, seed: qIdx }) });
-                  if (qIdx + 1 >= tfItems.length) finishGame();
-                  else setQIdx((i) => i + 1);
-                }}
-              >
-                Skip (0 pts)
-              </button>
-            ) : (
+            <div className="ez-game-bottom-bar">
               <button
                 type="button"
                 className="ez-btn ez-btn-primary"
                 style={{ width: '100%' }}
                 onClick={() => {
-                  if (qIdx + 1 >= tfItems.length) finishGame();
-                  else {
-                    setQIdx((i) => i + 1);
-                    setRevealed(false);
-                  }
+                  if (qIdx + 1 >= tfItems.length) {
+                    const pct = Math.round((correctCount / Math.max(1, tfItems.length)) * 100);
+                    completeLevel({ pct, finalScore: score, finalXp: xpEarned, finalMaxStreak: correctCount });
+                  } else { setQIdx((i) => i + 1); setRevealed(false); }
                 }}
               >
-                {qIdx + 1 >= tfItems.length ? 'Finish & View XP' : 'Next Fact →'}
+                {qIdx + 1 >= tfItems.length ? 'Finish Level' : 'Next Fact →'}
               </button>
-            )}
-          </div>
+            </div>
+          )}
         </div>
       )}
 
-      {/* GAME E: ASSERTION & REASON */}
-      {activeGame === 'assertion-reason' && arItems[qIdx] && (
+      {/* GAME 8: ASSERTION & REASON */}
+      {selectedGameId === 'assertion-reason' && arItems[qIdx] && (
         <div className="ez-card ez-game-playcard ez-animate-slide" key={`ar-${qIdx}`}>
-          <div className="ez-game-qmeta">
-            <span>Officer Case {qIdx + 1} / {arItems.length}</span>
-            <span className="ez-aqi-pill danger">🔥 Assertion &amp; Reason</span>
-          </div>
+          <div className="ez-game-qmeta"><span>Case {qIdx + 1} / {arItems.length}</span><span>Level {activeLevel}</span></div>
           <div className="ez-ar-box">
             <div><strong>Assertion (A):</strong> {lang === 'hi' ? arItems[qIdx].assertionHi : arItems[qIdx].assertionEn}</div>
             <div><strong>Reason (R):</strong> {lang === 'hi' ? arItems[qIdx].reasonHi : arItems[qIdx].reasonEn}</div>
           </div>
           <div className="ez-options-list ez-compact-options">
             {['A', 'B', 'C', 'D'].map((k) => {
-              const isCorrect = arItems[qIdx].correct === k;
-              const isChosen = selectedOpt === k;
               let cls = '';
               if (revealed) {
-                if (isCorrect) cls = ' correct';
-                else if (isChosen) cls = ' wrong ez-animate-shake';
+                if (arItems[qIdx].correct === k) cls = ' correct';
+                else if (selectedOpt === k) cls = ' wrong ez-animate-shake';
               }
               return (
                 <button
@@ -827,7 +1053,14 @@ export default function LearningGamesArcade({ manifest, onBack }) {
                   type="button"
                   disabled={revealed}
                   className={`ez-option-card${cls}`}
-                  onClick={() => handleArSelect(k)}
+                  onClick={() => {
+                    const ok = k === arItems[qIdx].correct;
+                    setSelectedOpt(k);
+                    setRevealed(true);
+                    if (ok) { setCorrectCount((c) => c + 1); setScore((s) => s + 25); setXpEarned((x) => x + 25); }
+                    else setWrongCount((w) => w + 1);
+                    setGreeting({ type: ok ? 'correct' : 'wrong', text: getAnswerGreeting({ type: ok ? 'correct' : 'wrong', lang, seed: qIdx }) });
+                  }}
                 >
                   <span className="ez-opt-key">{k}</span>
                   <span className="ez-opt-text">{AR_OPTION_LABELS[lang === 'hi' ? 'hi' : 'en'][k]}</span>
@@ -836,74 +1069,49 @@ export default function LearningGamesArcade({ manifest, onBack }) {
             })}
           </div>
           {revealed && (
-            <div className="ez-explanation-box ok" style={{ marginTop: 10 }}>
-              <p className="ez-exp-body">{lang === 'hi' ? arItems[qIdx].expHi : arItems[qIdx].expEn}</p>
-            </div>
-          )}
-          <div className="ez-game-bottom-bar">
-            {!revealed ? (
-              <button
-                type="button"
-                className="ez-btn ez-btn-outline ez-btn-sm"
-                onClick={() => {
-                  setSkippedCount((s) => s + 1);
-                  setGreeting({ type: 'skip', text: getAnswerGreeting({ type: 'skip', lang, seed: qIdx }) });
-                  if (qIdx + 1 >= arItems.length) finishGame();
-                  else { setQIdx((i) => i + 1); setSelectedOpt(''); setRevealed(false); }
-                }}
-              >
-                Skip (0 pts)
-              </button>
-            ) : (
+            <div className="ez-game-bottom-bar">
               <button
                 type="button"
                 className="ez-btn ez-btn-primary"
                 style={{ width: '100%' }}
                 onClick={() => {
-                  if (qIdx + 1 >= arItems.length) finishGame();
-                  else { setQIdx((i) => i + 1); setSelectedOpt(''); setRevealed(false); }
+                  if (qIdx + 1 >= arItems.length) {
+                    const pct = Math.round((correctCount / Math.max(1, arItems.length)) * 100);
+                    completeLevel({ pct, finalScore: score, finalXp: xpEarned, finalMaxStreak: correctCount });
+                  } else { setQIdx((i) => i + 1); setSelectedOpt(''); setRevealed(false); }
                 }}
               >
-                {qIdx + 1 >= arItems.length ? 'Finish & View XP' : 'Next Case →'}
+                {qIdx + 1 >= arItems.length ? 'Finish Level' : 'Next Case →'}
               </button>
-            )}
-          </div>
+            </div>
+          )}
         </div>
       )}
 
-      {/* GAME F: CHRONOLOGY BUILDER */}
-      {activeGame === 'chronology-game' && CHRONOLOGY_SETS[chronoIdx] && (
-        <div className="ez-card ez-game-playcard ez-animate-slide" key={`ch-${chronoIdx}`}>
-          <div className="ez-game-qmeta">
-            <strong>{lang === 'hi' ? CHRONOLOGY_SETS[chronoIdx].titleHi : CHRONOLOGY_SETS[chronoIdx].title}</strong>
-            <span>Set {chronoIdx + 1} / {CHRONOLOGY_SETS.length}</span>
-          </div>
-          <p className="ez-muted-copy" style={{ margin: '0 0 10px' }}>
-            {lang === 'hi' ? 'सबसे पहले से सबसे बाद के क्रम में घटनाओं पर टैप करें:' : 'Tap events in chronological order (Earliest → Latest):'}
-          </p>
+      {/* GAME 9: CHRONOLOGY BUILDER */}
+      {selectedGameId === 'chronology-game' && chronoSet && (
+        <div className="ez-card ez-game-playcard ez-animate-slide">
+          <div className="ez-game-qmeta"><strong>{lang === 'hi' ? chronoSet.titleHi : chronoSet.title}</strong><span>Level {activeLevel}</span></div>
           <div className="ez-options-list ez-compact-options">
             {chronoChoices.map((ev) => {
               const orderNum = chronoPicked.findIndex((p) => p.id === ev.id);
-              const correctOrder = CHRONOLOGY_SETS[chronoIdx].events.findIndex((e) => e.id === ev.id);
+              const correctOrder = chronoSet.events.findIndex((e) => e.id === ev.id);
               let cls = orderNum >= 0 ? ' selected' : '';
-              if (chronoChecked) {
-                cls = orderNum === correctOrder ? ' correct' : ' wrong';
-              }
+              if (chronoChecked) cls = orderNum === correctOrder ? ' correct' : ' wrong';
               return (
                 <button
                   key={ev.id}
                   type="button"
                   className={`ez-option-card${cls}`}
-                  onClick={() => handleChronoTap(ev)}
+                  onClick={() => {
+                    if (chronoChecked) return;
+                    setChronoPicked((prev) => (prev.some((p) => p.id === ev.id) ? prev.filter((p) => p.id !== ev.id) : [...prev, ev]));
+                  }}
                 >
                   <span className="ez-opt-key">{orderNum >= 0 ? orderNum + 1 : '•'}</span>
                   <span className="ez-opt-text">
                     {lang === 'hi' ? ev.hi : ev.en}
-                    {chronoChecked && (
-                      <strong style={{ marginLeft: 8, color: 'var(--primary)' }}>
-                        ({ev.displayYear || ev.year})
-                      </strong>
-                    )}
+                    {chronoChecked && <strong style={{ marginLeft: 8, color: 'var(--primary)' }}>({ev.displayYear || ev.year})</strong>}
                   </span>
                 </button>
               );
@@ -915,22 +1123,22 @@ export default function LearningGamesArcade({ manifest, onBack }) {
                 type="button"
                 className="ez-btn ez-btn-primary"
                 style={{ width: '100%' }}
-                disabled={chronoPicked.length < CHRONOLOGY_SETS[chronoIdx].events.length}
-                onClick={verifyChronology}
-              >
-                <Award size={15} /> Check Timeline Order ({chronoPicked.length}/{CHRONOLOGY_SETS[chronoIdx].events.length})
-              </button>
-            ) : (
-              <button
-                type="button"
-                className="ez-btn ez-btn-emerald"
-                style={{ width: '100%' }}
+                disabled={chronoPicked.length < chronoSet.events.length}
                 onClick={() => {
-                  if (chronoIdx + 1 >= CHRONOLOGY_SETS.length) finishGame();
-                  else loadChronoSet(chronoIdx + 1);
+                  const hits = chronoSet.events.filter((e, i) => chronoPicked[i]?.id === e.id).length;
+                  const pct = Math.round((hits / chronoSet.events.length) * 100);
+                  const pts = Math.round(pct * diffMeta.xpMult);
+                  setChronoChecked(true);
+                  setScore(pts);
+                  setXpEarned(pts);
+                  window.setTimeout(() => completeLevel({ pct, finalScore: pts, finalXp: pts, finalMaxStreak: hits }), 900);
                 }}
               >
-                {chronoIdx + 1 >= CHRONOLOGY_SETS.length ? 'Finish & View XP' : 'Next Timeline →'}
+                <Award size={15} /> Verify Timeline ({chronoPicked.length}/{chronoSet.events.length})
+              </button>
+            ) : (
+              <button type="button" className="ez-btn ez-btn-emerald" style={{ width: '100%' }} onClick={() => setActiveLevel(null)}>
+                Back to Level Map
               </button>
             )}
           </div>
