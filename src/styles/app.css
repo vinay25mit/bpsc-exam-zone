@@ -2065,3 +2065,212 @@ a { color: inherit; text-decoration: none; }
   backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 16px;
 }
 .ez-modal-box { width: 100%; max-width: 440px; border-radius: 22px; padding: 22px; }
+
+
+/* ============================================================================
+ * ANIMATED SKILL-TREE WINDING PATH DIAGRAM (8 TOPICS × 150 LEVELS)
+ * ============================================================================ */
+@keyframes ezNodePulse {
+  0%, 100% { box-shadow: 0 6px 0 #0a5f2b, 0 0 0 0 rgba(14, 124, 58, 0.45); }
+  50% { box-shadow: 0 6px 0 #0a5f2b, 0 0 0 12px rgba(14, 124, 58, 0); }
+}
+@keyframes ezBobFloat {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, -5px); }
+}
+@keyframes ezDashFlow {
+  from { stroke-dashoffset: 60; }
+  to { stroke-dashoffset: 0; }
+}
+
+.ez-roadmap-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.ez-roadmap-ring-wrap { position: relative; width: 64px; height: 64px; flex-shrink: 0; }
+.ez-roadmap-ring-txt {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 0.86rem; font-variant-numeric: tabular-nums;
+}
+
+.ez-topic-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 2px 10px;
+  margin-bottom: 10px;
+  scrollbar-width: thin;
+}
+.ez-topic-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 0.82rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+.ez-topic-pill:hover { transform: translateY(-2px); }
+.ez-topic-pill small { font-size: 0.7rem; opacity: 0.75; font-variant-numeric: tabular-nums; }
+
+.ez-tier-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(110px, 1fr));
+  gap: 8px;
+  overflow-x: auto;
+  margin-bottom: 16px;
+  padding-bottom: 4px;
+}
+.ez-tier-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 9px 10px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text-soft);
+  font-size: 0.82rem;
+  transition: all 160ms ease;
+}
+.ez-tier-tab small { font-size: 0.7rem; opacity: 0.85; }
+.ez-tier-tab.active { font-weight: 700; transform: translateY(-1px); }
+
+.ez-winding-stage {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  margin: 8px auto 0;
+  border-radius: 24px;
+  background: radial-gradient(circle at 50% 0%, rgba(14, 124, 58, 0.06), transparent 65%),
+              var(--surface-soft);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.ez-winding-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ez-winding-flow {
+  stroke-dasharray: 10 10;
+  animation: ezDashFlow 3.5s linear infinite;
+  opacity: 0.55;
+}
+
+.ez-path-node-wrap {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  animation: ezSlideIn 320ms cubic-bezier(.2, .8, .2, 1) both;
+}
+
+.ez-node-callout {
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--text);
+  color: var(--bg);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+  animation: ezBobFloat 1.5s ease-in-out infinite;
+  box-shadow: var(--shadow-sm);
+}
+
+.ez-path-node {
+  width: 58px;
+  height: 54px;
+  border-radius: 18px;
+  border: 2px solid var(--border-strong);
+  background: var(--surface-solid);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  font-size: 0.78rem;
+  box-shadow: 0 5px 0 var(--border-strong);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.ez-path-node:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--border-strong);
+}
+.ez-path-node .ez-path-icon { line-height: 1; font-size: 0.9rem; }
+.ez-path-node strong { font-size: 0.84rem; font-variant-numeric: tabular-nums; }
+
+.ez-path-node.passed {
+  background: linear-gradient(145deg, #10b981 0%, #0e7c3a 100%);
+  border-color: #0a5f2b;
+  color: #ffffff;
+  box-shadow: 0 5px 0 #074720;
+}
+.ez-path-node.current {
+  background: linear-gradient(145deg, #16a34a 0%, #0e7c3a 100%);
+  border-color: #0a5f2b;
+  color: #ffffff;
+  animation: ezNodePulse 2s ease-in-out infinite;
+}
+.ez-path-node.boss {
+  width: 66px;
+  height: 60px;
+  border-radius: 20px;
+  border-color: #d97706;
+  background: linear-gradient(145deg, #fef3c7 0%, #fde68a 100%);
+  color: #78350f;
+  box-shadow: 0 6px 0 #b45309;
+}
+.ez-path-node.boss.passed {
+  background: linear-gradient(145deg, #f59e0b 0%, #d97706 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 0 #92400e;
+}
+.ez-path-node.locked {
+  background: var(--surface-soft);
+  color: var(--muted);
+  border-style: dashed;
+  opacity: 0.72;
+  box-shadow: 0 4px 0 var(--border);
+}
+
+.ez-path-caption {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--surface-solid);
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+.ez-path-stars { color: #b45309; }
+.ez-path-boss-tag { color: #b45309; font-weight: 800; }
+
+@media (max-width: 640px) {
+  .ez-tier-tabs { grid-template-columns: repeat(5, minmax(92px, 1fr)); }
+  .ez-path-node { width: 52px; height: 48px; border-radius: 15px; }
+  .ez-path-node.boss { width: 60px; height: 54px; }
+}

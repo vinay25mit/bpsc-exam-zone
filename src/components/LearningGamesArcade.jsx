@@ -37,7 +37,11 @@ import {
   buildMemoryFlipLevel,
   buildWordleLevel,
   GAME_LEVEL_COUNTS,
+  GAME_TOPICS,
   getLevelDifficulty,
+  getProgressGameKey,
+  LEVEL_TIERS,
+  LEVELS_PER_TOPIC,
 } from '../data/gameLevels';
 import { buildDailyChallengeSet } from '../utils/mcqLoader';
 import {
@@ -160,6 +164,8 @@ function shuffleArr(list) {
 export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }) {
   const [lang, setLang] = useState(() => localStorage.getItem('bez_q_lang') || 'hi');
   const [selectedGameId, setSelectedGameId] = useState(null); // null -> Game Catalog | gameId -> Level Map
+  const [selectedTopicId, setSelectedTopicId] = useState('all'); // 'all' | 'bihar' | 'history' | ...
+  const [selectedTierIdx, setSelectedTierIdx] = useState(0); // 0..4 (Lv 1-30 .. Lv 121-150)
   const [activeLevel, setActiveLevel] = useState(null); // null -> Level Map | number -> Playing Level!
   const [stats, setStats] = useState(loadGameStats);
   const [lockToast, setLockToast] = useState('');
@@ -215,7 +221,12 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
   const [chronoChecked, setChronoChecked] = useState(false);
 
   const qStartRef = useRef(Date.now());
-  const totalLevelsForSelected = selectedGameId ? (GAME_LEVEL_COUNTS[selectedGameId] || 36) : 36;
+  const progressKey = selectedGameId ? getProgressGameKey(selectedGameId, selectedTopicId) : '';
+  const activeTopicMeta = useMemo(
+    () => GAME_TOPICS.find((t) => t.id === selectedTopicId) || GAME_TOPICS[0],
+    [selectedTopicId],
+  );
+  const totalLevelsForSelected = LEVELS_PER_TOPIC;
   const activeDiff = activeLevel ? getLevelDifficulty(activeLevel, totalLevelsForSelected) : 'medium';
   const diffMeta = useMemo(() => DIFFICULTY_LEVELS.find((d) => d.id === activeDiff) || DIFFICULTY_LEVELS[1], [activeDiff]);
 
@@ -247,7 +258,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     setFinalPercent(safePct);
     setFinished(true);
     const updated = recordGameSession({
-      gameId: selectedGameId,
+      gameId: getProgressGameKey(selectedGameId, selectedTopicId),
       level: activeLevel || 1,
       percent: safePct,
       score: finalScore ?? score,
@@ -258,22 +269,22 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     onStatsUpdated?.(updated);
   };
 
-  const startGameLevel = async (gameId, lvNum) => {
-    if (!isGameLevelUnlocked(stats, gameId, lvNum)) {
+  const startGameLevel = async (gameId, lvNum, topicOverride = selectedTopicId) => {
+    const pKey = getProgressGameKey(gameId, topicOverride);
+    if (!isGameLevelUnlocked(stats, pKey, lvNum)) {
       setLockToast(`🔒 Level ${lvNum} is locked! Score at least ${MASTERY_UNLOCK_THRESHOLD}% on Level ${lvNum - 1} to unlock.`);
       window.setTimeout(() => setLockToast(''), 3200);
       return;
     }
     setLockToast('');
-    trackToolOpen(gameId, `${GAME_MODES.find((g) => g.id === gameId)?.title || gameId} Lv ${lvNum}`);
+    trackToolOpen(gameId, `${GAME_MODES.find((g) => g.id === gameId)?.title || gameId} (${topicOverride}) Lv ${lvNum}`);
     resetSession();
     setSelectedGameId(gameId);
     setActiveLevel(lvNum);
 
     if (gameId === 'crossword') {
-      const data = buildCrosswordLevel(lvNum);
+      const data = buildCrosswordLevel(lvNum, topicOverride);
       setCwData(data);
-      // Pre-fill 1 starting letter of the anchor word so players immediately see how it works!
       const anchor = data.clues[0];
       setCwInputs(anchor ? { [`${anchor.row}-${anchor.col}`]: anchor.word[0] } : {});
       setCwChecked(false);
@@ -281,9 +292,10 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     }
 
     if (gameId === 'word-builder') {
-      const data = buildWordleLevel(lvNum);
+      const data = buildWordleLevel(lvNum, topicOverride);
       setWbData(data);
-      const letters = data.word.split('').map((ch, idx) => ({ id: idx, ch }));
+      const allChars = [...data.word.split(''), ...(data.decoys || [])];
+      const letters = allChars.map((ch, idx) => ({ id: idx, ch }));
       setWbTiles(shuffleArr(letters));
       setWbPickedIdxs([]);
       setWbStatus('');
@@ -291,7 +303,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     }
 
     if (gameId === 'memory-flip') {
-      const data = buildMemoryFlipLevel(lvNum);
+      const data = buildMemoryFlipLevel(lvNum, topicOverride);
       setMfData(data);
       setMfFlipped([]);
       setMfMatched([]);
@@ -567,36 +579,36 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
         <div className="ez-card ez-arcade-hero">
           <div className="ez-arcade-hero-top">
             <div>
-              <span className="ez-aqi-pill info"><Gamepad2 size={13} /> 9 Interactive Games · 330+ Unlockable Levels</span>
-              <h1>Visual Games Arcade (75% Mastery Unlock)</h1>
-              <p>Solve Visual Crosswords, Exam Wordle, Memory Flip Cards, Rapid-Fire &amp; more. Score <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong> on each level to unlock the next!</p>
+              <span className="ez-aqi-pill info"><Gamepad2 size={13} /> 9 Visual Games · 8 Topics × 150 Levels Each</span>
+              <h1>Visual Games Arcade (150 Levels / Topic)</h1>
+              <p>Pick any game &amp; topic — follow the animated Skill-Tree Roadmap and score <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong> to unlock the next level!</p>
             </div>
           </div>
 
           <div className="ez-arcade-grid">
             {GAME_MODES.map((g) => {
               const IconComp = g.icon;
-              const totalLv = GAME_LEVEL_COUNTS[g.id] || 36;
-              const unlockedLv = getGameHighestUnlockedLevel(stats, g.id, totalLv);
-              const clearedCount = Object.values(stats.levelProgress?.[g.id] || {}).filter((r) => r.passed).length;
+              const pKey = getProgressGameKey(g.id, selectedTopicId);
+              const unlockedLv = getGameHighestUnlockedLevel(stats, pKey, LEVELS_PER_TOPIC);
+              const clearedCount = Object.values(stats.levelProgress?.[pKey] || {}).filter((r) => r.passed).length;
               return (
                 <button
                   key={g.id}
                   type="button"
                   className="ez-game-card"
-                  onClick={() => { setSelectedGameId(g.id); setActiveLevel(null); setLockToast(''); }}
+                  onClick={() => { setSelectedGameId(g.id); setSelectedTierIdx(0); setActiveLevel(null); setLockToast(''); }}
                 >
                   <div className="ez-game-card-top">
                     <span className="ez-game-icon" style={{ background: `${g.accent}1a`, color: g.accent }}>
                       <IconComp size={22} />
                     </span>
-                    <span className="ez-game-badge" style={{ color: g.accent, background: `${g.accent}14` }}>{g.badge}</span>
+                    <span className="ez-game-badge" style={{ color: g.accent, background: `${g.accent}14` }}>150 Levels / Topic</span>
                   </div>
                   <h3>{lang === 'hi' ? g.titleHi : g.title}</h3>
                   <p>{g.desc}</p>
                   <div className="ez-game-card-foot">
-                    <span>🔓 Lv {unlockedLv}/{totalLv} · ✅ {clearedCount} cleared</span>
-                    <span className="ez-game-play">Levels <Play size={13} /></span>
+                    <span>🔓 Lv {unlockedLv}/{LEVELS_PER_TOPIC} · ✅ {clearedCount} cleared</span>
+                    <span className="ez-game-play">Roadmap <Play size={13} /></span>
                   </div>
                 </button>
               );
@@ -608,13 +620,47 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
   }
 
   /* ============================================================================
-   * 2. LEVEL MAP SCREEN (30–50 LEVELS WITH 75% LOCK GATE 🔒)
+   * 2. ANIMATED SKILL-TREE WINDING PATH DIAGRAM (8 TOPICS × 150 LEVELS + 75% LOCKS)
    * ============================================================================ */
   const activeMeta = GAME_MODES.find((g) => g.id === selectedGameId);
   if (!activeLevel) {
-    const totalLv = GAME_LEVEL_COUNTS[selectedGameId] || 36;
-    const lvArray = Array.from({ length: totalLv }, (_, i) => i + 1);
-    const highestUnlocked = getGameHighestUnlockedLevel(stats, selectedGameId, totalLv);
+    const pKey = progressKey;
+    const totalLv = LEVELS_PER_TOPIC;
+    const highestUnlocked = getGameHighestUnlockedLevel(stats, pKey, totalLv);
+    const clearedTotal = Object.values(stats.levelProgress?.[pKey] || {}).filter((r) => r.passed).length;
+    const masteryPct = Math.round((clearedTotal / totalLv) * 100);
+    const activeTier = LEVEL_TIERS[selectedTierIdx] || LEVEL_TIERS[0];
+    const tierLevels = Array.from(
+      { length: activeTier.end - activeTier.start + 1 },
+      (_, i) => activeTier.start + i,
+    );
+
+    // Build winding S-curve node offsets (percent X along the visual path diagram)
+    const xPattern = [50, 26, 18, 32, 62, 78, 68, 42, 22, 50];
+    const rowStepPx = 86;
+    const svgHeight = tierLevels.length * rowStepPx + 40;
+    const pathPoints = tierLevels.map((lv, i) => ({
+      lv,
+      xPct: xPattern[i % xPattern.length],
+      y: i * rowStepPx + 44,
+    }));
+
+    const buildSmoothSvgPath = (pts) => {
+      if (pts.length < 2) return '';
+      let d = `M ${pts[0].xPct} ${pts[0].y}`;
+      for (let i = 0; i < pts.length - 1; i += 1) {
+        const p1 = pts[i];
+        const p2 = pts[i + 1];
+        const midY = (p1.y + p2.y) / 2;
+        d += ` C ${p1.xPct} ${midY}, ${p2.xPct} ${midY}, ${p2.xPct} ${p2.y}`;
+      }
+      return d;
+    };
+
+    const fullPathD = buildSmoothSvgPath(pathPoints);
+    const ringR = 26;
+    const ringC = 2 * Math.PI * ringR;
+    const ringDash = ringC - (masteryPct / 100) * ringC;
 
     return (
       <div className="ez-arcade-wrap">
@@ -622,43 +668,162 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
           <button type="button" className="ez-btn ez-btn-outline" onClick={() => setSelectedGameId(null)}>
             <ArrowLeft size={15} /> All 9 Games
           </button>
-          <span className="ez-aqi-pill good">Unlocked up to Level {highestUnlocked} / {totalLv}</span>
+          <span className="ez-aqi-pill good">
+            {activeTopicMeta.emoji} {lang === 'hi' ? activeTopicMeta.labelHi : activeTopicMeta.label} · Lv {highestUnlocked}/{totalLv}
+          </span>
         </div>
 
         <div className="ez-card ez-arcade-hero">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginBottom: 14 }}>
-            <div>
-              <span className="ez-aqi-pill info">{activeMeta?.badge} · 75% Mastery Progression</span>
-              <h1 style={{ margin: '8px 0 4px' }}>{lang === 'hi' ? activeMeta?.titleHi : activeMeta?.title}</h1>
-              <p className="ez-muted-copy" style={{ margin: 0 }}>
-                Complete each level with <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong> to unlock the next level. Difficulty scales automatically from Easy → Medium → Hard.
-              </p>
+          {/* Topic Mastery Hero Banner with SVG Radial Diagram */}
+          <div className="ez-roadmap-header">
+            <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+              <div className="ez-roadmap-ring-wrap">
+                <svg width="64" height="64" viewBox="0 0 64 64">
+                  <circle cx="32" cy="32" r={ringR} fill="none" stroke="rgba(26,23,20,0.1)" strokeWidth="6" />
+                  <circle
+                    cx="32"
+                    cy="32"
+                    r={ringR}
+                    fill="none"
+                    stroke={activeTopicMeta.accent}
+                    strokeWidth="6"
+                    strokeLinecap="round"
+                    strokeDasharray={ringC}
+                    strokeDashoffset={ringDash}
+                    transform="rotate(-90 32 32)"
+                    style={{ transition: 'stroke-dashoffset 500ms ease' }}
+                  />
+                </svg>
+                <div className="ez-roadmap-ring-txt">
+                  <strong>{masteryPct}%</strong>
+                </div>
+              </div>
+              <div>
+                <span className="ez-aqi-pill info">{activeMeta?.title} · 150 Levels / Topic</span>
+                <h1 style={{ margin: '6px 0 2px', fontSize: 'clamp(1.25rem, 2.5vw, 1.7rem)' }}>
+                  {activeTopicMeta.emoji} {lang === 'hi' ? activeTopicMeta.labelHi : activeTopicMeta.label} Skill Roadmap
+                </h1>
+                <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.82rem' }}>
+                  Score <strong>≥ {MASTERY_UNLOCK_THRESHOLD}%</strong> on each level to unlock the next · Every 10th level is a 👑 Boss Milestone!
+                </p>
+              </div>
             </div>
-            <button type="button" className="ez-btn ez-btn-primary" onClick={() => startGameLevel(selectedGameId, highestUnlocked)}>
-              <Play size={15} /> Play Level {highestUnlocked}
+            <button
+              type="button"
+              className="ez-btn ez-btn-emerald"
+              onClick={() => startGameLevel(selectedGameId, highestUnlocked, selectedTopicId)}
+            >
+              <Play size={15} /> Continue Lv {highestUnlocked}
             </button>
+          </div>
+
+          {/* 8 Topic Selector Pills */}
+          <div className="ez-topic-strip" role="tablist" aria-label="Choose Exam Topic">
+            {GAME_TOPICS.map((t) => {
+              const tKey = getProgressGameKey(selectedGameId, t.id);
+              const tCleared = Object.values(stats.levelProgress?.[tKey] || {}).filter((r) => r.passed).length;
+              const isSelected = selectedTopicId === t.id;
+              return (
+                <button
+                  key={t.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  className={`ez-topic-pill${isSelected ? ' active' : ''}`}
+                  style={isSelected ? { borderColor: t.accent, background: `${t.accent}18`, color: t.accent } : undefined}
+                  onClick={() => {
+                    setSelectedTopicId(t.id);
+                    const nextHigh = getGameHighestUnlockedLevel(stats, tKey, LEVELS_PER_TOPIC);
+                    setSelectedTierIdx(Math.min(4, Math.floor((nextHigh - 1) / 30)));
+                    setLockToast('');
+                  }}
+                >
+                  <span>{t.emoji}</span>
+                  <strong>{lang === 'hi' ? t.labelHi : t.label}</strong>
+                  <small>{tCleared}/150</small>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* 5 Tier Tabs (Lv 1–30 .. Lv 121–150) */}
+          <div className="ez-tier-tabs">
+            {LEVEL_TIERS.map((tier) => (
+              <button
+                key={tier.id}
+                type="button"
+                className={`ez-tier-tab${selectedTierIdx === tier.id ? ' active' : ''}`}
+                style={selectedTierIdx === tier.id ? { borderColor: tier.color, background: `${tier.color}18`, color: tier.color } : undefined}
+                onClick={() => setSelectedTierIdx(tier.id)}
+              >
+                <strong>{tier.label}</strong>
+                <small>{tier.badge}</small>
+              </button>
+            ))}
           </div>
 
           {lockToast && <div className="ez-greeting-banner skip ez-animate-pop">{lockToast}</div>}
 
-          <div className="ez-level-map-grid">
-            {lvArray.map((lv) => {
-              const unlocked = isGameLevelUnlocked(stats, selectedGameId, lv);
-              const rec = stats.levelProgress?.[selectedGameId]?.[lv];
-              const diff = getLevelDifficulty(lv, totalLv);
+          {/* Animated Winding SVG Skill-Tree Path Diagram */}
+          <div className="ez-winding-stage" style={{ height: svgHeight }}>
+            <svg
+              className="ez-winding-svg"
+              viewBox={`0 0 100 ${svgHeight}`}
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path d={fullPathD} fill="none" stroke="var(--border-strong)" strokeWidth="2.4" strokeLinecap="round" strokeDasharray="3 3" />
+              <path
+                d={fullPathD}
+                fill="none"
+                stroke={activeTier.color}
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                className="ez-winding-flow"
+              />
+            </svg>
+
+            {pathPoints.map(({ lv, xPct, y }, idx) => {
+              const unlocked = isGameLevelUnlocked(stats, pKey, lv);
+              const rec = stats.levelProgress?.[pKey]?.[lv];
+              const isBoss = lv % 10 === 0;
+              const isCurrent = unlocked && !rec?.passed && lv === highestUnlocked;
+              const stars = rec?.bestPercent >= 95 ? '★★★' : rec?.bestPercent >= 85 ? '★★' : rec?.passed ? '★' : '';
+
               return (
-                <button
+                <div
                   key={lv}
-                  type="button"
-                  className={`ez-level-node${!unlocked ? ' locked' : rec?.passed ? ' passed' : lv === highestUnlocked ? ' current' : ''}`}
-                  onClick={() => startGameLevel(selectedGameId, lv)}
+                  className="ez-path-node-wrap"
+                  style={{ left: `${xPct}%`, top: `${y}px`, animationDelay: `${Math.min(idx * 22, 420)}ms` }}
                 >
-                  <span className="ez-lv-top">
-                    {!unlocked ? <Lock size={13} /> : rec?.passed ? '✅' : '▶'}
-                    <strong>Lv {lv}</strong>
-                  </span>
-                  <small>{rec?.bestPercent ? `${rec.bestPercent}%` : diff}</small>
-                </button>
+                  {isCurrent && <span className="ez-node-callout ez-animate-pop">PLAY ▶</span>}
+                  <button
+                    type="button"
+                    className={[
+                      'ez-path-node',
+                      !unlocked ? 'locked' : '',
+                      rec?.passed ? 'passed' : '',
+                      isCurrent ? 'current' : '',
+                      isBoss ? 'boss' : '',
+                    ].filter(Boolean).join(' ')}
+                    onClick={() => startGameLevel(selectedGameId, lv, selectedTopicId)}
+                    title={unlocked ? `Play Level ${lv}` : `Locked: Score 75% on Level ${lv - 1}`}
+                  >
+                    <span className="ez-path-icon">
+                      {!unlocked ? <Lock size={16} /> : isBoss ? '👑' : rec?.passed ? '✓' : '▶'}
+                    </span>
+                    <strong>{lv}</strong>
+                  </button>
+                  <div className="ez-path-caption">
+                    {rec?.passed ? (
+                      <span className="ez-path-stars">{stars} {rec.bestPercent}%</span>
+                    ) : isBoss ? (
+                      <span className="ez-path-boss-tag">Boss Lv {lv}</span>
+                    ) : (
+                      <span>{unlocked ? `Level ${lv}` : '75% 🔒'}</span>
+                    )}
+                  </div>
+                </div>
               );
             })}
           </div>
