@@ -33,6 +33,7 @@ import {
   Sun,
   TrendingUp,
   Trophy,
+  User,
   Users,
   X,
   Zap,
@@ -61,6 +62,7 @@ import MockTestEngine from './components/MockTestEngine';
 import LiveAspirantChat from './components/LiveAspirantChat';
 import LiveGroupBattle from './components/LiveGroupBattle';
 import LearningGamesArcade from './components/LearningGamesArcade';
+import PyqExplorer from './components/PyqExplorer';
 import InstallAppBanner from './components/InstallAppBanner';
 import {
   AffiliateBooksSection,
@@ -93,6 +95,7 @@ function parseHashRoute() {
   if (hash.startsWith('#test/')) return { view: 'test', id: decodeURIComponent(hash.slice('#test/'.length)) };
   if (hash === '#daily') return { view: 'daily', id: 'daily-20-challenge' };
   if (hash === '#games') return { view: 'games', id: 'games-arcade' };
+  if (hash === '#pyq') return { view: 'pyq', id: 'pyq-explorer' };
   if (hash === '#chat') return { view: 'chat', id: 'live-chat' };
   if (hash.startsWith('#page/')) return { view: 'page', id: hash.slice('#page/'.length) };
   return { view: 'home', id: '' };
@@ -190,7 +193,7 @@ export default function App() {
         .catch((err) => setLoadError(err.message || 'Failed to load test questions'))
         .finally(() => setLoadingSet(false));
     } else if (route.view === 'daily') {
-      if (activeDataset?.isDailyChallenge) return;
+      if (activeDataset?.isDailyChallenge || activeDataset?.id?.startsWith('pyq-')) return;
       setLoadingSet(true);
       setLoadError('');
       buildDailyChallengeSet(manifest, { useDailySeed: true, count: 20 })
@@ -238,6 +241,21 @@ export default function App() {
     trackToolOpen('games-arcade', 'AdhikariPrep Learning Games');
     window.location.hash = '#games';
     setRoute({ view: 'games', id: 'games-arcade' });
+  };
+
+  const openPyqExplorer = () => {
+    trackToolOpen('pyq-explorer', 'Multi-Exam PYQ Bank');
+    window.location.hash = '#pyq';
+    setRoute({ view: 'pyq', id: 'pyq-explorer' });
+  };
+
+  const startCustomPyqDataset = (ds) => {
+    if (!ds) return;
+    trackToolOpen(ds.id || 'pyq-custom', ds.title || 'PYQ Practice');
+    setActiveDataset(ds);
+    setLoadError('');
+    setRoute({ view: 'daily', id: ds.id || 'pyq-custom' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const openTest = (testMeta) => {
@@ -339,6 +357,10 @@ export default function App() {
             <button type="button" className={`ez-nav-link${route.view === 'home' ? ' active' : ''}`} onClick={openHome}>
               Test Series
             </button>
+            <button type="button" className={`ez-nav-link${route.view === 'pyq' ? ' active' : ''}`} onClick={openPyqExplorer}>
+              <GraduationCap size={14} color="#2563eb" />
+              PYQ Bank
+            </button>
             <button type="button" className={`ez-nav-link${route.view === 'games' ? ' active' : ''}`} onClick={openGamesArcade}>
               <Gamepad2 size={14} color="#0e7c3a" />
               Games Arcade
@@ -346,9 +368,6 @@ export default function App() {
             <button type="button" className={`ez-nav-link${route.view === 'live' ? ' active' : ''}`} onClick={openLiveGroup}>
               <Trophy size={14} color="#d97706" />
               Live Multiplayer
-            </button>
-            <button type="button" className={`ez-nav-link${route.view === 'daily' ? ' active' : ''}`} onClick={() => launchDailyChallenge(true)}>
-              Daily 20-MCQ
             </button>
             <button
               type="button"
@@ -363,20 +382,14 @@ export default function App() {
           <div className="ez-nav-actions">
             <button
               type="button"
-              className="ez-aqi-pill good"
-              onClick={() => setAuthModalOpen(true)}
-              title="Overall Performance & Free Email Account"
-              style={{ cursor: 'pointer' }}
-            >
-              <Award size={13} /> {overallPerf.overallPercent}%
-            </button>
-            <button
-              type="button"
               className="ez-btn ez-btn-outline ez-btn-sm"
               onClick={() => setAuthModalOpen(true)}
+              title="Open Profile, Overall Performance % & Free Email Account"
+              style={{ gap: 6, borderRadius: 999 }}
             >
-              <Mail size={14} />
-              <span className="ez-hide-xs">{currentUser ? currentUser.name.split(' ')[0] : 'Email Login'}</span>
+              <User size={14} />
+              <span>{overallPerf.overallPercent}%</span>
+              <span className="ez-hide-xs">· {currentUser ? currentUser.name.split(' ')[0] : 'Profile'}</span>
             </button>
             <button
               type="button"
@@ -392,7 +405,13 @@ export default function App() {
       </header>
 
       <main className="ez-container">
-        {route.view === 'games' ? (
+        {route.view === 'pyq' ? (
+          <PyqExplorer
+            manifest={manifest}
+            onBack={openHome}
+            onStartCustomDataset={startCustomPyqDataset}
+          />
+        ) : route.view === 'games' ? (
           <LearningGamesArcade manifest={manifest} onBack={openHome} onStatsUpdated={(st) => setGameStats(st)} />
         ) : route.view === 'live' ? (
           <LiveGroupBattle
@@ -435,33 +454,6 @@ export default function App() {
         ) : (
           /* ===================== STRUCTURED EXAM PORTAL HOME ===================== */
           <div className="ez-home-stack">
-            {/* OVERALL PERFORMANCE % STRIP (AQI-BHARAT EDITORIAL GAUGE) */}
-            <section className="ez-card ez-perf-strip">
-              <div className="ez-perf-left">
-                <div className={`ez-perf-ring ${overallPerf.tone}`}>
-                  <strong>{overallPerf.overallPercent}%</strong>
-                  <span>Overall</span>
-                </div>
-                <div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <span className="ez-ink-pill">{currentUser ? `👤 ${currentUser.name}` : '👤 Guest Aspirant'}</span>
-                    <span className={`ez-aqi-pill ${overallPerf.tone}`}>{overallPerf.verdict}</span>
-                  </div>
-                  <p className="ez-muted-copy" style={{ margin: '5px 0 0', fontSize: '0.82rem' }}>
-                    CBT Accuracy: <strong>{overallPerf.cbtPct}%</strong> · Games Mastery: <strong>{overallPerf.gamesPct}%</strong> · Multiplayer: <strong>{overallPerf.mpPct}%</strong> · Levels Cleared (≥75%): <strong>{overallPerf.levelsCleared}</strong>
-                  </p>
-                </div>
-              </div>
-              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                <button type="button" className="ez-btn ez-btn-primary ez-btn-sm" onClick={openGamesArcade}>
-                  <Gamepad2 size={14} /> 9 Visual Games (330+ Levels)
-                </button>
-                <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => setAuthModalOpen(true)}>
-                  <Mail size={14} /> {currentUser ? 'Account / Backup' : 'Free Email Login'}
-                </button>
-              </div>
-            </section>
-
             {/* AUTHENTIC BPSC & GOVT EXAM HERO */}
             <section className="ez-hero">
               <div className="ez-hero-left">
@@ -835,23 +827,23 @@ export default function App() {
         </>
       )}
 
-      {/* MOBILE STICKY BOTTOM TAB BAR (Native App-Like Navigation on Phones) */}
+      {/* MOBILE STICKY BOTTOM TAB BAR (Single-Row 5-Tab Native Navigation on Phones) */}
       <nav className="ez-mobile-tabbar no-print" aria-label="Mobile Navigation">
         <button type="button" className={route.view === 'home' ? 'active' : ''} onClick={openHome}>
-          <BookOpen size={19} />
+          <BookOpen size={18} />
           <span>Tests</span>
         </button>
+        <button type="button" className={route.view === 'pyq' ? 'active' : ''} onClick={openPyqExplorer}>
+          <GraduationCap size={18} />
+          <span>PYQs</span>
+        </button>
         <button type="button" className={route.view === 'games' ? 'active' : ''} onClick={openGamesArcade}>
-          <Gamepad2 size={19} />
+          <Gamepad2 size={18} />
           <span>Games</span>
         </button>
         <button type="button" className={route.view === 'live' ? 'active' : ''} onClick={openLiveGroup}>
-          <Users size={19} />
+          <Users size={18} />
           <span>Live 15s</span>
-        </button>
-        <button type="button" className={route.view === 'daily' ? 'active' : ''} onClick={() => launchDailyChallenge(true)}>
-          <Zap size={19} />
-          <span>Daily 20</span>
         </button>
         <button
           type="button"
@@ -859,7 +851,7 @@ export default function App() {
           onClick={() => { window.location.hash = '#chat'; }}
         >
           <span className="ez-mob-chat-icon">
-            <MessageCircle size={19} />
+            <MessageCircle size={18} />
             <span className="ez-mob-online-dot" />
           </span>
           <span>Chat</span>

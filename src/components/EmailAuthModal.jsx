@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Download, LogIn, LogOut, Mail, ShieldCheck, Upload, UserPlus, X } from 'lucide-react';
+import { Award, Download, LogIn, LogOut, Mail, ShieldCheck, Upload, User, UserPlus, X } from 'lucide-react';
 import {
   exportAccountBackupJson,
   importAccountBackupJson,
@@ -69,37 +69,61 @@ export default function EmailAuthModal({ user, overallPerf, onClose, onAuthChang
   };
 
   return (
-    <div className="ez-modal-scrim" role="dialog" aria-modal="true" aria-label="Email Account">
-      <div className="ez-card ez-modal-box ez-animate-pop">
+    <div className="ez-modal-scrim" role="dialog" aria-modal="true" aria-label="Profile & Overall Performance">
+      <div className="ez-card ez-modal-box ez-animate-pop" style={{ maxHeight: '90vh', overflowY: 'auto' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-          <span className="ez-aqi-pill good"><ShieldCheck size={13} /> 100% Free Email Account · ₹0 Cost</span>
+          <span className="ez-aqi-pill good"><ShieldCheck size={13} /> Profile &amp; Performance · ₹0 Free</span>
           <button type="button" className="ez-icon-btn" onClick={onClose} aria-label="Close">
             <X size={17} />
           </button>
         </div>
 
-        {user ? (
-          <div style={{ display: 'grid', gap: 12 }}>
+        {/* OVERALL PERFORMANCE % SUMMARY (Moved here from home body per clean navbar UX) */}
+        <div className="ez-perf-strip" style={{ background: 'var(--surface-soft)', border: '1px solid var(--border)', marginBottom: 14, padding: '12px 14px', borderRadius: 16 }}>
+          <div className="ez-perf-left">
+            <div className={`ez-perf-ring ${overallPerf?.tone || 'info'}`}>
+              <strong>{overallPerf?.overallPercent || 0}%</strong>
+              <span>Overall</span>
+            </div>
             <div>
-              <h2 style={{ margin: '0 0 4px' }}>{user.name}</h2>
-              <p className="ez-muted-copy" style={{ margin: 0 }}>{user.email}</p>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+                <span className="ez-ink-pill">
+                  <User size={12} /> {user ? user.name : 'Guest Aspirant'}
+                </span>
+                <span className={`ez-aqi-pill ${overallPerf?.tone || 'info'}`}>
+                  <Award size={12} /> {overallPerf?.verdict || 'Start Practicing'}
+                </span>
+              </div>
+              {user?.email && (
+                <p className="ez-muted-copy" style={{ margin: '4px 0 0', fontSize: '0.78rem' }}>{user.email}</p>
+              )}
             </div>
-            <div className="ez-kpi-row">
-              <div className="ez-kpi-box">
-                <span>Overall Performance</span>
-                <strong style={{ color: 'var(--emerald)' }}>{overallPerf?.overallPercent || 0}%</strong>
-              </div>
-              <div className="ez-kpi-box">
-                <span>Levels Cleared</span>
-                <strong>{overallPerf?.levelsCleared || 0}</strong>
-              </div>
-              <div className="ez-kpi-box">
-                <span>Status</span>
-                <strong>{overallPerf?.verdict || 'Active'}</strong>
-              </div>
+          </div>
+          <div className="ez-kpi-row" style={{ width: '100%', marginTop: 4 }}>
+            <div className="ez-kpi-box">
+              <span>CBT Accuracy</span>
+              <strong>{overallPerf?.cbtPct || 0}%</strong>
             </div>
-            {notice && <div className="ez-greeting-banner correct">{notice}</div>}
-            {err && <div className="ez-greeting-banner wrong">{err}</div>}
+            <div className="ez-kpi-box">
+              <span>Games Mastery</span>
+              <strong>{overallPerf?.gamesPct || 0}%</strong>
+            </div>
+            <div className="ez-kpi-box">
+              <span>Multiplayer</span>
+              <strong>{overallPerf?.mpPct || 0}%</strong>
+            </div>
+            <div className="ez-kpi-box">
+              <span>Levels ≥75%</span>
+              <strong>{overallPerf?.levelsCleared || 0}</strong>
+            </div>
+          </div>
+        </div>
+
+        {notice && <div className="ez-greeting-banner correct" style={{ marginBottom: 10 }}>{notice}</div>}
+        {err && <div className="ez-greeting-banner wrong" style={{ marginBottom: 10 }}>{err}</div>}
+
+        {user ? (
+          <div style={{ display: 'grid', gap: 10 }}>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={handleExport}>
                 <Download size={14} /> Export Progress Backup
@@ -114,12 +138,14 @@ export default function EmailAuthModal({ user, overallPerf, onClose, onAuthChang
             </button>
           </div>
         ) : (
-          <div style={{ display: 'grid', gap: 12 }}>
-            <h2 style={{ margin: 0 }}>{tab === 'register' ? 'Create Free Email Account' : 'Sign In with Email'}</h2>
-            <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.82rem' }}>
+          <div style={{ display: 'grid', gap: 10 }}>
+            <h3 style={{ margin: 0, fontSize: '1rem' }}>
+              {tab === 'register' ? 'Create Free Email Profile' : 'Sign In with Email (Optional)'}
+            </h3>
+            <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.8rem' }}>
               Keep your own isolated Test Series progress, 75% unlocked levels, Game XP &amp; Multiplayer Standings — 100% free &amp; private on your device.
             </p>
-            <div className="ez-mp-tabs" style={{ marginBottom: 4 }}>
+            <div className="ez-mp-tabs" style={{ marginBottom: 2 }}>
               <button type="button" className={tab === 'login' ? 'active' : ''} onClick={() => { setTab('login'); setErr(''); }}>
                 <LogIn size={14} /> Sign In
               </button>
@@ -127,7 +153,6 @@ export default function EmailAuthModal({ user, overallPerf, onClose, onAuthChang
                 <UserPlus size={14} /> Sign Up Free
               </button>
             </div>
-            {err && <div className="ez-greeting-banner wrong">{err}</div>}
             <form onSubmit={handleSubmit} className="ez-mp-form">
               {tab === 'register' && (
                 <label className="ez-field">
@@ -147,6 +172,15 @@ export default function EmailAuthModal({ user, overallPerf, onClose, onAuthChang
                 <Mail size={16} /> {busy ? 'Please wait…' : tab === 'register' ? 'Create Free Account' : 'Sign In with Email'}
               </button>
             </form>
+            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', paddingTop: 4 }}>
+              <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={handleExport}>
+                <Download size={14} /> Export Guest Backup
+              </button>
+              <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => fileRef.current?.click()}>
+                <Upload size={14} /> Restore Backup
+              </button>
+              <input ref={fileRef} type="file" accept=".json" style={{ display: 'none' }} onChange={handleImport} />
+            </div>
           </div>
         )}
       </div>
