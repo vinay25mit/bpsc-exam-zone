@@ -32,18 +32,11 @@ jobs:
       - name: Prepare Release Keystore
         run: |
           mkdir -p android-app/keystore
-          if [ -n "${{ secrets.ADHIKARI_KEYSTORE_BASE64 }}" ]; then
-            echo "${{ secrets.ADHIKARI_KEYSTORE_BASE64 }}" | base64 -d > android-app/keystore/adhikariprep.jks
-          else
-            keytool -genkeypair -v \
-              -keystore android-app/keystore/adhikariprep.jks \
-              -storetype PKCS12 \
-              -keyalg RSA -keysize 2048 -validity 10000 \
-              -alias adhikariprep \
-              -storepass AdhikariPrep2026 \
-              -keypass AdhikariPrep2026 \
-              -dname "CN=AdhikariPrep, OU=BPSC Exam Zone, O=AdhikariPrep Education, L=Patna, ST=Bihar, C=IN"
+          if [ -z "${{ secrets.ADHIKARI_KEYSTORE_BASE64 }}" ]; then
+            echo "ERROR: ADHIKARI_KEYSTORE_BASE64 secret is required so all future APK updates share the exact same permanent signing certificate."
+            exit 1
           fi
+          echo "${{ secrets.ADHIKARI_KEYSTORE_BASE64 }}" | base64 -d > android-app/keystore/adhikariprep.jks
 
       - name: Build Signed Release APK
         working-directory: android-app
@@ -77,8 +70,8 @@ jobs:
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.1
-          name: AdhikariPrep v1.0.1 — Free Android App (BPSC & SSC Exam Zone)
+          tag_name: v1.0.0-permanent
+          name: AdhikariPrep v1.0.0 (com.adhikariprep.exams) — Permanently Signed Android App
           body: |
             ## AdhikariPrep (v1.0.1) — 100% Free Android App
             Official Android app for **BPSC & SSC Exam Zone** (`https://bpsc-exam-zone.pages.dev/`).

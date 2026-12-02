@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   contactEmail: 'contact@bpscexamzone.example',
   app: {
     name: 'AdhikariPrep',
-    packageId: 'com.adhikariprep.app',
+    packageId: 'com.adhikariprep.exams',
     version: '1.0.0',
     apkDownloadUrl: 'https://bpsc-exam-zone.pages.dev/AdhikariPrep-release.apk',
     privacyPolicyUrl: '/privacy-policy.html',
