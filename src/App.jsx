@@ -10,6 +10,7 @@ import {
   Clock,
   Flame,
   FlaskConical,
+  Gamepad2,
   Globe2,
   GraduationCap,
   Landmark,
@@ -50,6 +51,7 @@ import {
 import MockTestEngine from './components/MockTestEngine';
 import LiveAspirantChat from './components/LiveAspirantChat';
 import LiveGroupBattle from './components/LiveGroupBattle';
+import LearningGamesArcade from './components/LearningGamesArcade';
 import InstallAppBanner from './components/InstallAppBanner';
 import {
   AffiliateBooksSection,
@@ -81,6 +83,7 @@ function parseHashRoute() {
   if (!hash && joinParam) return { view: 'live', id: joinParam };
   if (hash.startsWith('#test/')) return { view: 'test', id: decodeURIComponent(hash.slice('#test/'.length)) };
   if (hash === '#daily') return { view: 'daily', id: 'daily-20-challenge' };
+  if (hash === '#games') return { view: 'games', id: 'games-arcade' };
   if (hash === '#chat') return { view: 'chat', id: 'live-chat' };
   if (hash.startsWith('#page/')) return { view: 'page', id: hash.slice('#page/'.length) };
   return { view: 'home', id: '' };
@@ -211,6 +214,12 @@ export default function App() {
     setRoute({ view: 'live', id: '' });
   };
 
+  const openGamesArcade = () => {
+    trackToolOpen('games-arcade', 'AdhikariPrep Learning Games');
+    window.location.hash = '#games';
+    setRoute({ view: 'games', id: 'games-arcade' });
+  };
+
   const openTest = (testMeta) => {
     if (!testMeta) return;
     trackToolOpen(testMeta.id, testMeta.title);
@@ -310,9 +319,13 @@ export default function App() {
             <button type="button" className={`ez-nav-link${route.view === 'home' ? ' active' : ''}`} onClick={openHome}>
               Test Series
             </button>
+            <button type="button" className={`ez-nav-link${route.view === 'games' ? ' active' : ''}`} onClick={openGamesArcade}>
+              <Gamepad2 size={14} color="#0e7c3a" />
+              Games Arcade
+            </button>
             <button type="button" className={`ez-nav-link${route.view === 'live' ? ' active' : ''}`} onClick={openLiveGroup}>
               <Trophy size={14} color="#d97706" />
-              Live Group Test
+              Live Multiplayer
             </button>
             <button type="button" className={`ez-nav-link${route.view === 'daily' ? ' active' : ''}`} onClick={() => launchDailyChallenge(true)}>
               Daily 20-MCQ
@@ -342,7 +355,9 @@ export default function App() {
       </header>
 
       <main className="ez-container">
-        {route.view === 'live' ? (
+        {route.view === 'games' ? (
+          <LearningGamesArcade manifest={manifest} onBack={openHome} />
+        ) : route.view === 'live' ? (
           <LiveGroupBattle
             manifest={manifest}
             syllabus={syllabus}
@@ -387,7 +402,7 @@ export default function App() {
             <section className="ez-hero">
               <div className="ez-hero-left">
                 <span className="ez-hero-pill">
-                  <ShieldCheck size={14} /> 71st &amp; 72nd BPSC · Bihar Daroga · BSSC · SSC · Railway
+                  <ShieldCheck size={14} /> BPSC · Bihar Daroga · BSSC · SSC · Railway
                 </span>
                 <h1>
                   Crack <span className="ez-grad">BPSC &amp; Govt Exams</span> with Real CBT Mock Tests

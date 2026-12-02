@@ -25,6 +25,7 @@ import {
 import { SITE_CONFIG } from '../config/siteConfig';
 import { shuffleWithRng } from '../utils/mcqLoader';
 import { getCachedEnglishQuestion, translateQuestionToEnglish } from '../utils/translator';
+import { DIFFICULTY_LEVELS, getAnswerGreeting, inferQuestionDifficulty } from '../data/gameContent';
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D'];
 const SLICE_OPTIONS = [10, 20, 25, 50];
@@ -58,8 +59,12 @@ export default function MockTestEngine({
   const [translatingIdx, setTranslatingIdx] = useState(false);
   const [negativeMarking, setNegativeMarking] = useState(true);
   const [sliceCount, setSliceCount] = useState(() => (totalAvailable > 50 ? 25 : totalAvailable));
+  const [difficultyFilter, setDifficultyFilter] = useState('all'); // 'all' | 'easy' | 'medium' | 'hard'
+  const [autoAdvance, setAutoAdvance] = useState(true);
   const [shuffleOn, setShuffleOn] = useState(Boolean(dataset?.isDailyChallenge));
   const [fontSizeLevel, setFontSizeLevel] = useState(1); // 0 = compact, 1 = normal, 2 = large
+  const [practiceStreak, setPracticeStreak] = useState(0);
+  const [greetingBanner, setGreetingBanner] = useState(null);
 
   // Active CBT state
   const [questions, setQuestions] = useState(() => (autoStartMode ? [...allQuestions] : []));
@@ -107,6 +112,10 @@ export default function MockTestEngine({
     const chosenMode = customMode || mode;
     let pool = customQuestions ? [...customQuestions] : [...allQuestions];
     if (!customQuestions) {
+      if (difficultyFilter !== 'all') {
+        const byDiff = pool.filter((q) => inferQuestionDifficulty(q) === difficultyFilter);
+        if (byDiff.length > 0) pool = byDiff;
+      }
       if (shuffleOn) pool = shuffleWithRng(pool);
       const limit = sliceCount === 'all' ? pool.length : Math.min(Number(sliceCount) || pool.length, pool.length);
       pool = pool.slice(0, limit);
@@ -118,6 +127,8 @@ export default function MockTestEngine({
     setFlagged({});
     setCurrentIdx(0);
     setElapsedSec(0);
+    setPracticeStreak(0);
+    setGreetingBanner(null);
     setTimeLimitSec(chosenMode === 'exam' ? Math.max(60, pool.length * 45) : 0);
     setReviewFilter('all');
     setShowSubmitConfirm(false);
@@ -286,6 +297,35 @@ export default function MockTestEngine({
     if (!currentQuestion) return;
     if (mode === 'practice' && answers[currentIdx]) return;
     setAnswers((prev) => ({ ...prev, [currentIdx]: optKey }));
+
+    const isCorrect = optKey === currentQuestion.correctAnswer;
+    if (mode === 'practice') {
+      const nextStreak = isCorrect ? practiceStreak + 1 : 0;
+      setPracticeStreak(nextStreak);
+      setGreetingBanner({
+        type: isCorrect ? 'correct' : 'wrong',
+        text: getAnswerGreeting({
+          type: isCorrect ? 'correct' : 'wrong',
+          streak: nextStreak,
+          lang: questionLang,
+          seed: currentIdx,
+        }),
+      });
+    } else if (autoAdvance && currentIdx < questions.length - 1) {
+      window.setTimeout(() => {
+        goToQuestion(currentIdx + 1);
+      }, 320);
+    }
+  };
+
+  const skipCurrentQuestion = () => {
+    setGreetingBanner({
+      type: 'skip',
+      text: getAnswerGreeting({ type: 'skip', lang: questionLang, seed: currentIdx }),
+    });
+    if (currentIdx < questions.length - 1) {
+      goToQuestion(currentIdx + 1);
+    }
   };
 
   const clearResponse = () => {
@@ -469,6 +509,22 @@ export default function MockTestEngine({
               </button>
             </div>
 
+            <div className="ez-toggle-row" style={{ marginBottom: 10 }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                <span style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--muted)' }}>Difficulty:</span>
+                {[{ id: 'all', label: 'All Levels' }, ...DIFFICULTY_LEVELS].map((d) => (
+                  <button
+                    key={d.id}
+                    type="button"
+                    className={`ez-chip-btn${difficultyFilter === d.id ? ' active' : ''}`}
+                    onClick={() => setDifficultyFilter(d.id)}
+                  >
+                    {d.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
             <div className="ez-toggle-row">
               <label className="ez-checkbox">
                 <input type="checkbox" checked={shuffleOn} onChange={(e) => setShuffleOn(e.target.checked)} />
@@ -476,11 +532,18 @@ export default function MockTestEngine({
                 <span>Shuffle question order</span>
               </label>
               {mode === 'exam' && (
-                <label className="ez-checkbox">
-                  <input type="checkbox" checked={negativeMarking} onChange={(e) => setNegativeMarking(e.target.checked)} />
-                  <ShieldAlert size={14} />
-                  <span>Enable BPSC Negative Marking (−0.33 per wrong answer)</span>
-                </label>
+                <>
+                  <label className="ez-checkbox">
+                    <input type="checkbox" checked={negativeMarking} onChange={(e) => setNegativeMarking(e.target.checked)} />
+                    <ShieldAlert size={14} />
+                    <span>Enable BPSC Negative Marking (−0.33 per wrong answer)</span>
+                  </label>
+                  <label className="ez-checkbox">
+                    <input type="checkbox" checked={autoAdvance} onChange={(e) => setAutoAdvance(e.target.checked)} />
+                    <Zap size={14} />
+                    <span>Auto-advance to next question (zero-scroll mobile)</span>
+                  </label>
+                </>
               )}
             </div>
           </div>
@@ -568,8 +631,18 @@ export default function MockTestEngine({
 
         {/* Split-Screen CBT Body */}
         <div className="ez-cbt-grid">
-          {/* LEFT: Question Panel */}
-          <div className={`ez-card ez-cbt-question-panel ${fontScaleClass}`}>
+          {/* LEFT: Question Panel (Zero-Scroll Mobile Focused Card) */}
+          <div className={`ez-card ez-cbt-question-panel ez-animate-slide ${fontScaleClass}`} key={`cbt-q-${currentIdx}`}>
+            <div className="ez-progress-rail" aria-hidden="true">
+              <div className="ez-progress-fill" style={{ width: `${Math.round(((currentIdx + 1) / Math.max(1, questions.length)) * 100)}%` }} />
+            </div>
+
+            {greetingBanner && isRevealed && (
+              <div className={`ez-greeting-banner ${greetingBanner.type} ez-animate-pop`} style={{ marginBottom: 10 }}>
+                <span>{greetingBanner.text}</span>
+              </div>
+            )}
+
             <div className="ez-q-header">
               <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
                 <span className="ez-q-badge">Question {currentIdx + 1} of {questions.length}</span>
@@ -653,42 +726,45 @@ export default function MockTestEngine({
               </div>
             )}
 
-            {/* Official CBT Bottom Footer */}
-            <div className="ez-cbt-footer">
-              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={markForReviewAndNext}>
-                  <Flag size={14} /> Mark for Review &amp; Next
+            {/* Sticky Mobile-First CBT Bottom Action Bar (Zero Scroll to Next Question!) */}
+            <div className="ez-cbt-footer ez-sticky-mobile-bar">
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={skipCurrentQuestion} title="Skip without deducting marks">
+                  Skip (0)
+                </button>
+                <button type="button" className="ez-btn ez-btn-outline ez-btn-sm ez-hide-xs" onClick={markForReviewAndNext}>
+                  <Flag size={14} /> Review &amp; Next
                 </button>
                 {mode === 'exam' && currentAnswer && (
                   <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={clearResponse}>
-                    Clear Response
+                    Clear
                   </button>
                 )}
               </div>
               <div style={{ display: 'flex', gap: 8 }}>
                 <button
                   type="button"
-                  className="ez-btn ez-btn-outline"
+                  className="ez-btn ez-btn-outline ez-btn-sm"
                   disabled={currentIdx === 0}
-                  onClick={() => goToQuestion(currentIdx - 1)}
+                  onClick={() => { setGreetingBanner(null); goToQuestion(currentIdx - 1); }}
                 >
-                  <ArrowLeft size={15} /> Previous
+                  <ArrowLeft size={15} /> Prev
                 </button>
                 {currentIdx < questions.length - 1 ? (
                   <button
                     type="button"
-                    className="ez-btn ez-btn-primary"
-                    onClick={() => goToQuestion(currentIdx + 1)}
+                    className="ez-btn ez-btn-primary ez-btn-sm"
+                    onClick={() => { setGreetingBanner(null); goToQuestion(currentIdx + 1); }}
                   >
-                    Save &amp; Next <ArrowRight size={15} />
+                    Next <ArrowRight size={15} />
                   </button>
                 ) : (
                   <button
                     type="button"
-                    className="ez-btn ez-btn-emerald"
+                    className="ez-btn ez-btn-emerald ez-btn-sm"
                     onClick={() => (mode === 'exam' ? setShowSubmitConfirm(true) : finishTest())}
                   >
-                    Finish &amp; View Score
+                    Finish &amp; Score
                   </button>
                 )}
               </div>
