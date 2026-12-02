@@ -86,6 +86,17 @@ export function initExternalAnalytics() {
     g.src = '//gc.zgo.at/count.js';
     document.head.appendChild(g);
   }
+
+  // Auto-load Google AdSense when publisher ID (`ca-pub-...`) is configured in siteConfig.js
+  const adsenseId = String(SITE_CONFIG.monetization?.adsenseClientId || '').trim();
+  if (adsenseId && /^ca-pub-\d{10,20}$/.test(adsenseId) && !document.getElementById('bez-adsense-script')) {
+    const adScript = document.createElement('script');
+    adScript.id = 'bez-adsense-script';
+    adScript.async = true;
+    adScript.crossOrigin = 'anonymous';
+    adScript.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(adsenseId)}`;
+    document.head.appendChild(adScript);
+  }
 }
 
 /**

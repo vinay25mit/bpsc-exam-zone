@@ -746,9 +746,13 @@ export default function App() {
           <BookOpen size={19} />
           <span>Tests</span>
         </button>
+        <button type="button" className={route.view === 'games' ? 'active' : ''} onClick={openGamesArcade}>
+          <Gamepad2 size={19} />
+          <span>Games</span>
+        </button>
         <button type="button" className={route.view === 'live' ? 'active' : ''} onClick={openLiveGroup}>
           <Users size={19} />
-          <span>Live Room</span>
+          <span>Live 15s</span>
         </button>
         <button type="button" className={route.view === 'daily' ? 'active' : ''} onClick={() => launchDailyChallenge(true)}>
           <Zap size={19} />
@@ -763,25 +767,25 @@ export default function App() {
             <MessageCircle size={19} />
             <span className="ez-mob-online-dot" />
           </span>
-          <span>Chat ({onlineChatCount})</span>
+          <span>Chat</span>
         </button>
       </nav>
 
-      {/* CLEAN PROFESSIONAL FOOTER */}
+      {/* CLEAN PROFESSIONAL FOOTER (Crawlable Static Links for Google SEO & AdSense Approval) */}
       <footer className="ez-footer no-print">
         <div className="ez-footer-inner">
           <div>
             <strong>{SITE_CONFIG.name}</strong>
             <p className="ez-muted-copy">
-              Free chapter-wise Hindi CBT mock tests &amp; live study lounge for BPSC, Bihar Daroga, BSSC, SSC &amp; Railway aspirants.
+              Free chapter-wise Hindi &amp; English CBT mock tests, 6 interactive games &amp; 15s live multiplayer battles for BPSC, Bihar Daroga, BSSC, SSC &amp; Railway aspirants.
             </p>
           </div>
           <div className="ez-footer-links">
-            <button type="button" onClick={() => { window.location.hash = '#chat'; }}>Live Study Chat</button>
-            <button type="button" onClick={() => { window.location.hash = '#page/about'; }}>About</button>
-            <button type="button" onClick={() => { window.location.hash = '#page/privacy'; }}>Privacy Policy</button>
-            <button type="button" onClick={() => { window.location.hash = '#page/terms'; }}>Terms</button>
-            <button type="button" onClick={() => { window.location.hash = '#page/contact'; }}>Contact</button>
+            <a href="/bpsc-syllabus-guide.html">BPSC Syllabus Guide</a>
+            <a href="/about.html">About Us</a>
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            <a href="/terms.html">Terms &amp; Disclaimer</a>
+            <a href="/contact.html">Contact</a>
           </div>
         </div>
       </footer>
