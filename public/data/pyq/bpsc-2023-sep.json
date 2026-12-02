@@ -1,0 +1,3517 @@
+{
+  "id": "bpsc-2023-sep-official",
+  "exam": "bpsc",
+  "year": 2023,
+  "shift": "30 Sep 2023 Sitting (Series A)",
+  "title": "BPSC Prelims 2023 (30 Sep 2023) — Official GS Paper",
+  "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/NB-2023-09-30-01-1-1.pdf",
+  "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-10-28-03.pdf",
+  "officialCount": 150,
+  "questionCount": 146,
+  "questions": [
+    {
+      "id": "bpsc-2023-sep-q1",
+      "qNo": 1,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following technologies will be enabled by the 5G mobile communication networks? 1. Internet of Things 2. Edge Computing 3. Network Slicing Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following technologies will be enabled by the 5G mobile communication networks? 1. Internet of Things 2. Edge Computing 3. Network Slicing Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1 and 3",
+        "D": "1, 2 and 3"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1 and 3",
+        "D": "1, 2 and 3"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "All statement are correct",
+      "explanationEn": "All statement are correct"
+    },
+    {
+      "id": "bpsc-2023-sep-q2",
+      "qNo": 2,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match List–I with List–II : List—I List—II (Space Mission) (Exploration) a. Cassini- 1. Jupiter Huygens b. Juno 2. Saturn and its rings c. Artemis 3. Venus d. VERITAS 4. Human Spaceflight—Moon to Mars Select the correct answer using the codes given below.",
+      "questionEn": "Match List–I with List–II : List—I List—II (Space Mission) (Exploration) a. Cassini- 1. Jupiter Huygens b. Juno 2. Saturn and its rings c. Artemis 3. Venus d. VERITAS 4. Human Spaceflight—Moon to Mars Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d 2 1 4 3",
+        "B": "a b c d 3 1 4 2",
+        "C": "a b c d 2 3 4 1",
+        "D": "a b c d 3 1 2 4"
+      },
+      "optionsEn": {
+        "A": "a b c d 2 1 4 3",
+        "B": "a b c d 3 1 4 2",
+        "C": "a b c d 2 3 4 1",
+        "D": "a b c d 3 1 2 4"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "(a) Cassini Huygens matches with (2) (Saturn and its rings) because it is a space research mission by NASA, ESA & ISA to send space probe to study the planet Saturn & its system. (b)Juno matches with (1) (Jupiter) it is a mission, designed to improve our understanding of the Solar System’s beginnings by revealing the origin and evolution of Jupiter. (c) Artemis matches with (4) (Human Space-Flight-Moon to Mars) because Artemis is a NASA mission that will land the 1st Woman and first Person of Color on the Moon using in movatuve technology. (d) VERITAS matches with (3) (Venus) because VERITAS Mission is for studies of the surface and interior of Venus with a powerful new generation of Scientific tools. Hence (A) is correct option.",
+      "explanationEn": "(a) Cassini Huygens matches with (2) (Saturn and its rings) because it is a space research mission by NASA, ESA & ISA to send space probe to study the planet Saturn & its system. (b)Juno matches with (1) (Jupiter) it is a mission, designed to improve our understanding of the Solar System’s beginnings by revealing the origin and evolution of Jupiter. (c) Artemis matches with (4) (Human Space-Flight-Moon to Mars) because Artemis is a NASA mission that will land the 1st Woman and first Person of Color on the Moon using in movatuve technology. (d) VERITAS matches with (3) (Venus) because VERITAS Mission is for studies of the surface and interior of Venus with a powerful new generation of Scientific tools. Hence (A) is correct option."
+    },
+    {
+      "id": "bpsc-2023-sep-q3",
+      "qNo": 3,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match List–I with List–II : List—I List—II (Cloth) (Origin) a. Linen 1. Coconut plant b. Coir 2. Flax plant c. Mohair 3. Feathers of duck and geese d. Down 4. Angora goat Select the correct answer using the codes given below.",
+      "questionEn": "Match List–I with List–II : List—I List—II (Cloth) (Origin) a. Linen 1. Coconut plant b. Coir 2. Flax plant c. Mohair 3. Feathers of duck and geese d. Down 4. Angora goat Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d 1 3 2 4",
+        "B": "a b c d 4 3 1 2",
+        "C": "a b c d 2 1 4 3",
+        "D": "a b c d 4 1 3 2"
+      },
+      "optionsEn": {
+        "A": "a b c d 1 3 2 4",
+        "B": "a b c d 4 3 1 2",
+        "C": "a b c d 2 1 4 3",
+        "D": "a b c d 4 1 3 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option C."
+    },
+    {
+      "id": "bpsc-2023-sep-q4",
+      "qNo": 4,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements : 1. Taeniasis is an intestinal infection caused by three species of tapeworm— Taenia solium , Taenia saginata and Taenia asiatica . 2. When cysts develop in the brain, the condition is referred to as neurocysticercosis (NCC). Which of the above statements is/are correct?",
+      "questionEn": "Consider the following statements : 1. Taeniasis is an intestinal infection caused by three species of tapeworm— Taenia solium , Taenia saginata and Taenia asiatica . 2. When cysts develop in the brain, the condition is referred to as neurocysticercosis (NCC). Which of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "None of the above 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "None of the above 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Human being when acts as a primary host, develops the disease Taeniasis by Taeniasolium, Taeniasaginata and Taenia. asiatica and when acts as a secondary host, develops Neuro- cysticercosis. Hence, the option‘C’ is correct.",
+      "explanationEn": "Human being when acts as a primary host, develops the disease Taeniasis by Taeniasolium, Taeniasaginata and Taenia. asiatica and when acts as a secondary host, develops Neuro- cysticercosis. Hence, the option‘C’ is correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q5",
+      "qNo": 5,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following are computer languages? 1. Cobra 2. Python 3. Squirrel 4. Java Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following are computer languages? 1. Cobra 2. Python 3. Squirrel 4. Java Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 3 and 4",
+        "C": "Only 1, 2 and 3",
+        "D": "All of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 3 and 4",
+        "C": "Only 1, 2 and 3",
+        "D": "All of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "‘Cobra’ is a high-level, object- oriented programming language used for general programming purposes, ‘Python’ is a high-level general purpose programming language, ‘Squirrel’ is a programming language similar to ‘Lua’, but uses a ‘C’ like syntax and finally ‘Java’ is a popular programming language created in 1995 and is being used for mobile applications. Hence all four being computer languages, (D) is the correct option.",
+      "explanationEn": "‘Cobra’ is a high-level, object- oriented programming language used for general programming purposes, ‘Python’ is a high-level general purpose programming language, ‘Squirrel’ is a programming language similar to ‘Lua’, but uses a ‘C’ like syntax and finally ‘Java’ is a popular programming language created in 1995 and is being used for mobile applications. Hence all four being computer languages, (D) is the correct option."
+    },
+    {
+      "id": "bpsc-2023-sep-q6",
+      "qNo": 6,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the full form of GPT in ChatGPT, recently seen in the news?",
+      "questionEn": "What is the full form of GPT in ChatGPT, recently seen in the news?",
+      "options": {
+        "A": "Glutamic Pyruvic Transaminase",
+        "B": "GUID Partition Table",
+        "C": "Grooved Pegboard Test",
+        "D": "Generative Pre-Trained Transformer"
+      },
+      "optionsEn": {
+        "A": "Glutamic Pyruvic Transaminase",
+        "B": "GUID Partition Table",
+        "C": "Grooved Pegboard Test",
+        "D": "Generative Pre-Trained Transformer"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "GPT, in Chat GPT, stands for ‘Generative Pretrained Transformer’. Hence (D) is the correct option.",
+      "explanationEn": "GPT, in Chat GPT, stands for ‘Generative Pretrained Transformer’. Hence (D) is the correct option."
+    },
+    {
+      "id": "bpsc-2023-sep-q7",
+      "qNo": 7,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following are not the tastes of the tongue? 1. Sweet 2. Bitter 3. Salty 4. Spicy 5. Umami 6. Sour 7. Pungent Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following are not the tastes of the tongue? 1. Sweet 2. Bitter 3. Salty 4. Spicy 5. Umami 6. Sour 7. Pungent Select the correct answer using the codes given below.",
+      "options": {
+        "A": "2, 5 and 7",
+        "B": "1, 3 and 4",
+        "C": "4 and 7",
+        "D": "3 and 6"
+      },
+      "optionsEn": {
+        "A": "2, 5 and 7",
+        "B": "1, 3 and 4",
+        "C": "4 and 7",
+        "D": "3 and 6"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Tongue of human being has different types of papillae associated with taste buds and are responsible for detecting the tastes like – !. Sweet, 2. Bitter, 3. Salty, 5. Umami and 6. Sour. They do not detect the ‘Spicy’ taste (Option-4) and the ‘Pungent’ (Option-7) which is associated with smell. Hence option ‘C’ is correct",
+      "explanationEn": "Tongue of human being has different types of papillae associated with taste buds and are responsible for detecting the tastes like – !. Sweet, 2. Bitter, 3. Salty, 5. Umami and 6. Sour. They do not detect the ‘Spicy’ taste (Option-4) and the ‘Pungent’ (Option-7) which is associated with smell. Hence option ‘C’ is correct"
+    },
+    {
+      "id": "bpsc-2023-sep-q8",
+      "qNo": 8,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following pairs are correctly matched? 1. Anorexia : Sleep disorder 2. Insomnia : Eating disorder 3. Dyspnoea : Shortness of breath 4. Anosmia : Partial or full loss of smell Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following pairs are correctly matched? 1. Anorexia : Sleep disorder 2. Insomnia : Eating disorder 3. Dyspnoea : Shortness of breath 4. Anosmia : Partial or full loss of smell Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 3 and 4",
+        "D": "All of the above 4"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 3 and 4",
+        "D": "All of the above 4"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "1 . Anorexia is associated with ‘Eating disorder’, 2. Insomnia – Sleep disorder, 3. Dyspnoea- Shortness of breath and 4. Ansomia is associated with ‘Partial or full loss of smell’. Only options 3 and 4 are correctly matched. Hence, the option ‘C’ is correct.",
+      "explanationEn": "1 . Anorexia is associated with ‘Eating disorder’, 2. Insomnia – Sleep disorder, 3. Dyspnoea- Shortness of breath and 4. Ansomia is associated with ‘Partial or full loss of smell’. Only options 3 and 4 are correctly matched. Hence, the option ‘C’ is correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q9",
+      "qNo": 9,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In the universe, what are pulsars?",
+      "questionEn": "In the universe, what are pulsars?",
+      "options": {
+        "A": "A group of stars",
+        "B": "Rotating neutron stars",
+        "C": "Explosion of a star",
+        "D": "Radio waves emitted by a star"
+      },
+      "optionsEn": {
+        "A": "A group of stars",
+        "B": "Rotating neutron stars",
+        "C": "Explosion of a star",
+        "D": "Radio waves emitted by a star"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Pulsars are neutron stars which rotate on their axis. The rotation creates the pulses. They may or may not be created by the supernovas.",
+      "explanationEn": "Pulsars are neutron stars which rotate on their axis. The rotation creates the pulses. They may or may not be created by the supernovas."
+    },
+    {
+      "id": "bpsc-2023-sep-q10",
+      "qNo": 10,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In the context of lab-grown diamonds (LGDs), what is used as a diamond seed?",
+      "questionEn": "In the context of lab-grown diamonds (LGDs), what is used as a diamond seed?",
+      "options": {
+        "A": "White sapphire",
+        "B": "Moissanite",
+        "C": "Graphite",
+        "D": "Cubic zirconia (CZ)"
+      },
+      "optionsEn": {
+        "A": "White sapphire",
+        "B": "Moissanite",
+        "C": "Graphite",
+        "D": "Cubic zirconia (CZ)"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "NO Change. Diamond structure can be produced by graphite only by applying temperature of 3000k and pressure of 125000 atmosphere. Catalysts such as chromium, Iron or platinum may be use. Ref: Advances inorganic chemistry by cotton & wilkinson, 2nd Ed, page 296 White Sapphire is Aluminium Oxide. It cannot form diamond which is pure carbon.",
+      "explanationEn": "NO Change. Diamond structure can be produced by graphite only by applying temperature of 3000k and pressure of 125000 atmosphere. Catalysts such as chromium, Iron or platinum may be use. Ref: Advances inorganic chemistry by cotton & wilkinson, 2nd Ed, page 296 White Sapphire is Aluminium Oxide. It cannot form diamond which is pure carbon."
+    },
+    {
+      "id": "bpsc-2023-sep-q11",
+      "qNo": 11,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the ‘fibre’ used to make bulletproof jackets?",
+      "questionEn": "What is the ‘fibre’ used to make bulletproof jackets?",
+      "options": {
+        "A": "Nylon",
+        "B": "Terylene",
+        "C": "Tweed",
+        "D": "Kevlar"
+      },
+      "optionsEn": {
+        "A": "Nylon",
+        "B": "Terylene",
+        "C": "Tweed",
+        "D": "Kevlar"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Kevlar is a polymer of p-phenylene- diamine and Terephthalic acid. The fibre produced has ten times greater tensile strength than steel.",
+      "explanationEn": "Kevlar is a polymer of p-phenylene- diamine and Terephthalic acid. The fibre produced has ten times greater tensile strength than steel."
+    },
+    {
+      "id": "bpsc-2023-sep-q12",
+      "qNo": 12,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is/are the full form(s) of HMX? 1. High Melting Explosive 2. High-Density Monoatomic Xenon 3. Hedge Monetizing Xenocurrency 4. Her Majesty’s Explosive Select the correct answer using the codes given below.",
+      "questionEn": "What is/are the full form(s) of HMX? 1. High Melting Explosive 2. High-Density Monoatomic Xenon 3. Hedge Monetizing Xenocurrency 4. Her Majesty’s Explosive Select the correct answer using the codes given below.",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 and 3",
+        "C": "Only 1",
+        "D": "1 and 4"
+      },
+      "optionsEn": {
+        "A": "1 and 2",
+        "B": "2 and 3",
+        "C": "Only 1",
+        "D": "1 and 4"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "No Change. Full form of HMX is high melting explosive. Its chemical composition has many variations. You can give any name to HMX. This does not change its basic character.",
+      "explanationEn": "No Change. Full form of HMX is high melting explosive. Its chemical composition has many variations. You can give any name to HMX. This does not change its basic character."
+    },
+    {
+      "id": "bpsc-2023-sep-q13",
+      "qNo": 13,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the name of Tesla’s humanoid robot launched in October 2022?",
+      "questionEn": "What is the name of Tesla’s humanoid robot launched in October 2022?",
+      "options": {
+        "A": "Sophia",
+        "B": "Atlas",
+        "C": "Pepper",
+        "D": "Optimus 6"
+      },
+      "optionsEn": {
+        "A": "Sophia",
+        "B": "Atlas",
+        "C": "Pepper",
+        "D": "Optimus 6"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Tesla CEO Elon Musk released AI- powered humanoid robot, ‘Optimus’, engaging in various activities in October 2022. Hence (D) is the correct option.",
+      "explanationEn": "Tesla CEO Elon Musk released AI- powered humanoid robot, ‘Optimus’, engaging in various activities in October 2022. Hence (D) is the correct option."
+    },
+    {
+      "id": "bpsc-2023-sep-q14",
+      "qNo": 14,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the ‘Manhattan Project’?",
+      "questionEn": "What is the ‘Manhattan Project’?",
+      "options": {
+        "A": "A research and development undertaking that produced the first nuclear weapons",
+        "B": "One of the largest art auctions of the world",
+        "C": "A real estate project in New York City",
+        "D": "A famous theme park"
+      },
+      "optionsEn": {
+        "A": "A research and development undertaking that produced the first nuclear weapons",
+        "B": "One of the largest art auctions of the world",
+        "C": "A real estate project in New York City",
+        "D": "A famous theme park"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "‘The Manhattan Project has a top secret research and development undertaking, by USA, to make atomic bomb during World War II. Hence (A) is the correct option.",
+      "explanationEn": "‘The Manhattan Project has a top secret research and development undertaking, by USA, to make atomic bomb during World War II. Hence (A) is the correct option."
+    },
+    {
+      "id": "bpsc-2023-sep-q15",
+      "qNo": 15,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The image formed by concave mirror is real, inverted and of the same size as that of the object. The position of the object should be",
+      "questionEn": "The image formed by concave mirror is real, inverted and of the same size as that of the object. The position of the object should be",
+      "options": {
+        "A": "at the focus",
+        "B": "at the centre of curvature",
+        "C": "between the focus and centre of curvature",
+        "D": "beyond the centre of curvature"
+      },
+      "optionsEn": {
+        "A": "at the focus",
+        "B": "at the centre of curvature",
+        "C": "between the focus and centre of curvature",
+        "D": "beyond the centre of curvature"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "If an object is placed at the centre of curvature of a Concave mirror, then the image formed is real, inverted and of the same size as that of the object.",
+      "explanationEn": "If an object is placed at the centre of curvature of a Concave mirror, then the image formed is real, inverted and of the same size as that of the object."
+    },
+    {
+      "id": "bpsc-2023-sep-q16",
+      "qNo": 16,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "A photoelectric cell is a device which",
+      "questionEn": "A photoelectric cell is a device which",
+      "options": {
+        "A": "converts light energy into electric energy",
+        "B": "converts electric energy into light energy",
+        "C": "stores light energy",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "converts light energy into electric energy",
+        "B": "converts electric energy into light energy",
+        "C": "stores light energy",
+        "D": "None of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "A photo electric cell such as solar cell or photo transistor converts light energy into electric energy.",
+      "explanationEn": "A photo electric cell such as solar cell or photo transistor converts light energy into electric energy."
+    },
+    {
+      "id": "bpsc-2023-sep-q17",
+      "qNo": 17,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The amount of solute present per unit volume or per unit mass of the solution/solvent is known as _____ in Chemistry.",
+      "questionEn": "The amount of solute present per unit volume or per unit mass of the solution/solvent is known as _____ in Chemistry.",
+      "options": {
+        "A": "composition of solute",
+        "B": "concentration of solvent",
+        "C": "concentration of solute",
+        "D": "concentration of solution"
+      },
+      "optionsEn": {
+        "A": "composition of solute",
+        "B": "concentration of solvent",
+        "C": "concentration of solute",
+        "D": "concentration of solution"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "The amount of solute present per unit volume is called \"Concentration of Solution\" Ref:- Principles of physical chemistry by Puri, Sharma & Pathania, 34th ED, 1993. page 748.",
+      "explanationEn": "The amount of solute present per unit volume is called \"Concentration of Solution\" Ref:- Principles of physical chemistry by Puri, Sharma & Pathania, 34th ED, 1993. page 748."
+    },
+    {
+      "id": "bpsc-2023-sep-q18",
+      "qNo": 18,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "How do COVID vaccines stimulate an immune response?",
+      "questionEn": "How do COVID vaccines stimulate an immune response?",
+      "options": {
+        "A": "By introducing live attenuated SARS-CoV-2 virus",
+        "B": "By introducing a real SARS-CoV-2 virus",
+        "C": "By introducing a harmless piece of SARS-CoV-2 virus",
+        "D": "By introducing antibodies against SARS-CoV-2 virus 8"
+      },
+      "optionsEn": {
+        "A": "By introducing live attenuated SARS-CoV-2 virus",
+        "B": "By introducing a real SARS-CoV-2 virus",
+        "C": "By introducing a harmless piece of SARS-CoV-2 virus",
+        "D": "By introducing antibodies against SARS-CoV-2 virus 8"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "No Change. Immune responses can be stimulated in host by introducing live, attenuated pathogen i.e SARS CoV2 virus. Option ‘B’ and option ‘D’ are not associated with the mechanism of stimulating immune response by covid vaccines. The statement made in option ‘C’ is unscientific. WHO recommended two main types of SARS CoV2 vaccines- 1. mRNA vaccines 2. Vector vaccines. Recently, Novavax Inc. Maryland, USA has made covid vaccine using spike protein of omicron variant XBVB.1.5 and FDA has granted its emergency use authorization to the people of age of 12 and above, who has not received their updated mRNA vaccines on 3 rd Oct 2023. Nevertheless, the introduction of adjuvanated spike protein can’t be considered as harmless piece, since it is the main component of the virus through which it enters the host and spread the infection. Hence option ‘C’ is ruled out.",
+      "explanationEn": "No Change. Immune responses can be stimulated in host by introducing live, attenuated pathogen i.e SARS CoV2 virus. Option ‘B’ and option ‘D’ are not associated with the mechanism of stimulating immune response by covid vaccines. The statement made in option ‘C’ is unscientific. WHO recommended two main types of SARS CoV2 vaccines- 1. mRNA vaccines 2. Vector vaccines. Recently, Novavax Inc. Maryland, USA has made covid vaccine using spike protein of omicron variant XBVB.1.5 and FDA has granted its emergency use authorization to the people of age of 12 and above, who has not received their updated mRNA vaccines on 3 rd Oct 2023. Nevertheless, the introduction of adjuvanated spike protein can’t be considered as harmless piece, since it is the main component of the virus through which it enters the host and spread the infection. Hence option ‘C’ is ruled out."
+    },
+    {
+      "id": "bpsc-2023-sep-q19",
+      "qNo": 19,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following liquids is a bad conductor of electricity?",
+      "questionEn": "Which of the following liquids is a bad conductor of electricity?",
+      "options": {
+        "A": "Salted water",
+        "B": "Orange juice",
+        "C": "Lemon juice",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Salted water",
+        "B": "Orange juice",
+        "C": "Lemon juice",
+        "D": "None of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "A salt water is completely ionized in water. Hence it is a good conductor of electricity. Orange and Lemon juice contain various salts and acids and are therefore good conductors of electricity. 'D' is the only option for a bad conductor.",
+      "explanationEn": "A salt water is completely ionized in water. Hence it is a good conductor of electricity. Orange and Lemon juice contain various salts and acids and are therefore good conductors of electricity. 'D' is the only option for a bad conductor."
+    },
+    {
+      "id": "bpsc-2023-sep-q20",
+      "qNo": 20,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The DNA double helix structure was discovered by",
+      "questionEn": "The DNA double helix structure was discovered by",
+      "options": {
+        "A": "James Watson and Francis Crick",
+        "B": "Rosalind Franklin and Maurice Wilkins",
+        "C": "Linus Pauling",
+        "D": "Gregor Mendel"
+      },
+      "optionsEn": {
+        "A": "James Watson and Francis Crick",
+        "B": "Rosalind Franklin and Maurice Wilkins",
+        "C": "Linus Pauling",
+        "D": "Gregor Mendel"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "James Watson and Francis crick received Nobel Prize, 1943 for their model of DNA double helix structure.",
+      "explanationEn": "James Watson and Francis crick received Nobel Prize, 1943 for their model of DNA double helix structure."
+    },
+    {
+      "id": "bpsc-2023-sep-q21",
+      "qNo": 21,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Two objects of different masses falling freely near the surface of the Moon would",
+      "questionEn": "Two objects of different masses falling freely near the surface of the Moon would",
+      "options": {
+        "A": "have different accelerations",
+        "B": "undergo a change in their inertia",
+        "C": "have same velocity at any instant",
+        "D": "experience forces of same magnitude"
+      },
+      "optionsEn": {
+        "A": "have different accelerations",
+        "B": "undergo a change in their inertia",
+        "C": "have same velocity at any instant",
+        "D": "experience forces of same magnitude"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The Question does not give the parameters for height and time. Assuming that both objects are dropped at the same time from the same reasonable height, they will have \"The same velocity at any instant\" as they fall freely near the surface of the moon.",
+      "explanationEn": "The Question does not give the parameters for height and time. Assuming that both objects are dropped at the same time from the same reasonable height, they will have \"The same velocity at any instant\" as they fall freely near the surface of the moon."
+    },
+    {
+      "id": "bpsc-2023-sep-q22",
+      "qNo": 22,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "How do vector vaccines work to provide immunity?",
+      "questionEn": "How do vector vaccines work to provide immunity?",
+      "options": {
+        "A": "By introducing a weakened or inactivated virus into the body",
+        "B": "By directly attacking and destroying pathogens in the body",
+        "C": "By placing the virus in a modified version of a different virus",
+        "D": "By entering directly into the cells and enabling them to create spike proteins"
+      },
+      "optionsEn": {
+        "A": "By introducing a weakened or inactivated virus into the body",
+        "B": "By directly attacking and destroying pathogens in the body",
+        "C": "By placing the virus in a modified version of a different virus",
+        "D": "By entering directly into the cells and enabling them to create spike proteins"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Vector vaccine refers to the introduction of viral gene into a harmless virus (adeuo virus) i.e. Modified version of another virus, which is then introduced in the host body to stimulate immune response. Hence option 'C' is correct. Option 'A' and 'B' are not related to vector vaccines. Option 'D' is one of the principles of vaccines against SARS \"- COV-2 but no vector was used in this technology.",
+      "explanationEn": "Vector vaccine refers to the introduction of viral gene into a harmless virus (adeuo virus) i.e. Modified version of another virus, which is then introduced in the host body to stimulate immune response. Hence option 'C' is correct. Option 'A' and 'B' are not related to vector vaccines. Option 'D' is one of the principles of vaccines against SARS \"- COV-2 but no vector was used in this technology."
+    },
+    {
+      "id": "bpsc-2023-sep-q23",
+      "qNo": 23,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The process that continually adds new crust is",
+      "questionEn": "The process that continually adds new crust is",
+      "options": {
+        "A": "subduction",
+        "B": "earthquake",
+        "C": "seafloor spreading",
+        "D": "convection"
+      },
+      "optionsEn": {
+        "A": "subduction",
+        "B": "earthquake",
+        "C": "seafloor spreading",
+        "D": "convection"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "New crust is formed when a crack develops in the middle of ocean floor and lava flow takes place. Research on reversal of magnetic poles has revealed sea floor spreading has occurred approx. 10 million year interval in the past.",
+      "explanationEn": "New crust is formed when a crack develops in the middle of ocean floor and lava flow takes place. Research on reversal of magnetic poles has revealed sea floor spreading has occurred approx. 10 million year interval in the past."
+    },
+    {
+      "id": "bpsc-2023-sep-q24",
+      "qNo": 24,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The theory that states “pieces of the Earth’s crust are in constant, slow motion driven by movement in the mantle” is called",
+      "questionEn": "The theory that states “pieces of the Earth’s crust are in constant, slow motion driven by movement in the mantle” is called",
+      "options": {
+        "A": "the theory of continental drift",
+        "B": "the theory of Pangaea",
+        "C": "the theory of plate tectonics",
+        "D": "the theory of plate boundaries 10"
+      },
+      "optionsEn": {
+        "A": "the theory of continental drift",
+        "B": "the theory of Pangaea",
+        "C": "the theory of plate tectonics",
+        "D": "the theory of plate boundaries 10"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option C."
+    },
+    {
+      "id": "bpsc-2023-sep-q25",
+      "qNo": 25,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the expanded form of the term ‘mRNA’ that has been widely discussed since the beginning of the pandemic?",
+      "questionEn": "What is the expanded form of the term ‘mRNA’ that has been widely discussed since the beginning of the pandemic?",
+      "options": {
+        "A": "Messenger Ribonucleic Acid",
+        "B": "Mutant Ribonucleic Acid",
+        "C": "Modified Ribonucleic Acid",
+        "D": "Mnemonic Ribonucleic Acid"
+      },
+      "optionsEn": {
+        "A": "Messenger Ribonucleic Acid",
+        "B": "Mutant Ribonucleic Acid",
+        "C": "Modified Ribonucleic Acid",
+        "D": "Mnemonic Ribonucleic Acid"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "mRNA stands for messenger RiboNucleic Acid and is the single stranded molecule that carries the instructions to make proteins. During pandemic mRNA is detected by RT-PCR for diagnosis of disease.",
+      "explanationEn": "mRNA stands for messenger RiboNucleic Acid and is the single stranded molecule that carries the instructions to make proteins. During pandemic mRNA is detected by RT-PCR for diagnosis of disease."
+    },
+    {
+      "id": "bpsc-2023-sep-q26",
+      "qNo": 26,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "An AC current can be produced by",
+      "questionEn": "An AC current can be produced by",
+      "options": {
+        "A": "choke coil",
+        "B": "dynamo",
+        "C": "transformer",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "choke coil",
+        "B": "dynamo",
+        "C": "transformer",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "An AC current is produces by a Dynamo which is called AC Dynamo or Alternator. This is done by rotating a coil or Armature within the magnetic field created by field coils. If a DC current is required it can be supplied by a commutator in a DC Dynamo.",
+      "explanationEn": "An AC current is produces by a Dynamo which is called AC Dynamo or Alternator. This is done by rotating a coil or Armature within the magnetic field created by field coils. If a DC current is required it can be supplied by a commutator in a DC Dynamo."
+    },
+    {
+      "id": "bpsc-2023-sep-q27",
+      "qNo": 27,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Current density is",
+      "questionEn": "Current density is",
+      "options": {
+        "A": "a scalar quantity",
+        "B": "a vector quantity",
+        "C": "dimensionless",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "a scalar quantity",
+        "B": "a vector quantity",
+        "C": "dimensionless",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Electric current is defined as surface integral of current density i.e. I= 𝐽 . 𝑑𝑠 Hence current density ( ) is a 𝑗 vector quantity.",
+      "explanationEn": "Electric current is defined as surface integral of current density i.e. I= 𝐽 . 𝑑𝑠 Hence current density ( ) is a 𝑗 vector quantity."
+    },
+    {
+      "id": "bpsc-2023-sep-q28",
+      "qNo": 28,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the basis of most useful classification of medications in medical chemistry?",
+      "questionEn": "What is the basis of most useful classification of medications in medical chemistry?",
+      "options": {
+        "A": "Pharmacological effect",
+        "B": "Molecular targets",
+        "C": "Chemical structure",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Pharmacological effect",
+        "B": "Molecular targets",
+        "C": "Chemical structure",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option B."
+    },
+    {
+      "id": "bpsc-2023-sep-q29",
+      "qNo": 29,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following slows down the reaction rate?",
+      "questionEn": "Which of the following slows down the reaction rate?",
+      "options": {
+        "A": "Catalytic promoter",
+        "B": "Homogeneous catalyst",
+        "C": "Heterogeneous catalyst",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Catalytic promoter",
+        "B": "Homogeneous catalyst",
+        "C": "Heterogeneous catalyst",
+        "D": "None of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option D."
+    },
+    {
+      "id": "bpsc-2023-sep-q30",
+      "qNo": 30,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Input and output nerves meet at",
+      "questionEn": "Input and output nerves meet at",
+      "options": {
+        "A": "liver",
+        "B": "central nervous system",
+        "C": "heart",
+        "D": "None of the above 12"
+      },
+      "optionsEn": {
+        "A": "liver",
+        "B": "central nervous system",
+        "C": "heart",
+        "D": "None of the above 12"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "The central nervous system has four parts, namely, Brain, Spinal cord, Nerve and Neurons. The Input and output nerves meet at several places, particularly in the spinal cord. They do not meet in the liver or the heart as they do not form part of nervous system.",
+      "explanationEn": "The central nervous system has four parts, namely, Brain, Spinal cord, Nerve and Neurons. The Input and output nerves meet at several places, particularly in the spinal cord. They do not meet in the liver or the heart as they do not form part of nervous system."
+    },
+    {
+      "id": "bpsc-2023-sep-q31",
+      "qNo": 31,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In the context of ‘Shipwreck Tourism’, shipwrecks in Indian waters have been explored at Sunchi Reef, Amee Shoals and Grande Island. Where are these locations?",
+      "questionEn": "In the context of ‘Shipwreck Tourism’, shipwrecks in Indian waters have been explored at Sunchi Reef, Amee Shoals and Grande Island. Where are these locations?",
+      "options": {
+        "A": "Off the coast of Goa",
+        "B": "Off the coast of Lakshadweep",
+        "C": "Off the coast of Tamil Nadu",
+        "D": "Off the coast of Odisha"
+      },
+      "optionsEn": {
+        "A": "Off the coast of Goa",
+        "B": "Off the coast of Lakshadweep",
+        "C": "Off the coast of Tamil Nadu",
+        "D": "Off the coast of Odisha"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "In the context of 'Shiwreck Tourism\", it has been explored at Sunchi Reef, Amee Shoals and Grande Island off the Coast of Goa.",
+      "explanationEn": "In the context of 'Shiwreck Tourism\", it has been explored at Sunchi Reef, Amee Shoals and Grande Island off the Coast of Goa."
+    },
+    {
+      "id": "bpsc-2023-sep-q32",
+      "qNo": 32,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The G20 members represent 1. around 85% of the global GDP 2. about 50% of the global trade 3. about two-thirds of the world population Which of the above statistics is/are correct?",
+      "questionEn": "The G20 members represent 1. around 85% of the global GDP 2. about 50% of the global trade 3. about two-thirds of the world population Which of the above statistics is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 1 and 3",
+        "C": "1, 2 and 3",
+        "D": "Only 1 and 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 1 and 3",
+        "C": "1, 2 and 3",
+        "D": "Only 1 and 2"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "NO Change. Statement 1 and 3 are correct in context of G20 members.",
+      "explanationEn": "NO Change. Statement 1 and 3 are correct in context of G20 members."
+    },
+    {
+      "id": "bpsc-2023-sep-q34",
+      "qNo": 34,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Global Gender Gap Report is released by",
+      "questionEn": "The Global Gender Gap Report is released by",
+      "options": {
+        "A": "the World Bank",
+        "B": "the UN Women",
+        "C": "the World Economic Forum",
+        "D": "the UNDP"
+      },
+      "optionsEn": {
+        "A": "the World Bank",
+        "B": "the UN Women",
+        "C": "the World Economic Forum",
+        "D": "the UNDP"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The Global Gender Gap report is released by the world Economic Forum.",
+      "explanationEn": "The Global Gender Gap report is released by the world Economic Forum."
+    },
+    {
+      "id": "bpsc-2023-sep-q35",
+      "qNo": 35,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which one of the following statements regarding Queen Elizabeth II of the United Kingdom is correct?",
+      "questionEn": "Which one of the following statements regarding Queen Elizabeth II of the United Kingdom is correct?",
+      "options": {
+        "A": "She reigned for 70 years and died at the age of 96 years.",
+        "B": "She reigned for 68 years and died at the age of 94 years.",
+        "C": "She reigned for 72 years and died at the age of 92 years.",
+        "D": "She reigned for 66 years and died at the age of 90 years."
+      },
+      "optionsEn": {
+        "A": "She reigned for 70 years and died at the age of 96 years.",
+        "B": "She reigned for 68 years and died at the age of 94 years.",
+        "C": "She reigned for 72 years and died at the age of 92 years.",
+        "D": "She reigned for 66 years and died at the age of 90 years."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Queen Elizabeth II reigned for 70 years (1952-2022) and died at the age of 96 years (1926-2022).",
+      "explanationEn": "Queen Elizabeth II reigned for 70 years (1952-2022) and died at the age of 96 years (1926-2022)."
+    },
+    {
+      "id": "bpsc-2023-sep-q36",
+      "qNo": 36,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What was the theme of DefExpo– 2022, held in Gujarat?",
+      "questionEn": "What was the theme of DefExpo– 2022, held in Gujarat?",
+      "options": {
+        "A": "India : The Emerging Defence Manufacturing Hub",
+        "B": "Path to Pride",
+        "C": "Synergy for Defence",
+        "D": "Aatmanirbharta 14"
+      },
+      "optionsEn": {
+        "A": "India : The Emerging Defence Manufacturing Hub",
+        "B": "Path to Pride",
+        "C": "Synergy for Defence",
+        "D": "Aatmanirbharta 14"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Path to Pride was the theme of Def Expo. 2022 held in Gujarat.",
+      "explanationEn": "Path to Pride was the theme of Def Expo. 2022 held in Gujarat."
+    },
+    {
+      "id": "bpsc-2023-sep-q37",
+      "qNo": 37,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The three-day celebration of Thadingyut Festival is celebrated in which country?",
+      "questionEn": "The three-day celebration of Thadingyut Festival is celebrated in which country?",
+      "options": {
+        "A": "Chile",
+        "B": "Nepal",
+        "C": "Germany",
+        "D": "Myanmar"
+      },
+      "optionsEn": {
+        "A": "Chile",
+        "B": "Nepal",
+        "C": "Germany",
+        "D": "Myanmar"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Thadingyut Festival is celebrated in Myanmar.",
+      "explanationEn": "Thadingyut Festival is celebrated in Myanmar."
+    },
+    {
+      "id": "bpsc-2023-sep-q38",
+      "qNo": 38,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding the ‘White House’ : 1. The address of the White House is 1800 Pennsylvania Avenue. 2. It is the official residence and workplace of the President of USA. 3. On November 1, 1800, John Adams became the first President to take residence in the building. 4. It is a symbol of American Democracy. Which of the above statements are correct?",
+      "questionEn": "Consider the following statements regarding the ‘White House’ : 1. The address of the White House is 1800 Pennsylvania Avenue. 2. It is the official residence and workplace of the President of USA. 3. On November 1, 1800, John Adams became the first President to take residence in the building. 4. It is a symbol of American Democracy. Which of the above statements are correct?",
+      "options": {
+        "A": "1, 3 and 4",
+        "B": "Only 2 and 3",
+        "C": "Only 3 and 4",
+        "D": "2, 3 and 4"
+      },
+      "optionsEn": {
+        "A": "1, 3 and 4",
+        "B": "Only 2 and 3",
+        "C": "Only 3 and 4",
+        "D": "2, 3 and 4"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "White House is a symbol of American Democracy because the President of U.S.A is an essential part of American Constitution. The congress and senate meet at Capitol Hill, but they cannot function properly without the president, whose office is at White House.",
+      "explanationEn": "White House is a symbol of American Democracy because the President of U.S.A is an essential part of American Constitution. The congress and senate meet at Capitol Hill, but they cannot function properly without the president, whose office is at White House."
+    },
+    {
+      "id": "bpsc-2023-sep-q39",
+      "qNo": 39,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "‘Net Metering’ is sometimes seen in the news in the context of promoting",
+      "questionEn": "‘Net Metering’ is sometimes seen in the news in the context of promoting",
+      "options": {
+        "A": "the installation of CNG kits in motorcars",
+        "B": "the installation of water meters in urban households",
+        "C": "a billing mechanism for solar energy by consumers for the electricity they add to the grid",
+        "D": "the use of piped natural gas in the kitchens of households"
+      },
+      "optionsEn": {
+        "A": "the installation of CNG kits in motorcars",
+        "B": "the installation of water meters in urban households",
+        "C": "a billing mechanism for solar energy by consumers for the electricity they add to the grid",
+        "D": "the use of piped natural gas in the kitchens of households"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Net Metering is an electricity billing mechanism for solar energy by consumers which is added to the grid.",
+      "explanationEn": "Net Metering is an electricity billing mechanism for solar energy by consumers which is added to the grid."
+    },
+    {
+      "id": "bpsc-2023-sep-q40",
+      "qNo": 40,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match List–I with List–II : List—I List—II (Colour) (Combination) a. Magenta 1. Green and blue b. Teal 2. Red and blue c. Mauve 3. Blue, green and white d. Cyan 4. Blue, red and white Select the correct answer using the codes given below.",
+      "questionEn": "Match List–I with List–II : List—I List—II (Colour) (Combination) a. Magenta 1. Green and blue b. Teal 2. Red and blue c. Mauve 3. Blue, green and white d. Cyan 4. Blue, red and white Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d 2 3 4 1",
+        "B": "a b c d 2 4 3 1",
+        "C": "a b c d 4 2 1 3",
+        "D": "a b c d 3 4 2 1 16"
+      },
+      "optionsEn": {
+        "A": "a b c d 2 3 4 1",
+        "B": "a b c d 2 4 3 1",
+        "C": "a b c d 4 2 1 3",
+        "D": "a b c d 3 4 2 1 16"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Combination of Red and Blue form magenta and teal is the combination of blue, green and white. So correct choice is only (A).",
+      "explanationEn": "Combination of Red and Blue form magenta and teal is the combination of blue, green and white. So correct choice is only (A)."
+    },
+    {
+      "id": "bpsc-2023-sep-q41",
+      "qNo": 41,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the name of the deepsea submersible that imploded during an underwater voyage to the Titanic wreckage?",
+      "questionEn": "What is the name of the deepsea submersible that imploded during an underwater voyage to the Titanic wreckage?",
+      "options": {
+        "A": "Alvin",
+        "B": "Falcon",
+        "C": "Trident",
+        "D": "Titan"
+      },
+      "optionsEn": {
+        "A": "Alvin",
+        "B": "Falcon",
+        "C": "Trident",
+        "D": "Titan"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "The name of imploded deep Sea submersible was Titan.",
+      "explanationEn": "The name of imploded deep Sea submersible was Titan."
+    },
+    {
+      "id": "bpsc-2023-sep-q42",
+      "qNo": 42,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match List–I with List–II : List—I List—II (Footwear/Fashion (Description) Accessory) a. Beret 1. A type of men’s footwear b. Stilettos 2. A type of sunglasses c. Aviators 3. A type of hat d. Chignon 4. A type of women’s footwear e. Brogue 5. A type of hairstyle Select the correct answer using the codes given below.",
+      "questionEn": "Match List–I with List–II : List—I List—II (Footwear/Fashion (Description) Accessory) a. Beret 1. A type of men’s footwear b. Stilettos 2. A type of sunglasses c. Aviators 3. A type of hat d. Chignon 4. A type of women’s footwear e. Brogue 5. A type of hairstyle Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d e 3 2 1 4 5",
+        "B": "a b c d e 3 4 2 5 1",
+        "C": "a b c d e 5 3 2 4 1",
+        "D": "a b c d e 1 2 3 4 5"
+      },
+      "optionsEn": {
+        "A": "a b c d e 3 2 1 4 5",
+        "B": "a b c d e 3 4 2 5 1",
+        "C": "a b c d e 5 3 2 4 1",
+        "D": "a b c d e 1 2 3 4 5"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Correctly matched is option 'B'.",
+      "explanationEn": "Correctly matched is option 'B'."
+    },
+    {
+      "id": "bpsc-2023-sep-q43",
+      "qNo": 43,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Where did the former President of the USA give his interview recently?",
+      "questionEn": "Where did the former President of the USA give his interview recently?",
+      "options": {
+        "A": "Rome",
+        "B": "Sarajevo",
+        "C": "Athens",
+        "D": "Amsterdam"
+      },
+      "optionsEn": {
+        "A": "Rome",
+        "B": "Sarajevo",
+        "C": "Athens",
+        "D": "Amsterdam"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "No Change. The most recent interview was given by Barrack Obama at Athens on 26- 06-2023 earlier interviews do not count. Trump gave the interview on January 06. Obama gave it more recently on June 26.",
+      "explanationEn": "No Change. The most recent interview was given by Barrack Obama at Athens on 26- 06-2023 earlier interviews do not count. Trump gave the interview on January 06. Obama gave it more recently on June 26."
+    },
+    {
+      "id": "bpsc-2023-sep-q44",
+      "qNo": 44,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In the context of sports, which of the following pairs are correctly matched? 1. Flushing Meadows : French Open 2. Venus Rosewater Dish : Wimbledon Trophy (Women) 3. Roland Garros : US Open 4. Australian Open (Women) : Daphne Akhurst Memorial Cup Select the correct answer using the codes given below.",
+      "questionEn": "In the context of sports, which of the following pairs are correctly matched? 1. Flushing Meadows : French Open 2. Venus Rosewater Dish : Wimbledon Trophy (Women) 3. Roland Garros : US Open 4. Australian Open (Women) : Daphne Akhurst Memorial Cup Select the correct answer using the codes given below.",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 and 3",
+        "C": "3 and 4",
+        "D": "2 and 4 18"
+      },
+      "optionsEn": {
+        "A": "1 and 2",
+        "B": "2 and 3",
+        "C": "3 and 4",
+        "D": "2 and 4 18"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Statement 2 and 4 are correctly matched pairs.",
+      "explanationEn": "Statement 2 and 4 are correctly matched pairs."
+    },
+    {
+      "id": "bpsc-2023-sep-q45",
+      "qNo": 45,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Ministry of Home Affairs has completed the Mother Tongue Survey of India (MTSI) in November 2022 with field videography of the country’s how many languages?",
+      "questionEn": "The Ministry of Home Affairs has completed the Mother Tongue Survey of India (MTSI) in November 2022 with field videography of the country’s how many languages?",
+      "options": {
+        "A": "40",
+        "B": "233",
+        "C": "576",
+        "D": "984"
+      },
+      "optionsEn": {
+        "A": "40",
+        "B": "233",
+        "C": "576",
+        "D": "984"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "There are 576 Languages in the country according to the Mother Tongue Survey of India (MTSI).",
+      "explanationEn": "There are 576 Languages in the country according to the Mother Tongue Survey of India (MTSI)."
+    },
+    {
+      "id": "bpsc-2023-sep-q46",
+      "qNo": 46,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which State Government launched the State-Level Committee for Vulture Conservation (SLCVC), proposed by the national action for the protection of vultures in India?",
+      "questionEn": "Which State Government launched the State-Level Committee for Vulture Conservation (SLCVC), proposed by the national action for the protection of vultures in India?",
+      "options": {
+        "A": "Tamil Nadu",
+        "B": "Sikkim",
+        "C": "Assam",
+        "D": "Meghalaya"
+      },
+      "optionsEn": {
+        "A": "Tamil Nadu",
+        "B": "Sikkim",
+        "C": "Assam",
+        "D": "Meghalaya"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Tamil Nadu launched the State-Level committee for Vulture conservation (SLCVC) for the protection of Vulture in India.",
+      "explanationEn": "Tamil Nadu launched the State-Level committee for Vulture conservation (SLCVC) for the protection of Vulture in India."
+    },
+    {
+      "id": "bpsc-2023-sep-q47",
+      "qNo": 47,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Ten captive-bred Asian Giant Tortoises ( Manouria emys ), one of the largest tortoise species in mainland Asia, were recently released into which National Park of India?",
+      "questionEn": "Ten captive-bred Asian Giant Tortoises ( Manouria emys ), one of the largest tortoise species in mainland Asia, were recently released into which National Park of India?",
+      "options": {
+        "A": "Ntangki National Park",
+        "B": "Periyar National Park",
+        "C": "Pench National Park",
+        "D": "Khangchendzonga National Park"
+      },
+      "optionsEn": {
+        "A": "Ntangki National Park",
+        "B": "Periyar National Park",
+        "C": "Pench National Park",
+        "D": "Khangchendzonga National Park"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Ten captive-bred Asian Giant Tortoises (Manouriaerhys) were recently released into Ntangki National Park.",
+      "explanationEn": "Ten captive-bred Asian Giant Tortoises (Manouriaerhys) were recently released into Ntangki National Park."
+    },
+    {
+      "id": "bpsc-2023-sep-q48",
+      "qNo": 48,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which country has recently reaffirmed Arunachal Pradesh as an integral part of India?",
+      "questionEn": "Which country has recently reaffirmed Arunachal Pradesh as an integral part of India?",
+      "options": {
+        "A": "USA",
+        "B": "Australia",
+        "C": "Germany",
+        "D": "Russia"
+      },
+      "optionsEn": {
+        "A": "USA",
+        "B": "Australia",
+        "C": "Germany",
+        "D": "Russia"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Germany issued the statement in August 2022 U.S.A reiterated its position in july 2023 to say that Arunachal Pradesh is an integral part of India.",
+      "explanationEn": "Germany issued the statement in August 2022 U.S.A reiterated its position in july 2023 to say that Arunachal Pradesh is an integral part of India."
+    },
+    {
+      "id": "bpsc-2023-sep-q49",
+      "qNo": 49,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "India’s Rudrankksh Balasaheb Patil won which medal in Men’s 10 m Air Rifle at the ISSF World Championship in Cairo?",
+      "questionEn": "India’s Rudrankksh Balasaheb Patil won which medal in Men’s 10 m Air Rifle at the ISSF World Championship in Cairo?",
+      "options": {
+        "A": "Gold",
+        "B": "Silver",
+        "C": "Bronze",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Gold",
+        "B": "Silver",
+        "C": "Bronze",
+        "D": "None of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "India’s Rudrankksh Balasaheb Patil won Gold medal in Men’s 10 m Air Rifle at the ISSF World Championship in Cairo.",
+      "explanationEn": "India’s Rudrankksh Balasaheb Patil won Gold medal in Men’s 10 m Air Rifle at the ISSF World Championship in Cairo."
+    },
+    {
+      "id": "bpsc-2023-sep-q50",
+      "qNo": 50,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The National Education Policy, 2020 emphasizes the integration of vocational education into mainstream education from which grade onwards?",
+      "questionEn": "The National Education Policy, 2020 emphasizes the integration of vocational education into mainstream education from which grade onwards?",
+      "options": {
+        "A": "Grade 6",
+        "B": "Grade 8",
+        "C": "Grade 10",
+        "D": "Grade 12 20"
+      },
+      "optionsEn": {
+        "A": "Grade 6",
+        "B": "Grade 8",
+        "C": "Grade 10",
+        "D": "Grade 12 20"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "NEP 2020 originally stated that integration should start form Grade 6. All changes were made subsequently in different years.",
+      "explanationEn": "NEP 2020 originally stated that integration should start form Grade 6. All changes were made subsequently in different years."
+    },
+    {
+      "id": "bpsc-2023-sep-q51",
+      "qNo": 51,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "India signed the Economic Cooperation and Trade Agreement (ECTA) with which country?",
+      "questionEn": "India signed the Economic Cooperation and Trade Agreement (ECTA) with which country?",
+      "options": {
+        "A": "UAE",
+        "B": "Australia",
+        "C": "USA",
+        "D": "UK"
+      },
+      "optionsEn": {
+        "A": "UAE",
+        "B": "Australia",
+        "C": "USA",
+        "D": "UK"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "India signed the Economic Cooperation and Trade Agreement (ECTA) with Australia.",
+      "explanationEn": "India signed the Economic Cooperation and Trade Agreement (ECTA) with Australia."
+    },
+    {
+      "id": "bpsc-2023-sep-q52",
+      "qNo": 52,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Plain Language Act was passed by which of the following countries recently which requires Government officials to use simple and easily understandable English language in official documents and websites?",
+      "questionEn": "The Plain Language Act was passed by which of the following countries recently which requires Government officials to use simple and easily understandable English language in official documents and websites?",
+      "options": {
+        "A": "Australia",
+        "B": "Ireland",
+        "C": "New Zealand",
+        "D": "Germany"
+      },
+      "optionsEn": {
+        "A": "Australia",
+        "B": "Ireland",
+        "C": "New Zealand",
+        "D": "Germany"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The Plain Language Act was passed by the New Zealand recently.",
+      "explanationEn": "The Plain Language Act was passed by the New Zealand recently."
+    },
+    {
+      "id": "bpsc-2023-sep-q53",
+      "qNo": 53,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Tillyardembi Fossils of the world’s first plant pollinators, called Tillyardembiids, were discovered recently in which country?",
+      "questionEn": "Tillyardembi Fossils of the world’s first plant pollinators, called Tillyardembiids, were discovered recently in which country?",
+      "options": {
+        "A": "Greece",
+        "B": "India",
+        "C": "Russia",
+        "D": "China"
+      },
+      "optionsEn": {
+        "A": "Greece",
+        "B": "India",
+        "C": "Russia",
+        "D": "China"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Fossils of the oldest known insect and the world’s first plant pollinators called Tillyardembiids was discovered recently in Russia. Tillyardembiids are earwig-like insects. The specimens found in Russia were estimated to be around 280 million years old.",
+      "explanationEn": "Fossils of the oldest known insect and the world’s first plant pollinators called Tillyardembiids was discovered recently in Russia. Tillyardembiids are earwig-like insects. The specimens found in Russia were estimated to be around 280 million years old."
+    },
+    {
+      "id": "bpsc-2023-sep-q54",
+      "qNo": 54,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The ‘Lisbon Declaration’, which made headlines, is associated with the conservation of which entity?",
+      "questionEn": "The ‘Lisbon Declaration’, which made headlines, is associated with the conservation of which entity?",
+      "options": {
+        "A": "Air",
+        "B": "Mountains",
+        "C": "Oceans",
+        "D": "Freshwater glaciers 22"
+      },
+      "optionsEn": {
+        "A": "Air",
+        "B": "Mountains",
+        "C": "Oceans",
+        "D": "Freshwater glaciers 22"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The ‘Lisbon Declaration’ is associated with the conservation of Oceans.",
+      "explanationEn": "The ‘Lisbon Declaration’ is associated with the conservation of Oceans."
+    },
+    {
+      "id": "bpsc-2023-sep-q55",
+      "qNo": 55,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following animals was not known to the people of the Indus Valley Civilization?",
+      "questionEn": "Which of the following animals was not known to the people of the Indus Valley Civilization?",
+      "options": {
+        "A": "Bull",
+        "B": "Horse",
+        "C": "Elephant",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Bull",
+        "B": "Horse",
+        "C": "Elephant",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "No Change. Horse was not known to the Indus Valley people. Both Dr R.S. Sharma and Dr. Romila Thapar have stated that it is not confirmed that the bones found in Surkotda are of a horse or an Ass.",
+      "explanationEn": "No Change. Horse was not known to the Indus Valley people. Both Dr R.S. Sharma and Dr. Romila Thapar have stated that it is not confirmed that the bones found in Surkotda are of a horse or an Ass."
+    },
+    {
+      "id": "bpsc-2023-sep-q56",
+      "qNo": 56,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following is not a UNESCO World Heritage Site?",
+      "questionEn": "Which of the following is not a UNESCO World Heritage Site?",
+      "options": {
+        "A": "Qutb Minar",
+        "B": "Red Fort",
+        "C": "India Gate",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Qutb Minar",
+        "B": "Red Fort",
+        "C": "India Gate",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "India Gate is not a UNESCO World Heritage site.",
+      "explanationEn": "India Gate is not a UNESCO World Heritage site."
+    },
+    {
+      "id": "bpsc-2023-sep-q57",
+      "qNo": 57,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The concept of the Directive Principles of State Policy the Indian Constitution was borrowed from the Constitution of",
+      "questionEn": "The concept of the Directive Principles of State Policy the Indian Constitution was borrowed from the Constitution of",
+      "options": {
+        "A": "England",
+        "B": "Switzerland",
+        "C": "Ireland",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "England",
+        "B": "Switzerland",
+        "C": "Ireland",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option C."
+    },
+    {
+      "id": "bpsc-2023-sep-q58",
+      "qNo": 58,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Sikkim became a full-fledged State of the Union of India in",
+      "questionEn": "Sikkim became a full-fledged State of the Union of India in",
+      "options": {
+        "A": "1974",
+        "B": "1975",
+        "C": "1976",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "1974",
+        "B": "1975",
+        "C": "1976",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option B."
+    },
+    {
+      "id": "bpsc-2023-sep-q59",
+      "qNo": 59,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which among the following currencies is the costliest?",
+      "questionEn": "Which among the following currencies is the costliest?",
+      "options": {
+        "A": "Euro",
+        "B": "Pound Sterling",
+        "C": "US Dollar",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Euro",
+        "B": "Pound Sterling",
+        "C": "US Dollar",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "NO Change. Objection is meaningless. 60 Deleted. 61 Deleted. 96 Deleted. 140 Deleted. The Govt. Of Bihar signed an MOU with UN Environment Programme to make Bihar Pollution free from 2040. This year is not mentioned in any option. Hence deleted.",
+      "explanationEn": "NO Change. Objection is meaningless. 60 Deleted. 61 Deleted. 96 Deleted. 140 Deleted. The Govt. Of Bihar signed an MOU with UN Environment Programme to make Bihar Pollution free from 2040. This year is not mentioned in any option. Hence deleted."
+    },
+    {
+      "id": "bpsc-2023-sep-q61",
+      "qNo": 61,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In Indian art, the construction of ‘Stupa’, ‘Chaitya’ and ‘Vihara’ is related to which of the following?",
+      "questionEn": "In Indian art, the construction of ‘Stupa’, ‘Chaitya’ and ‘Vihara’ is related to which of the following?",
+      "options": {
+        "A": "Ajivika sect",
+        "B": "Vaishnava sect",
+        "C": "Buddhism",
+        "D": "Shaiva sect"
+      },
+      "optionsEn": {
+        "A": "Ajivika sect",
+        "B": "Vaishnava sect",
+        "C": "Buddhism",
+        "D": "Shaiva sect"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Stupa, Chaitya and Vihara are all associated with Buddhism.",
+      "explanationEn": "Stupa, Chaitya and Vihara are all associated with Buddhism."
+    },
+    {
+      "id": "bpsc-2023-sep-q62",
+      "qNo": 62,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In the context of Indian handicrafts, what is ‘Sujini’ in Bihar?",
+      "questionEn": "In the context of Indian handicrafts, what is ‘Sujini’ in Bihar?",
+      "options": {
+        "A": "A type of glassware",
+        "B": "A metal craft",
+        "C": "A type of embroidery",
+        "D": "A type of clay pottery"
+      },
+      "optionsEn": {
+        "A": "A type of glassware",
+        "B": "A metal craft",
+        "C": "A type of embroidery",
+        "D": "A type of clay pottery"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Sujini is a type of embroidery.",
+      "explanationEn": "Sujini is a type of embroidery."
+    },
+    {
+      "id": "bpsc-2023-sep-q63",
+      "qNo": 63,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding the Vikramshila University in Bihar : 1. It was located in the present-day Banka district of Bihar. 2. It was established by King Gopala I of the Pala dynasty. 3. The ‘Vajrayana’ sect of Buddhism flourished here. 4. Other subjects like Astronomy, Logic, Law, Grammar and Philosophy were also taught here. Which of the above statements are incorrect ?",
+      "questionEn": "Consider the following statements regarding the Vikramshila University in Bihar : 1. It was located in the present-day Banka district of Bihar. 2. It was established by King Gopala I of the Pala dynasty. 3. The ‘Vajrayana’ sect of Buddhism flourished here. 4. Other subjects like Astronomy, Logic, Law, Grammar and Philosophy were also taught here. Which of the above statements are incorrect ?",
+      "options": {
+        "A": "2 and 3",
+        "B": "1 and 4",
+        "C": "1 and 2",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "2 and 3",
+        "B": "1 and 4",
+        "C": "1 and 2",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Vikramshila University is located in Bhagalpur and not in Banka district. It was established by Pal dynasty and not by Gopala I. These two incorrtect statements are covered by option 'C'",
+      "explanationEn": "Vikramshila University is located in Bhagalpur and not in Banka district. It was established by Pal dynasty and not by Gopala I. These two incorrtect statements are covered by option 'C'"
+    },
+    {
+      "id": "bpsc-2023-sep-q64",
+      "qNo": 64,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements : The arrival of Babur into India led to the 1. introduction of gunpowder in the subcontinent 2. introduction of arch and dome in the region’s architecture 3. establishment of Timurid dynasty in the region 4. introduction of cannons in warfare Which of the above statements are correct?",
+      "questionEn": "Consider the following statements : The arrival of Babur into India led to the 1. introduction of gunpowder in the subcontinent 2. introduction of arch and dome in the region’s architecture 3. establishment of Timurid dynasty in the region 4. introduction of cannons in warfare Which of the above statements are correct?",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "1, 2 and 3",
+        "C": "3 and 4",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "1, 2 and 3",
+        "C": "3 and 4",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "NO Change. Gun powder existed in India before the arrived of Babar. Also arch and dome existed before him. Hence only option 'C' is correct. Question mentions gunpowder while candidate mentions cannons. They are two different things as gunpowder is also used in guns and explosives, Answer of BPSC is correct.",
+      "explanationEn": "NO Change. Gun powder existed in India before the arrived of Babar. Also arch and dome existed before him. Hence only option 'C' is correct. Question mentions gunpowder while candidate mentions cannons. They are two different things as gunpowder is also used in guns and explosives, Answer of BPSC is correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q65",
+      "qNo": 65,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which among the following ports was called Babul Makka (Gate of Makka) during the Mughal period?",
+      "questionEn": "Which among the following ports was called Babul Makka (Gate of Makka) during the Mughal period?",
+      "options": {
+        "A": "Calicut",
+        "B": "Surat",
+        "C": "Cambay",
+        "D": "Broach"
+      },
+      "optionsEn": {
+        "A": "Calicut",
+        "B": "Surat",
+        "C": "Cambay",
+        "D": "Broach"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Surat was referred as Bab al- Makkah in Mughal times as it was a departure point for pilgrims travelling for Hajj.",
+      "explanationEn": "Surat was referred as Bab al- Makkah in Mughal times as it was a departure point for pilgrims travelling for Hajj."
+    },
+    {
+      "id": "bpsc-2023-sep-q66",
+      "qNo": 66,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "‘Ashta Pradhan’ was a Council of Ministers",
+      "questionEn": "‘Ashta Pradhan’ was a Council of Ministers",
+      "options": {
+        "A": "in the Gupta administration",
+        "B": "in the Chola administration",
+        "C": "in the Maratha administration",
+        "D": "in the Vijayanagara administration 26"
+      },
+      "optionsEn": {
+        "A": "in the Gupta administration",
+        "B": "in the Chola administration",
+        "C": "in the Maratha administration",
+        "D": "in the Vijayanagara administration 26"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Ashtapradhan was the name given to the eight ministers/advisors of Shivaji.",
+      "explanationEn": "Ashtapradhan was the name given to the eight ministers/advisors of Shivaji."
+    },
+    {
+      "id": "bpsc-2023-sep-q67",
+      "qNo": 67,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The painting of ‘Bodhisattva Padmapani’ is located at",
+      "questionEn": "The painting of ‘Bodhisattva Padmapani’ is located at",
+      "options": {
+        "A": "Bagh",
+        "B": "Ellora",
+        "C": "Ajanta",
+        "D": "Badami"
+      },
+      "optionsEn": {
+        "A": "Bagh",
+        "B": "Ellora",
+        "C": "Ajanta",
+        "D": "Badami"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Painting of Bodhisattva Padmapaniis a mural painting in the Ajanta Cave 1.",
+      "explanationEn": "Painting of Bodhisattva Padmapaniis a mural painting in the Ajanta Cave 1."
+    },
+    {
+      "id": "bpsc-2023-sep-q68",
+      "qNo": 68,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements : 1. Fa-Hien was a Chinese pilgrim who visited India during the reign of Harsha. 2. Hiuen Tsang was a Chinese Buddhist monk who visited India during the reign of Chandragupta II. Which of the above statements is/are correct?",
+      "questionEn": "Consider the following statements : 1. Fa-Hien was a Chinese pilgrim who visited India during the reign of Harsha. 2. Hiuen Tsang was a Chinese Buddhist monk who visited India during the reign of Chandragupta II. Which of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "None of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Statements 1 & 2 are incorrect.",
+      "explanationEn": "Statements 1 & 2 are incorrect."
+    },
+    {
+      "id": "bpsc-2023-sep-q69",
+      "qNo": 69,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match List–I with List–II : List—I List—II a. Charaka 1. Mathematics b. Brahmagupta 2. Medicine c. Varahamihira 3. Playwright d. Vishakhadatta 4. Astrology Select the correct answer using the codes given below.",
+      "questionEn": "Match List–I with List–II : List—I List—II a. Charaka 1. Mathematics b. Brahmagupta 2. Medicine c. Varahamihira 3. Playwright d. Vishakhadatta 4. Astrology Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d 2 1 4 3",
+        "B": "a b c d 1 2 3 4",
+        "C": "a b c d 3 2 4 1",
+        "D": "a b c d 1 4 3 2"
+      },
+      "optionsEn": {
+        "A": "a b c d 2 1 4 3",
+        "B": "a b c d 1 2 3 4",
+        "C": "a b c d 3 2 4 1",
+        "D": "a b c d 1 4 3 2"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "The correct match between List 1 & 2 is a-2, b-1, c-4, d-3.",
+      "explanationEn": "The correct match between List 1 & 2 is a-2, b-1, c-4, d-3."
+    },
+    {
+      "id": "bpsc-2023-sep-q70",
+      "qNo": 70,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Who among the following introduced the Persian festival Nowruz in India?",
+      "questionEn": "Who among the following introduced the Persian festival Nowruz in India?",
+      "options": {
+        "A": "Firuz Shah Tughlaq",
+        "B": "Alauddin Khilji",
+        "C": "Balban",
+        "D": "Iltutmish"
+      },
+      "optionsEn": {
+        "A": "Firuz Shah Tughlaq",
+        "B": "Alauddin Khilji",
+        "C": "Balban",
+        "D": "Iltutmish"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Balban introduced many Iranian practices at his Court, including Nowruz.",
+      "explanationEn": "Balban introduced many Iranian practices at his Court, including Nowruz."
+    },
+    {
+      "id": "bpsc-2023-sep-q71",
+      "qNo": 71,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Nathpanthis, Siddhas and Yogis made devotional religion popular in",
+      "questionEn": "Nathpanthis, Siddhas and Yogis made devotional religion popular in",
+      "options": {
+        "A": "Northern India",
+        "B": "Southern India",
+        "C": "Eastern India",
+        "D": "Western India"
+      },
+      "optionsEn": {
+        "A": "Northern India",
+        "B": "Southern India",
+        "C": "Eastern India",
+        "D": "Western India"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Nathpanthis, Siddhas and Yogis popularized devotional cult in Northern India.",
+      "explanationEn": "Nathpanthis, Siddhas and Yogis popularized devotional cult in Northern India."
+    },
+    {
+      "id": "bpsc-2023-sep-q72",
+      "qNo": 72,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding Wood’s Dispatch of 1854 : 1. It recommended English as the medium of instruction for higher studies. 2. It laid stress on female education and vocational training. Which of the above statements is/are correct?",
+      "questionEn": "Consider the following statements regarding Wood’s Dispatch of 1854 : 1. It recommended English as the medium of instruction for higher studies. 2. It laid stress on female education and vocational training. Which of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "Only 2",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Both statements 1 & 2 are found in wood's dispatch of 1854.",
+      "explanationEn": "Both statements 1 & 2 are found in wood's dispatch of 1854."
+    },
+    {
+      "id": "bpsc-2023-sep-q73",
+      "qNo": 73,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Maithili language was started to develop during the reign of which of the following?",
+      "questionEn": "The Maithili language was started to develop during the reign of which of the following?",
+      "options": {
+        "A": "Chero dynasty",
+        "B": "Oiniwar dynasty",
+        "C": "Karnat dynasty",
+        "D": "Pithipatis 28"
+      },
+      "optionsEn": {
+        "A": "Chero dynasty",
+        "B": "Oiniwar dynasty",
+        "C": "Karnat dynasty",
+        "D": "Pithipatis 28"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Maithili language was developed Karnat Dynasty. Other options are wrong.",
+      "explanationEn": "Maithili language was developed Karnat Dynasty. Other options are wrong."
+    },
+    {
+      "id": "bpsc-2023-sep-q74",
+      "qNo": 74,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which city served as the capital of the ancient kingdom of Magadha during the early Vedic period?",
+      "questionEn": "Which city served as the capital of the ancient kingdom of Magadha during the early Vedic period?",
+      "options": {
+        "A": "Rajagriha",
+        "B": "Campa",
+        "C": "Vaishali",
+        "D": "Pataliputra"
+      },
+      "optionsEn": {
+        "A": "Rajagriha",
+        "B": "Campa",
+        "C": "Vaishali",
+        "D": "Pataliputra"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Rajagriha was capital of Magadh kingdom. Patliputra later became capital of Magadh empire. Samrajya in Hindi means empire and is not a correct translation of Kingdom.",
+      "explanationEn": "Rajagriha was capital of Magadh kingdom. Patliputra later became capital of Magadh empire. Samrajya in Hindi means empire and is not a correct translation of Kingdom."
+    },
+    {
+      "id": "bpsc-2023-sep-q75",
+      "qNo": 75,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following statements about the Vernacular Press Act is/are correct? 1. It was enacted by Lord Lytton. 2. It came to be known as a ‘Gagging Act’. 3. The Act was repealed by Lord Ripon. Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following statements about the Vernacular Press Act is/are correct? 1. It was enacted by Lord Lytton. 2. It came to be known as a ‘Gagging Act’. 3. The Act was repealed by Lord Ripon. Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1",
+        "D": "1, 2 and 3"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1",
+        "D": "1, 2 and 3"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Statements 1, 2 and 3 are correct.",
+      "explanationEn": "Statements 1, 2 and 3 are correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q76",
+      "qNo": 76,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following statements about Lord Mayo’s Resolution of 1870 are correct? 1. It was the first step that bifurcated Central and Provincial finances. 2. Provincial Governments were empowered to administer certain services. 3. It attempted to rectify existing imparity. 4. It focussed on the actual needs of the Provinces. Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following statements about Lord Mayo’s Resolution of 1870 are correct? 1. It was the first step that bifurcated Central and Provincial finances. 2. Provincial Governments were empowered to administer certain services. 3. It attempted to rectify existing imparity. 4. It focussed on the actual needs of the Provinces. Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 1, 3 and 4",
+        "C": "Only 2, 3 and 4",
+        "D": "1, 2, 3 and 4"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 1, 3 and 4",
+        "C": "Only 2, 3 and 4",
+        "D": "1, 2, 3 and 4"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "No Change. All four statements correctly describe Lord Mayo's Resolution of 1870.",
+      "explanationEn": "No Change. All four statements correctly describe Lord Mayo's Resolution of 1870."
+    },
+    {
+      "id": "bpsc-2023-sep-q77",
+      "qNo": 77,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Nitisara , an early book of politics, was written by",
+      "questionEn": "Nitisara , an early book of politics, was written by",
+      "options": {
+        "A": "Kautilya",
+        "B": "Kamandaka",
+        "C": "Charaka",
+        "D": "None of them"
+      },
+      "optionsEn": {
+        "A": "Kautilya",
+        "B": "Kamandaka",
+        "C": "Charaka",
+        "D": "None of them"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Kamandaka was the author of Nitisara.",
+      "explanationEn": "Kamandaka was the author of Nitisara."
+    },
+    {
+      "id": "bpsc-2023-sep-q78",
+      "qNo": 78,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Futuhat-i-Alamgiri was written by",
+      "questionEn": "Futuhat-i-Alamgiri was written by",
+      "options": {
+        "A": "Ishwardas Nagar",
+        "B": "Bhimsen",
+        "C": "Haridas",
+        "D": "None of them"
+      },
+      "optionsEn": {
+        "A": "Ishwardas Nagar",
+        "B": "Bhimsen",
+        "C": "Haridas",
+        "D": "None of them"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Futuhat-e-Alamgiri was written by Ishwar Das Nagar.",
+      "explanationEn": "Futuhat-e-Alamgiri was written by Ishwar Das Nagar."
+    },
+    {
+      "id": "bpsc-2023-sep-q79",
+      "qNo": 79,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "According to Chinese source, Meghavarman, the ruler of Sri Lanka, sent a missionary to which of the following Gupta Kings for permission to build a Buddhist temple at Gaya?",
+      "questionEn": "According to Chinese source, Meghavarman, the ruler of Sri Lanka, sent a missionary to which of the following Gupta Kings for permission to build a Buddhist temple at Gaya?",
+      "options": {
+        "A": "Chandragupta I",
+        "B": "Samudragupta",
+        "C": "Chandragupta II",
+        "D": "None of them"
+      },
+      "optionsEn": {
+        "A": "Chandragupta I",
+        "B": "Samudragupta",
+        "C": "Chandragupta II",
+        "D": "None of them"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Meghavarman of Sri Lanka sent an emissary to Samudragupta seeking permission to construct a temple at Bodh Gaya.",
+      "explanationEn": "Meghavarman of Sri Lanka sent an emissary to Samudragupta seeking permission to construct a temple at Bodh Gaya."
+    },
+    {
+      "id": "bpsc-2023-sep-q80",
+      "qNo": 80,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "When was Bihar first separated from the Bengal Presidency under the British-ruled India?",
+      "questionEn": "When was Bihar first separated from the Bengal Presidency under the British-ruled India?",
+      "options": {
+        "A": "1912",
+        "B": "1936",
+        "C": "1947",
+        "D": "None of the above 30"
+      },
+      "optionsEn": {
+        "A": "1912",
+        "B": "1936",
+        "C": "1947",
+        "D": "None of the above 30"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Bihar was first separated from Bengal Presidency in 1912.",
+      "explanationEn": "Bihar was first separated from Bengal Presidency in 1912."
+    },
+    {
+      "id": "bpsc-2023-sep-q81",
+      "qNo": 81,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements : 1. Lake Victoria is the third largest freshwater lake in the world by surface area. 2. It is one of the great lakes of Africa. 3. It is bordered by four countries—Tanzania, Uganda, Rwanda and Kenya. 4. The only outflow from Lake Victoria is the Nile River, which exits the lake near Jinja, Uganda. Which of the above statements are incorrect ?",
+      "questionEn": "Consider the following statements : 1. Lake Victoria is the third largest freshwater lake in the world by surface area. 2. It is one of the great lakes of Africa. 3. It is bordered by four countries—Tanzania, Uganda, Rwanda and Kenya. 4. The only outflow from Lake Victoria is the Nile River, which exits the lake near Jinja, Uganda. Which of the above statements are incorrect ?",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 and 4",
+        "C": "3 and 4",
+        "D": "1 and 3"
+      },
+      "optionsEn": {
+        "A": "1 and 2",
+        "B": "2 and 4",
+        "C": "3 and 4",
+        "D": "1 and 3"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Lake Victoria is one of the great lakes of Africa and the only outflow is through river Nile. But statements 1 and 3 are wrong. it is the 2nd largest, not 3rd largest fresh water lake. Besides, it is not bordered by Rwanda. Hence Option 'D' is correct.",
+      "explanationEn": "Lake Victoria is one of the great lakes of Africa and the only outflow is through river Nile. But statements 1 and 3 are wrong. it is the 2nd largest, not 3rd largest fresh water lake. Besides, it is not bordered by Rwanda. Hence Option 'D' is correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q82",
+      "qNo": 82,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding ‘heat wave’ : 1. Heat wave is considered if the maximum temperature of a station reaches at least 30 °C or more for plains. 2. Heat wave is considered if the maximum temperature of a station reaches at least 40 °C or more for hilly regions. Which of the above statements is/are correct?",
+      "questionEn": "Consider the following statements regarding ‘heat wave’ : 1. Heat wave is considered if the maximum temperature of a station reaches at least 30 °C or more for plains. 2. Heat wave is considered if the maximum temperature of a station reaches at least 40 °C or more for hilly regions. Which of the above statements is/are correct?",
+      "options": {
+        "A": "Both 1 and 2",
+        "B": "Only 1",
+        "C": "Only 2",
+        "D": "Neither 1 nor 2"
+      },
+      "optionsEn": {
+        "A": "Both 1 and 2",
+        "B": "Only 1",
+        "C": "Only 2",
+        "D": "Neither 1 nor 2"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Heat wave is considered at 40° in Plains and 30° in Hilly reasons. Hence both options (1) & (2) are wrong.",
+      "explanationEn": "Heat wave is considered at 40° in Plains and 30° in Hilly reasons. Hence both options (1) & (2) are wrong."
+    },
+    {
+      "id": "bpsc-2023-sep-q83",
+      "qNo": 83,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match List–I with List–II : List—I List—II (Explorer) (Birthplace) a. Christopher 1. Portugal Columbus b. Jacques Cartier 2. United Kingdom c. Sir Francis Drake 3. Italy d. Ferdinand Magellan 4. France Select the correct answer using the codes given below.",
+      "questionEn": "Match List–I with List–II : List—I List—II (Explorer) (Birthplace) a. Christopher 1. Portugal Columbus b. Jacques Cartier 2. United Kingdom c. Sir Francis Drake 3. Italy d. Ferdinand Magellan 4. France Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d 3 4 2 1",
+        "B": "a b c d 1 2 4 3",
+        "C": "a b c d 3 4 1 2",
+        "D": "a b c d 1 4 2 3"
+      },
+      "optionsEn": {
+        "A": "a b c d 3 4 2 1",
+        "B": "a b c d 1 2 4 3",
+        "C": "a b c d 3 4 1 2",
+        "D": "a b c d 1 4 2 3"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Only this option matches List I with List II.",
+      "explanationEn": "Only this option matches List I with List II."
+    },
+    {
+      "id": "bpsc-2023-sep-q84",
+      "qNo": 84,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The emirates of UAE are",
+      "questionEn": "The emirates of UAE are",
+      "options": {
+        "A": "Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al-Quwain, Fujairah, Ras Al-Khaimah",
+        "B": "Dubai, Sharjah, Ajman, Jeddah, Kuwait, Bahrain, Umm Al-Quwain",
+        "C": "Umm Al-Quwain, Fujairah, Ras Al-Khaimah, Riyadh, Dammam, Taif, Dubai",
+        "D": "Sharjah, Abu Dhabi, Ajman, Fujairah, Dubai, Bahrain, Kuwait"
+      },
+      "optionsEn": {
+        "A": "Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al-Quwain, Fujairah, Ras Al-Khaimah",
+        "B": "Dubai, Sharjah, Ajman, Jeddah, Kuwait, Bahrain, Umm Al-Quwain",
+        "C": "Umm Al-Quwain, Fujairah, Ras Al-Khaimah, Riyadh, Dammam, Taif, Dubai",
+        "D": "Sharjah, Abu Dhabi, Ajman, Fujairah, Dubai, Bahrain, Kuwait"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Only this option lists all emirates of UAE correctly.",
+      "explanationEn": "Only this option lists all emirates of UAE correctly."
+    },
+    {
+      "id": "bpsc-2023-sep-q85",
+      "qNo": 85,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The river Subarnarekha originates near which of the following villages?",
+      "questionEn": "The river Subarnarekha originates near which of the following villages?",
+      "options": {
+        "A": "Ormanjhi",
+        "B": "Mandar",
+        "C": "Hehal",
+        "D": "Nagri 32"
+      },
+      "optionsEn": {
+        "A": "Ormanjhi",
+        "B": "Mandar",
+        "C": "Hehal",
+        "D": "Nagri 32"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "River Subarnarekha originates near village Nagri.",
+      "explanationEn": "River Subarnarekha originates near village Nagri."
+    },
+    {
+      "id": "bpsc-2023-sep-q86",
+      "qNo": 86,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following National Parks/Wildlife Sanctuaries are in Bihar? 1. Valmiki National Park 2. Dudhwa National Park 3. Gajner Wildlife Sanctuary 4. Bhimbandh Wildlife Sanctuary Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following National Parks/Wildlife Sanctuaries are in Bihar? 1. Valmiki National Park 2. Dudhwa National Park 3. Gajner Wildlife Sanctuary 4. Bhimbandh Wildlife Sanctuary Select the correct answer using the codes given below.",
+      "options": {
+        "A": "1 and 4",
+        "B": "2 and 3",
+        "C": "1 and 3",
+        "D": "2 and 4"
+      },
+      "optionsEn": {
+        "A": "1 and 4",
+        "B": "2 and 3",
+        "C": "1 and 3",
+        "D": "2 and 4"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Serial no. 1 & 4 are in Bihar. No. 2 is in UP and No. 3 is in Rajasthan.",
+      "explanationEn": "Serial no. 1 & 4 are in Bihar. No. 2 is in UP and No. 3 is in Rajasthan."
+    },
+    {
+      "id": "bpsc-2023-sep-q87",
+      "qNo": 87,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding the ‘Gangetic Dolphin’ : 1. The Gangetic River Dolphin has been categorized as ‘endangered’ under the IUCN’s Red List. 2. It does not have a crystalline eye lens rendering it effectively blind. 3. Navigation and hunting are carried out using echolocation. 4. It has been recognized as India’s National Aquatic Animal. Which of the above statements are correct?",
+      "questionEn": "Consider the following statements regarding the ‘Gangetic Dolphin’ : 1. The Gangetic River Dolphin has been categorized as ‘endangered’ under the IUCN’s Red List. 2. It does not have a crystalline eye lens rendering it effectively blind. 3. Navigation and hunting are carried out using echolocation. 4. It has been recognized as India’s National Aquatic Animal. Which of the above statements are correct?",
+      "options": {
+        "A": "Only 1, 2 and 4",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1, 2 and 4",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Gangetic River Dolphin (also recognized as India’s National Aquatic Animal) has been categorized as ‘endangered animal in the IUCN’s Red List. It is blind as it does not have a crystalline eye lens. Further, navigation and hunting are carried out by using echolocation. Thus all statements are correct. Option ‘D’ is correct.",
+      "explanationEn": "Gangetic River Dolphin (also recognized as India’s National Aquatic Animal) has been categorized as ‘endangered animal in the IUCN’s Red List. It is blind as it does not have a crystalline eye lens. Further, navigation and hunting are carried out by using echolocation. Thus all statements are correct. Option ‘D’ is correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q88",
+      "qNo": 88,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The other name of river Gandak is",
+      "questionEn": "The other name of river Gandak is",
+      "options": {
+        "A": "Burhi Gandak",
+        "B": "Mahananda",
+        "C": "Narayani",
+        "D": "Punpun"
+      },
+      "optionsEn": {
+        "A": "Burhi Gandak",
+        "B": "Mahananda",
+        "C": "Narayani",
+        "D": "Punpun"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The other names of river Gandak are Narayani and Salgrami.",
+      "explanationEn": "The other names of river Gandak are Narayani and Salgrami."
+    },
+    {
+      "id": "bpsc-2023-sep-q89",
+      "qNo": 89,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Gold is found in which of the following districts of Bihar?",
+      "questionEn": "Gold is found in which of the following districts of Bihar?",
+      "options": {
+        "A": "Munger",
+        "B": "Saran",
+        "C": "Siwan",
+        "D": "Jamui"
+      },
+      "optionsEn": {
+        "A": "Munger",
+        "B": "Saran",
+        "C": "Siwan",
+        "D": "Jamui"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Gold is found in Jamui district previously it was found in Mungher district which included Jumai. The objection made is outdated.",
+      "explanationEn": "Gold is found in Jamui district previously it was found in Mungher district which included Jumai. The objection made is outdated."
+    },
+    {
+      "id": "bpsc-2023-sep-q90",
+      "qNo": 90,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Triveni Canal has been constructed on which of the following rivers?",
+      "questionEn": "The Triveni Canal has been constructed on which of the following rivers?",
+      "options": {
+        "A": "Kosi",
+        "B": "Sone",
+        "C": "Gandak",
+        "D": "Mayurakshi"
+      },
+      "optionsEn": {
+        "A": "Kosi",
+        "B": "Sone",
+        "C": "Gandak",
+        "D": "Mayurakshi"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Triveni canal has been constructed on river Gandak.",
+      "explanationEn": "Triveni canal has been constructed on river Gandak."
+    },
+    {
+      "id": "bpsc-2023-sep-q91",
+      "qNo": 91,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Assertion",
+      "questionEn": "Assertion",
+      "options": {
+        "A": ": Rich placer deposits of gold are found on the Ghana coast and gold-bearing veins are found in Brazil. Reason (R) : At some points of time, these continents were joined together along the Atlantic coast. Select the correct answer. (A) Both A and R are true and R is the correct explanation of A",
+        "B": "Both A and R are true but R is not the correct explanation of A",
+        "C": "A is false but R is true",
+        "D": "A is true but R is false 34"
+      },
+      "optionsEn": {
+        "A": ": Rich placer deposits of gold are found on the Ghana coast and gold-bearing veins are found in Brazil. Reason (R) : At some points of time, these continents were joined together along the Atlantic coast. Select the correct answer. (A) Both A and R are true and R is the correct explanation of A",
+        "B": "Both A and R are true but R is not the correct explanation of A",
+        "C": "A is false but R is true",
+        "D": "A is true but R is false 34"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Option 'A' is supported by latest knowledge in geology.",
+      "explanationEn": "Option 'A' is supported by latest knowledge in geology."
+    },
+    {
+      "id": "bpsc-2023-sep-q92",
+      "qNo": 92,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Bihar’s geographical structure consists of rock systems. Match the rock systems with their descriptions : a. Dharwar rock 1. Created by the system rapid deposition of alluvium by Himalayan and Peninsular rivers b. Vindhyan rock 2. Can be found system in the West Champaran district c. Quaternary 3. Part of the rock system oldest Archaean rock system d. Tertiary rock 4. Sandstone, system limestone, dolomite, quartzite and shale are the main constituents of this rock system Select the correct answer using the codes given below.",
+      "questionEn": "Bihar’s geographical structure consists of rock systems. Match the rock systems with their descriptions : a. Dharwar rock 1. Created by the system rapid deposition of alluvium by Himalayan and Peninsular rivers b. Vindhyan rock 2. Can be found system in the West Champaran district c. Quaternary 3. Part of the rock system oldest Archaean rock system d. Tertiary rock 4. Sandstone, system limestone, dolomite, quartzite and shale are the main constituents of this rock system Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d 3 4 1 2",
+        "B": "a b c d 1 3 2 4",
+        "C": "a b c d 2 3 4 1",
+        "D": "a b c d 4 2 3 1"
+      },
+      "optionsEn": {
+        "A": "a b c d 3 4 1 2",
+        "B": "a b c d 1 3 2 4",
+        "C": "a b c d 2 3 4 1",
+        "D": "a b c d 4 2 3 1"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Only this option provides correct watch of rock systems with their descriptions.",
+      "explanationEn": "Only this option provides correct watch of rock systems with their descriptions."
+    },
+    {
+      "id": "bpsc-2023-sep-q93",
+      "qNo": 93,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which one of the following is the world’s richest region from a marine biodiversity perspective, comprising twenty-one islands with estuaries, beaches, forests of the nearshore environment, sea grasses, coral reefs, salt marshes and mangroves?",
+      "questionEn": "Which one of the following is the world’s richest region from a marine biodiversity perspective, comprising twenty-one islands with estuaries, beaches, forests of the nearshore environment, sea grasses, coral reefs, salt marshes and mangroves?",
+      "options": {
+        "A": "Gulf of Mannar Biosphere Reserve",
+        "B": "Nanda Devi Biosphere Reserve",
+        "C": "Sunderbans Biosphere Reserve",
+        "D": "Nilgiri Biosphere Reserve"
+      },
+      "optionsEn": {
+        "A": "Gulf of Mannar Biosphere Reserve",
+        "B": "Nanda Devi Biosphere Reserve",
+        "C": "Sunderbans Biosphere Reserve",
+        "D": "Nilgiri Biosphere Reserve"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Gulf of Mannar Biosphere Reserve matches with the description given. o",
+      "explanationEn": "Gulf of Mannar Biosphere Reserve matches with the description given. o"
+    },
+    {
+      "id": "bpsc-2023-sep-q94",
+      "qNo": 94,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What is the local time of Thimphu (Bhutan) located at 90° East longitude when the time at Greenwich (0°) is 12:00 noon?",
+      "questionEn": "What is the local time of Thimphu (Bhutan) located at 90° East longitude when the time at Greenwich (0°) is 12:00 noon?",
+      "options": {
+        "A": "6:00 p.m.",
+        "B": "4:00 p.m.",
+        "C": "7:00 p.m.",
+        "D": "6:00 a.m."
+      },
+      "optionsEn": {
+        "A": "6:00 p.m.",
+        "B": "4:00 p.m.",
+        "C": "7:00 p.m.",
+        "D": "6:00 a.m."
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "The earth rotates 1 Longitude in 4 minutes. Hence it will rotate 90° in 6 hours.",
+      "explanationEn": "The earth rotates 1 Longitude in 4 minutes. Hence it will rotate 90° in 6 hours."
+    },
+    {
+      "id": "bpsc-2023-sep-q95",
+      "qNo": 95,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following statements is correct?",
+      "questionEn": "Which of the following statements is correct?",
+      "options": {
+        "A": "Natural gas is found in Dharwar rock formation.",
+        "B": "Mica is found in Kodarma.",
+        "C": "Cuddapah series is famous for diamonds.",
+        "D": "Petroleum reserves are found in Aravalli hills. 36"
+      },
+      "optionsEn": {
+        "A": "Natural gas is found in Dharwar rock formation.",
+        "B": "Mica is found in Kodarma.",
+        "C": "Cuddapah series is famous for diamonds.",
+        "D": "Petroleum reserves are found in Aravalli hills. 36"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "No Change. Dharwar Rocks and Aravalli hills belong to Archeau period in which gas or oil is not found Cuddapah series in not famous for diamonds. Diamond is found in Panna and Golkunda which are not part of Cuddapah",
+      "explanationEn": "No Change. Dharwar Rocks and Aravalli hills belong to Archeau period in which gas or oil is not found Cuddapah series in not famous for diamonds. Diamond is found in Panna and Golkunda which are not part of Cuddapah"
+    },
+    {
+      "id": "bpsc-2023-sep-q96",
+      "qNo": 96,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "How many latitudes are on the globe drawn at 1 degree interval?",
+      "questionEn": "How many latitudes are on the globe drawn at 1 degree interval?",
+      "options": {
+        "A": "180",
+        "B": "178",
+        "C": "179",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "180",
+        "B": "178",
+        "C": "179",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "No Change. From 0° to 180° there would be 181 latitudes. But N pole and S Pole are points on the globe and are not drawn as latitudes. Hence we are left with 179 lines.",
+      "explanationEn": "No Change. From 0° to 180° there would be 181 latitudes. But N pole and S Pole are points on the globe and are not drawn as latitudes. Hence we are left with 179 lines."
+    },
+    {
+      "id": "bpsc-2023-sep-q97",
+      "qNo": 97,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The average height of the Kosi plain from mean sea level is",
+      "questionEn": "The average height of the Kosi plain from mean sea level is",
+      "options": {
+        "A": "300 m",
+        "B": "150 m",
+        "C": "30 m",
+        "D": "None of the above there 98. On which plateau, the Tropic of Cancer and the Indian Standard Time Line intersect each other? (A) Bundelkhand (B) Baghelkhand (C) Malwa (D) None of the above"
+      },
+      "optionsEn": {
+        "A": "300 m",
+        "B": "150 m",
+        "C": "30 m",
+        "D": "None of the above there 98. On which plateau, the Tropic of Cancer and the Indian Standard Time Line intersect each other? (A) Bundelkhand (B) Baghelkhand (C) Malwa (D) None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The kosi plain is in Bihar. It is a triangular plain with apex at Birpur (54M) on Nepal border. The base from Khagaria (36M) to Kursela (25M) runs parallel to river Ganga. The upper plain ( below 50M) has a small area. The middle plain (Saharsa, Supaul, Madhepura) is below 40M. The lower plain with about 60% area is around 25M. Hence the average height is 30 meters above sea level.",
+      "explanationEn": "The kosi plain is in Bihar. It is a triangular plain with apex at Birpur (54M) on Nepal border. The base from Khagaria (36M) to Kursela (25M) runs parallel to river Ganga. The upper plain ( below 50M) has a small area. The middle plain (Saharsa, Supaul, Madhepura) is below 40M. The lower plain with about 60% area is around 25M. Hence the average height is 30 meters above sea level."
+    },
+    {
+      "id": "bpsc-2023-sep-q99",
+      "qNo": 99,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which district of Uttarakhand is not situated along the Tibbet boundary?",
+      "questionEn": "Which district of Uttarakhand is not situated along the Tibbet boundary?",
+      "options": {
+        "A": "Uttarkashi",
+        "B": "Chamoli",
+        "C": "Almora",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Uttarkashi",
+        "B": "Chamoli",
+        "C": "Almora",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The bonders of Almora District connect other districts of Uttarakhand. All other options have one border along Tibbet.",
+      "explanationEn": "The bonders of Almora District connect other districts of Uttarakhand. All other options have one border along Tibbet."
+    },
+    {
+      "id": "bpsc-2023-sep-q100",
+      "qNo": 100,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Where does the El Niño current flow?",
+      "questionEn": "Where does the El Niño current flow?",
+      "options": {
+        "A": "The Pacific Ocean",
+        "B": "The Indian Ocean",
+        "C": "The Bay of Bengal",
+        "D": "More than one of the above 38"
+      },
+      "optionsEn": {
+        "A": "The Pacific Ocean",
+        "B": "The Indian Ocean",
+        "C": "The Bay of Bengal",
+        "D": "More than one of the above 38"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "El Nino current flow is confined to Pacific ocean area and along Peru coast in Eastern Pacific even though its effect is wide spread including India. Since question is about its current flow only, hence the correct answer is option (A).",
+      "explanationEn": "El Nino current flow is confined to Pacific ocean area and along Peru coast in Eastern Pacific even though its effect is wide spread including India. Since question is about its current flow only, hence the correct answer is option (A)."
+    },
+    {
+      "id": "bpsc-2023-sep-q101",
+      "qNo": 101,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements about the collegium system : 1. The Supreme Court collegium is a five-member body, which is headed by the incumbent Chief Justice of India (CJI) and comprises four other seniormost Judges of the Court at that time. 2. The Parliament by law has evolved the collegium system. 3. The Judges of the Supreme Court and High Courts are appointed only through the collegium system. 4. The collegium system was introduced in the year 1993 by Justice P. N. Bhagwati in the landmark First Judges Case. Which of the above statements is/are correct?",
+      "questionEn": "Consider the following statements about the collegium system : 1. The Supreme Court collegium is a five-member body, which is headed by the incumbent Chief Justice of India (CJI) and comprises four other seniormost Judges of the Court at that time. 2. The Parliament by law has evolved the collegium system. 3. The Judges of the Supreme Court and High Courts are appointed only through the collegium system. 4. The collegium system was introduced in the year 1993 by Justice P. N. Bhagwati in the landmark First Judges Case. Which of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "3 and 4",
+        "D": "1 and 3"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "3 and 4",
+        "D": "1 and 3"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "No Change. Parliament has not passed any law and there is no mentioned of collegium in the constitution. Justice nd Bhagwati’s judgement was in the 2 judge case. Hence only statements 1 and 3 are correct. nd",
+      "explanationEn": "No Change. Parliament has not passed any law and there is no mentioned of collegium in the constitution. Justice nd Bhagwati’s judgement was in the 2 judge case. Hence only statements 1 and 3 are correct. nd"
+    },
+    {
+      "id": "bpsc-2023-sep-q102",
+      "qNo": 102,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding the 42nd Amendment to the Constitution of India : 1. It added three words to the Preamble—‘Socialist’, ‘Secular’ and ‘Integrity’. 2. It added eight Fundamental Duties to the Constitution. 3. It added new Directive Principles, i.e., Article 39A, Article 43A and Article 47. 4. It granted power to the President, in consultation with the Election Commission, to disqualify members of the State Legislatures. Which of the above statements are incorrect ?",
+      "questionEn": "Consider the following statements regarding the 42nd Amendment to the Constitution of India : 1. It added three words to the Preamble—‘Socialist’, ‘Secular’ and ‘Integrity’. 2. It added eight Fundamental Duties to the Constitution. 3. It added new Directive Principles, i.e., Article 39A, Article 43A and Article 47. 4. It granted power to the President, in consultation with the Election Commission, to disqualify members of the State Legislatures. Which of the above statements are incorrect ?",
+      "options": {
+        "A": "1 and 2",
+        "B": "3 and 4",
+        "C": "2 and 3",
+        "D": "1 and 4"
+      },
+      "optionsEn": {
+        "A": "1 and 2",
+        "B": "3 and 4",
+        "C": "2 and 3",
+        "D": "1 and 4"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "According to 42 Amendment added three words in the preamble and also empower the President of India to disqualify the member in the consultation with the members of the State Legislature. Therefore, the option 'C' are incorrect.",
+      "explanationEn": "According to 42 Amendment added three words in the preamble and also empower the President of India to disqualify the member in the consultation with the members of the State Legislature. Therefore, the option 'C' are incorrect."
+    },
+    {
+      "id": "bpsc-2023-sep-q103",
+      "qNo": 103,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The specifications required for a community to be declared as a Scheduled Tribe are 1. indications of primitive traits 2. distinctive culture 3. shyness of contact with the community at large 4. backwardness and geographical isolation Which of the above are correct?",
+      "questionEn": "The specifications required for a community to be declared as a Scheduled Tribe are 1. indications of primitive traits 2. distinctive culture 3. shyness of contact with the community at large 4. backwardness and geographical isolation Which of the above are correct?",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "All four statements correctly apply to scheduled Tribes.",
+      "explanationEn": "All four statements correctly apply to scheduled Tribes."
+    },
+    {
+      "id": "bpsc-2023-sep-q104",
+      "qNo": 104,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "From which country, the Indian Constitution has taken reference for the idea of the Fundamental Rights?",
+      "questionEn": "From which country, the Indian Constitution has taken reference for the idea of the Fundamental Rights?",
+      "options": {
+        "A": "Ireland",
+        "B": "United States of America",
+        "C": "United Kingdom",
+        "D": "Canada 40"
+      },
+      "optionsEn": {
+        "A": "Ireland",
+        "B": "United States of America",
+        "C": "United Kingdom",
+        "D": "Canada 40"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "The idea of Fundamental Rights have been taken from U.S.A",
+      "explanationEn": "The idea of Fundamental Rights have been taken from U.S.A"
+    },
+    {
+      "id": "bpsc-2023-sep-q105",
+      "qNo": 105,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Untouchability is abolished by which Article of the Indian Constitution?",
+      "questionEn": "Untouchability is abolished by which Article of the Indian Constitution?",
+      "options": {
+        "A": "Article 14",
+        "B": "Article 15",
+        "C": "Article 17",
+        "D": "Article 22"
+      },
+      "optionsEn": {
+        "A": "Article 14",
+        "B": "Article 15",
+        "C": "Article 17",
+        "D": "Article 22"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Untouchability has been abolished under article 17 of the Constitution of India.",
+      "explanationEn": "Untouchability has been abolished under article 17 of the Constitution of India."
+    },
+    {
+      "id": "bpsc-2023-sep-q106",
+      "qNo": 106,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The authority to determine the number of Judges in a High Court rests with which of the following entities?",
+      "questionEn": "The authority to determine the number of Judges in a High Court rests with which of the following entities?",
+      "options": {
+        "A": "The President",
+        "B": "The Chief Minister of the State",
+        "C": "The Prime Minister",
+        "D": "The Parliament"
+      },
+      "optionsEn": {
+        "A": "The President",
+        "B": "The Chief Minister of the State",
+        "C": "The Prime Minister",
+        "D": "The Parliament"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Article 216 is clear on this point.",
+      "explanationEn": "Article 216 is clear on this point."
+    },
+    {
+      "id": "bpsc-2023-sep-q107",
+      "qNo": 107,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Fifth Schedule deals with the governance and protection of the interests of which specific group of people?",
+      "questionEn": "The Fifth Schedule deals with the governance and protection of the interests of which specific group of people?",
+      "options": {
+        "A": "Scheduled Castes",
+        "B": "Religious Minorities",
+        "C": "Scheduled Tribes",
+        "D": "Linguistic Minorities"
+      },
+      "optionsEn": {
+        "A": "Scheduled Castes",
+        "B": "Religious Minorities",
+        "C": "Scheduled Tribes",
+        "D": "Linguistic Minorities"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The fifth schedule of the Indian Constitution deals with the Scheduled tribe.",
+      "explanationEn": "The fifth schedule of the Indian Constitution deals with the Scheduled tribe."
+    },
+    {
+      "id": "bpsc-2023-sep-q108",
+      "qNo": 108,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In which case(s) did the Supreme Court of India give for the first time the doctrine of ‘basic structure’ of the Constitution?",
+      "questionEn": "In which case(s) did the Supreme Court of India give for the first time the doctrine of ‘basic structure’ of the Constitution?",
+      "options": {
+        "A": "Golaknath vs. State of Punjab",
+        "B": "Kesavananda Bharati vs. State of Kerala",
+        "C": "Minerva Mills vs. Union of India",
+        "D": "Both (A) and (B)"
+      },
+      "optionsEn": {
+        "A": "Golaknath vs. State of Punjab",
+        "B": "Kesavananda Bharati vs. State of Kerala",
+        "C": "Minerva Mills vs. Union of India",
+        "D": "Both (A) and (B)"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "In the year 1973 for the first time the doctrine of “Basic structure” of the constitution was dealt by the Supreme Court of India in Kesavananda Bharti vs State of Kerala.",
+      "explanationEn": "In the year 1973 for the first time the doctrine of “Basic structure” of the constitution was dealt by the Supreme Court of India in Kesavananda Bharti vs State of Kerala."
+    },
+    {
+      "id": "bpsc-2023-sep-q109",
+      "qNo": 109,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match the following political parties listed in List–I with their years of establishment in List–II : List—I List—II (Political Parties) (Years of Establishment) a. Communist Party 1. 1964 of India (Marxist) b. Communist Party 2. 1998 of India c. Bahujan Samaj 3. 1925 Party d. All India Trinamool 4. 1984 Congress (AITC) Select the correct answer using the codes given below.",
+      "questionEn": "Match the following political parties listed in List–I with their years of establishment in List–II : List—I List—II (Political Parties) (Years of Establishment) a. Communist Party 1. 1964 of India (Marxist) b. Communist Party 2. 1998 of India c. Bahujan Samaj 3. 1925 Party d. All India Trinamool 4. 1984 Congress (AITC) Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c d 1 3 4 2",
+        "B": "a b c d 2 1 4 3",
+        "C": "a b c d 2 1 3 4",
+        "D": "a b c d 3 4 1 2"
+      },
+      "optionsEn": {
+        "A": "a b c d 1 3 4 2",
+        "B": "a b c d 2 1 4 3",
+        "C": "a b c d 2 1 3 4",
+        "D": "a b c d 3 4 1 2"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "The communist party of India was founded in 1925. The Communist Party of India (Marxist) was founded in 1964. The Bahujan Samaj Party was founded in 1984. All India Trinamul Congress was founded in 1988. Hence option 'A' is correct answer.",
+      "explanationEn": "The communist party of India was founded in 1925. The Communist Party of India (Marxist) was founded in 1964. The Bahujan Samaj Party was founded in 1984. All India Trinamul Congress was founded in 1988. Hence option 'A' is correct answer."
+    },
+    {
+      "id": "bpsc-2023-sep-q110",
+      "qNo": 110,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Under which Article(s), the Speaker can allow any member of the House to speak in his/her mother tongue?",
+      "questionEn": "Under which Article(s), the Speaker can allow any member of the House to speak in his/her mother tongue?",
+      "options": {
+        "A": "Article 110 (1)",
+        "B": "Article 122 (2)",
+        "C": "Article 120 (1)",
+        "D": "Both (A) and (B) 42"
+      },
+      "optionsEn": {
+        "A": "Article 110 (1)",
+        "B": "Article 122 (2)",
+        "C": "Article 120 (1)",
+        "D": "Both (A) and (B) 42"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Article 120 (1) the Speaker can allow any member of the House to speak in mother tongue.",
+      "explanationEn": "Article 120 (1) the Speaker can allow any member of the House to speak in mother tongue."
+    },
+    {
+      "id": "bpsc-2023-sep-q111",
+      "qNo": 111,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Foreign Exchange Reserves (FER) of RBI include which of the following? 1. Foreign Currency Assets (FCA) 2. Gold 3. Special Drawing Rights (SDR) 4. Reserve Tranche Position Select the correct answer using the codes given below.",
+      "questionEn": "The Foreign Exchange Reserves (FER) of RBI include which of the following? 1. Foreign Currency Assets (FCA) 2. Gold 3. Special Drawing Rights (SDR) 4. Reserve Tranche Position Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 2 and 3",
+        "D": "All of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 2, 3 and 4",
+        "C": "Only 1, 2 and 3",
+        "D": "All of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "The Reserve Tranche Position was introduced in FER of RBI in 2002- 2003. Hence all four statements are correct.",
+      "explanationEn": "The Reserve Tranche Position was introduced in FER of RBI in 2002- 2003. Hence all four statements are correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q112",
+      "qNo": 112,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements about ‘Rules of Origin’ : 1. Rules of Origin are the criteria needed to determine the national source of a product. 2. Rules of Origin help the custom agencies to know what regulations and fees apply to a given product. 3. These are used for the purpose of trade statistics. 4. Their importance is derived from the fact that duties and restrictions in several cases depend upon the sources of imports. Which of the above statements are correct?",
+      "questionEn": "Consider the following statements about ‘Rules of Origin’ : 1. Rules of Origin are the criteria needed to determine the national source of a product. 2. Rules of Origin help the custom agencies to know what regulations and fees apply to a given product. 3. These are used for the purpose of trade statistics. 4. Their importance is derived from the fact that duties and restrictions in several cases depend upon the sources of imports. Which of the above statements are correct?",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 3 and 4",
+        "C": "Only 1, 3 and 4",
+        "D": "All of the above"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "No Change. All the four statements are true regarding rules of Origin.",
+      "explanationEn": "No Change. All the four statements are true regarding rules of Origin."
+    },
+    {
+      "id": "bpsc-2023-sep-q113",
+      "qNo": 113,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements about infant mortality rate : 1. It is the probability of dying between birth and exactly 1 year of age, expressed per 10000 live births. 2. The infant mortality rate in the year 1950 was 189·6. 3. In the year 2019, the infant mortality rate was 30. 4. As per the Sample Registration System (SRS) Bulletin of Registrar General of India (RGI), the State with the highest infant mortality rate in the year 2019 was Uttar Pradesh. Which of the above statements are correct?",
+      "questionEn": "Consider the following statements about infant mortality rate : 1. It is the probability of dying between birth and exactly 1 year of age, expressed per 10000 live births. 2. The infant mortality rate in the year 1950 was 189·6. 3. In the year 2019, the infant mortality rate was 30. 4. As per the Sample Registration System (SRS) Bulletin of Registrar General of India (RGI), the State with the highest infant mortality rate in the year 2019 was Uttar Pradesh. Which of the above statements are correct?",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "2, 3 and 4",
+        "C": "Only 2 and 3",
+        "D": "1 and 4"
+      },
+      "optionsEn": {
+        "A": "1, 2 and 3",
+        "B": "2, 3 and 4",
+        "C": "Only 2 and 3",
+        "D": "1 and 4"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Statement 1 is wrong as it mentions 10000 instead of 1000. Statement 4 is wrong as it says Uttar Pradesh Instead of Madhya Pradesh.",
+      "explanationEn": "Statement 1 is wrong as it mentions 10000 instead of 1000. Statement 4 is wrong as it says Uttar Pradesh Instead of Madhya Pradesh."
+    },
+    {
+      "id": "bpsc-2023-sep-q114",
+      "qNo": 114,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Human capital formation as a concept is better explained in terms of a process, which enables 1. individuals of a country to accumulate more capital 2. increasing the knowledge 3. increasing the skill levels 4. increasing the knowledge, skill levels and capacities of the people of the country Select the correct answer using the codes given below.",
+      "questionEn": "Human capital formation as a concept is better explained in terms of a process, which enables 1. individuals of a country to accumulate more capital 2. increasing the knowledge 3. increasing the skill levels 4. increasing the knowledge, skill levels and capacities of the people of the country Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "3 and 4",
+        "D": "Only 4 44"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "3 and 4",
+        "D": "Only 4 44"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "No Change. Statement 4 is inclusive of statement 1,2 & 3.",
+      "explanationEn": "No Change. Statement 4 is inclusive of statement 1,2 & 3."
+    },
+    {
+      "id": "bpsc-2023-sep-q115",
+      "qNo": 115,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding insolvency and bankruptcy : 1. Bankruptcy refers to a financial state in which an individual or entity is unable to pay off their debts as they become due. 2. Insolvency refers to a legal process, where the assets of the debtor are liquidated or reorganized for the benefit of creditors. 3. Bankruptcy is a state whereas insolvency is the conclusion. 4. The Insolvency and Bankruptcy Board of India (IBBI) is the regulatory body responsible for overseeing insolvency and bankruptcy proceedings. Which of the above statements is/are correct?",
+      "questionEn": "Consider the following statements regarding insolvency and bankruptcy : 1. Bankruptcy refers to a financial state in which an individual or entity is unable to pay off their debts as they become due. 2. Insolvency refers to a legal process, where the assets of the debtor are liquidated or reorganized for the benefit of creditors. 3. Bankruptcy is a state whereas insolvency is the conclusion. 4. The Insolvency and Bankruptcy Board of India (IBBI) is the regulatory body responsible for overseeing insolvency and bankruptcy proceedings. Which of the above statements is/are correct?",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "2, 3 and 4",
+        "C": "Only 4",
+        "D": "Only 1 and 2"
+      },
+      "optionsEn": {
+        "A": "1, 2 and 3",
+        "B": "2, 3 and 4",
+        "C": "Only 4",
+        "D": "Only 1 and 2"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Statement 1 is wrong as it says Bankruptcy instead of insolvency. Statement 2 is wrong as it says insolvency instead of Bankruptcy. Statement 3 says opposite of the correct definition. Only Statement 4 is correct.",
+      "explanationEn": "Statement 1 is wrong as it says Bankruptcy instead of insolvency. Statement 2 is wrong as it says insolvency instead of Bankruptcy. Statement 3 says opposite of the correct definition. Only Statement 4 is correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q116",
+      "qNo": 116,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In which year was the Industrial Policy Resolution adopted?",
+      "questionEn": "In which year was the Industrial Policy Resolution adopted?",
+      "options": {
+        "A": "1956",
+        "B": "1954",
+        "C": "1952",
+        "D": "1950"
+      },
+      "optionsEn": {
+        "A": "1956",
+        "B": "1954",
+        "C": "1952",
+        "D": "1950"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Industrial Policy Resolution was adopted in 1956.",
+      "explanationEn": "Industrial Policy Resolution was adopted in 1956."
+    },
+    {
+      "id": "bpsc-2023-sep-q117",
+      "qNo": 117,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements about the ProductionLinked Incentive (PLI) scheme : 1. The scheme offers a production-linked incentive to boost domestic manufacturing and attract large investments in mobile phone manufacturing and specified electronic components. 2. The scheme has two categories of applicants, namely, global companies and domestic companies. 3. The scheme shall extend an average incentive of around 8% on net incremental sales (over base year) of goods manufactured in India and covered under the target segment, to eligible companies, for a period of six years. 4. The target segment under PLI shall include (i) laptops, (ii) tablets, (iii) all-inone PCs, (iv) servers and (v) Ultra-Small Form Factor (USFF). Which of the above statements are incorrect ?",
+      "questionEn": "Consider the following statements about the ProductionLinked Incentive (PLI) scheme : 1. The scheme offers a production-linked incentive to boost domestic manufacturing and attract large investments in mobile phone manufacturing and specified electronic components. 2. The scheme has two categories of applicants, namely, global companies and domestic companies. 3. The scheme shall extend an average incentive of around 8% on net incremental sales (over base year) of goods manufactured in India and covered under the target segment, to eligible companies, for a period of six years. 4. The target segment under PLI shall include (i) laptops, (ii) tablets, (iii) all-inone PCs, (iv) servers and (v) Ultra-Small Form Factor (USFF). Which of the above statements are incorrect ?",
+      "options": {
+        "A": "1 and 4",
+        "B": "2 and 4",
+        "C": "1 and 3",
+        "D": "2 and 3 46"
+      },
+      "optionsEn": {
+        "A": "1 and 4",
+        "B": "2 and 4",
+        "C": "1 and 3",
+        "D": "2 and 3 46"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Statement 1 & 4 are correct explanations of PLI scheme. Option D covers the incorrect explanations.",
+      "explanationEn": "Statement 1 & 4 are correct explanations of PLI scheme. Option D covers the incorrect explanations."
+    },
+    {
+      "id": "bpsc-2023-sep-q118",
+      "qNo": 118,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements regarding the SVAMITVA scheme : 1. It is a Central Sector Scheme under the Ministry of Mines. 2. This scheme seeks to create geopositioning infrastructure like CORS network to benchmark the location and provides five centimetre level accuracy. 3. CORS means Cross-Origin Resource Sharing. 4. The scheme is a reformative step towards establishment of clear ownership of property in rural inhabited (Abadi) areas, by mapping of land parcels using drone technology. Which of the above statements are incorrect ?",
+      "questionEn": "Consider the following statements regarding the SVAMITVA scheme : 1. It is a Central Sector Scheme under the Ministry of Mines. 2. This scheme seeks to create geopositioning infrastructure like CORS network to benchmark the location and provides five centimetre level accuracy. 3. CORS means Cross-Origin Resource Sharing. 4. The scheme is a reformative step towards establishment of clear ownership of property in rural inhabited (Abadi) areas, by mapping of land parcels using drone technology. Which of the above statements are incorrect ?",
+      "options": {
+        "A": "2 and 4",
+        "B": "1 and 3",
+        "C": "2 and 3",
+        "D": "1 and 4"
+      },
+      "optionsEn": {
+        "A": "2 and 4",
+        "B": "1 and 3",
+        "C": "2 and 3",
+        "D": "1 and 4"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Statement 1 and 3 are incorrect regarding the SVAMITVA Scheme.",
+      "explanationEn": "Statement 1 and 3 are incorrect regarding the SVAMITVA Scheme."
+    },
+    {
+      "id": "bpsc-2023-sep-q119",
+      "qNo": 119,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following is/are the consequence(s) of invoking Article 360, declaration of a financial emergency? 1. The President may order the States to reduce the salaries and allowances of all or any class of employees serving in connection with the State affairs. 2. Money Bills or other financial bills passed by the State Legislature are not required to be reserved for the consideration of the President. 3. The President can issue directions for the reduction of salaries and allowances of all or any class of employees serving in connection with the affairs of the Union, including the Judges of the Supreme Court and the High Courts. 4. Money Bills or other financial bills are to be reserved for the consideration of the President after they are passed by the Legislature of the State. Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following is/are the consequence(s) of invoking Article 360, declaration of a financial emergency? 1. The President may order the States to reduce the salaries and allowances of all or any class of employees serving in connection with the State affairs. 2. Money Bills or other financial bills passed by the State Legislature are not required to be reserved for the consideration of the President. 3. The President can issue directions for the reduction of salaries and allowances of all or any class of employees serving in connection with the affairs of the Union, including the Judges of the Supreme Court and the High Courts. 4. Money Bills or other financial bills are to be reserved for the consideration of the President after they are passed by the Legislature of the State. Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1, 3 and 4",
+        "B": "Only 2",
+        "C": "Only 1 and 2",
+        "D": "All of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1, 3 and 4",
+        "B": "Only 2",
+        "C": "Only 1 and 2",
+        "D": "All of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "According to Article 360 (4) (a) (i) (ii) and 360 (4) (b) statements 1, 3 and 4 are correct respectively.",
+      "explanationEn": "According to Article 360 (4) (a) (i) (ii) and 360 (4) (b) statements 1, 3 and 4 are correct respectively."
+    },
+    {
+      "id": "bpsc-2023-sep-q120",
+      "qNo": 120,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following factors could potentially contribute to stagflation in the Indian economy? 1. High inflationary pressures due to increased Government spending 2. Decline in industrial production and sluggish economic growth 3. Decrease in aggregate demand and consumer spending 4. Appreciation of the domestic currency leading to reduction of export competitiveness Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following factors could potentially contribute to stagflation in the Indian economy? 1. High inflationary pressures due to increased Government spending 2. Decline in industrial production and sluggish economic growth 3. Decrease in aggregate demand and consumer spending 4. Appreciation of the domestic currency leading to reduction of export competitiveness Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1, 3 and 4",
+        "D": "1, 2, 3 and 4 48"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "Only 1, 3 and 4",
+        "D": "1, 2, 3 and 4 48"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "All four statements correctly describe the elements of stagflation.",
+      "explanationEn": "All four statements correctly describe the elements of stagflation."
+    },
+    {
+      "id": "bpsc-2023-sep-q121",
+      "qNo": 121,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "As per the Economic Survey, 2023, which of the following statements describe(s) the trend of Foreign Direct Investment in India? 1. It has decreased due to the less participation of the private sector. 2. It has increased compared to the prepandemic levels. 3. It has increased rapidly without decreasing in any Financial Year after the telecom sector was entirely reformed. 4. It has decreased due to a weak global economic situation. Select the correct answer using the codes given below.",
+      "questionEn": "As per the Economic Survey, 2023, which of the following statements describe(s) the trend of Foreign Direct Investment in India? 1. It has decreased due to the less participation of the private sector. 2. It has increased compared to the prepandemic levels. 3. It has increased rapidly without decreasing in any Financial Year after the telecom sector was entirely reformed. 4. It has decreased due to a weak global economic situation. Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 3",
+        "B": "2 and 4",
+        "C": "1, 2 and 3",
+        "D": "Only 4"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 3",
+        "B": "2 and 4",
+        "C": "1, 2 and 3",
+        "D": "Only 4"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "No Change. The question asked for the \"Trend\" of FDI according to Economic survey 2022-23. Statement 2 can be seen on page no.271 para 9.16 which says \"Not withstanding an overall drop in FDI in the first half of FY-23, in flow have stayed above the pre-pandemic level…….\" Here the trend is \"falling\" though it is still above the pre-pandemic levels. Hence the statement 1, 2 & 3 are incorrect and only statement 4 is correct and option 'D' is correct.",
+      "explanationEn": "No Change. The question asked for the \"Trend\" of FDI according to Economic survey 2022-23. Statement 2 can be seen on page no.271 para 9.16 which says \"Not withstanding an overall drop in FDI in the first half of FY-23, in flow have stayed above the pre-pandemic level…….\" Here the trend is \"falling\" though it is still above the pre-pandemic levels. Hence the statement 1, 2 & 3 are incorrect and only statement 4 is correct and option 'D' is correct."
+    },
+    {
+      "id": "bpsc-2023-sep-q123",
+      "qNo": 123,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following statements about non-plan expenditures of the Central Government is correct?",
+      "questionEn": "Which of the following statements about non-plan expenditures of the Central Government is correct?",
+      "options": {
+        "A": "The expenditure is on interest payments.",
+        "B": "The expenditure is on science and technology.",
+        "C": "The expenditure is on agriculture.",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "The expenditure is on interest payments.",
+        "B": "The expenditure is on science and technology.",
+        "C": "The expenditure is on agriculture.",
+        "D": "None of the above"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "No Change. Interest payment is a non-plan expenditure. Plan Expenditures are spent on the current development and investment out lays. Non Plan Expenditures are spent on the routine functioning of all the Government.",
+      "explanationEn": "No Change. Interest payment is a non-plan expenditure. Plan Expenditures are spent on the current development and investment out lays. Non Plan Expenditures are spent on the routine functioning of all the Government."
+    },
+    {
+      "id": "bpsc-2023-sep-q124",
+      "qNo": 124,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following is not true about globalization and its impact on India?",
+      "questionEn": "Which of the following is not true about globalization and its impact on India?",
+      "options": {
+        "A": "It has expanded trade in goods and services.",
+        "B": "It has led to greater flow of Foreign Direct Investment.",
+        "C": "Increase in exports is greater than increase in imports.",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "It has expanded trade in goods and services.",
+        "B": "It has led to greater flow of Foreign Direct Investment.",
+        "C": "Increase in exports is greater than increase in imports.",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Option 'A' and 'B' are true and option 'C' is false.",
+      "explanationEn": "Option 'A' and 'B' are true and option 'C' is false."
+    },
+    {
+      "id": "bpsc-2023-sep-q125",
+      "qNo": 125,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following statements about the latest developments in the Union Government finances : 1. The fiscal deficit of the Union Government had reached 9·2 percent of GDP during the pandemic FY21. 2. The fiscal deficit has moderated to 7·7 percent of GDP in FY22. 3. The revenue collection over the last two years has gone down. Which of the above statements is/are correct?",
+      "questionEn": "Consider the following statements about the latest developments in the Union Government finances : 1. The fiscal deficit of the Union Government had reached 9·2 percent of GDP during the pandemic FY21. 2. The fiscal deficit has moderated to 7·7 percent of GDP in FY22. 3. The revenue collection over the last two years has gone down. Which of the above statements is/are correct?",
+      "options": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "2 and 3",
+        "D": "None of the above 50"
+      },
+      "optionsEn": {
+        "A": "Only 1",
+        "B": "1 and 2",
+        "C": "2 and 3",
+        "D": "None of the above 50"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "Objection says 9.3% but latest figures available say 9.2% Hence option 'A' is correct. Economic survey 2022-23, Page-43",
+      "explanationEn": "Objection says 9.3% but latest figures available say 9.2% Hence option 'A' is correct. Economic survey 2022-23, Page-43"
+    },
+    {
+      "id": "bpsc-2023-sep-q126",
+      "qNo": 126,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which of the following were the reasons for the failure of the Revolt of 1857? 1. The military superiority of the British 2. The rebels did not have a unified programme and ideology 3. There was a lack of support from all the sections of society Select the correct answer using the codes given below.",
+      "questionEn": "Which of the following were the reasons for the failure of the Revolt of 1857? 1. The military superiority of the British 2. The rebels did not have a unified programme and ideology 3. There was a lack of support from all the sections of society Select the correct answer using the codes given below.",
+      "options": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "All of the above",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Only 1 and 2",
+        "B": "Only 2 and 3",
+        "C": "All of the above",
+        "D": "None of the above"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "All statements are correct reasons for the failure of 1857 revolt.",
+      "explanationEn": "All statements are correct reasons for the failure of 1857 revolt."
+    },
+    {
+      "id": "bpsc-2023-sep-q127",
+      "qNo": 127,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The cook from Bihar who saved Mahatma Gandhi’s life from a murder attempt by food poisoning in 1917 was",
+      "questionEn": "The cook from Bihar who saved Mahatma Gandhi’s life from a murder attempt by food poisoning in 1917 was",
+      "options": {
+        "A": "Muzaffar Ahmad",
+        "B": "Batak Mian",
+        "C": "Mir Bakawal",
+        "D": "None of them"
+      },
+      "optionsEn": {
+        "A": "Muzaffar Ahmad",
+        "B": "Batak Mian",
+        "C": "Mir Bakawal",
+        "D": "None of them"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Batak(h) Mian Ansari saved Gandhi’s life when an attempt was made to poison him.",
+      "explanationEn": "Batak(h) Mian Ansari saved Gandhi’s life when an attempt was made to poison him."
+    },
+    {
+      "id": "bpsc-2023-sep-q128",
+      "qNo": 128,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Bakasht Movement in Bihar during 1937–1938 was organized by whom?",
+      "questionEn": "The Bakasht Movement in Bihar during 1937–1938 was organized by whom?",
+      "options": {
+        "A": "Swami Dayanand Saraswati",
+        "B": "Jayaprakash Narayan",
+        "C": "Swami Sahajanand Saraswati",
+        "D": "Peer Ali Khan"
+      },
+      "optionsEn": {
+        "A": "Swami Dayanand Saraswati",
+        "B": "Jayaprakash Narayan",
+        "C": "Swami Sahajanand Saraswati",
+        "D": "Peer Ali Khan"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Swami Sahajanand Saraswati organized the Bakasht movement during 1937-38.",
+      "explanationEn": "Swami Sahajanand Saraswati organized the Bakasht movement during 1937-38."
+    },
+    {
+      "id": "bpsc-2023-sep-q129",
+      "qNo": 129,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Consider the following events during India’s Freedom Struggle : 1. Home Rule Movement 2. Surat Split 3. Kheda Satyagraha 4. Minto-Morley Reforms Which of the following is the correct chronological order of the events given above?",
+      "questionEn": "Consider the following events during India’s Freedom Struggle : 1. Home Rule Movement 2. Surat Split 3. Kheda Satyagraha 4. Minto-Morley Reforms Which of the following is the correct chronological order of the events given above?",
+      "options": {
+        "A": "1–3–2–4",
+        "B": "2–4–1–3",
+        "C": "1–4–2–3",
+        "D": "2–3–1–4"
+      },
+      "optionsEn": {
+        "A": "1–3–2–4",
+        "B": "2–4–1–3",
+        "C": "1–4–2–3",
+        "D": "2–3–1–4"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "The correct chronological sequence is 2, 4, 1,3.",
+      "explanationEn": "The correct chronological sequence is 2, 4, 1,3."
+    },
+    {
+      "id": "bpsc-2023-sep-q130",
+      "qNo": 130,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Lord Lytton is not associated with which of the following?",
+      "questionEn": "Lord Lytton is not associated with which of the following?",
+      "options": {
+        "A": "The Strachey Commission",
+        "B": "The Arms Act",
+        "C": "The Vernacular Press Act",
+        "D": "The Ilbert Bill 52"
+      },
+      "optionsEn": {
+        "A": "The Strachey Commission",
+        "B": "The Arms Act",
+        "C": "The Vernacular Press Act",
+        "D": "The Ilbert Bill 52"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Lord Lytton is not associated with the Ilbert Bill. It was proposed during the tenure of Lord Ripon.",
+      "explanationEn": "Lord Lytton is not associated with the Ilbert Bill. It was proposed during the tenure of Lord Ripon."
+    },
+    {
+      "id": "bpsc-2023-sep-q131",
+      "qNo": 131,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Which treaty was signed after the Battle of Buxar?",
+      "questionEn": "Which treaty was signed after the Battle of Buxar?",
+      "options": {
+        "A": "The Treaty of Allahabad",
+        "B": "The Treaty of Sugauli",
+        "C": "The Treaty of Bassein",
+        "D": "The Treaty of Salbai"
+      },
+      "optionsEn": {
+        "A": "The Treaty of Allahabad",
+        "B": "The Treaty of Sugauli",
+        "C": "The Treaty of Bassein",
+        "D": "The Treaty of Salbai"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "The Treaty of Allahabad (1765) was signed after the battle of Buxar (1764).",
+      "explanationEn": "The Treaty of Allahabad (1765) was signed after the battle of Buxar (1764)."
+    },
+    {
+      "id": "bpsc-2023-sep-q132",
+      "qNo": 132,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Dutch East India Company established its factory at Patna in which year?",
+      "questionEn": "The Dutch East India Company established its factory at Patna in which year?",
+      "options": {
+        "A": "1635",
+        "B": "1632",
+        "C": "1643",
+        "D": "1648"
+      },
+      "optionsEn": {
+        "A": "1635",
+        "B": "1632",
+        "C": "1643",
+        "D": "1648"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "The Dutch East India Company established its first Factory at Patna in 1632.",
+      "explanationEn": "The Dutch East India Company established its first Factory at Patna in 1632."
+    },
+    {
+      "id": "bpsc-2023-sep-q133",
+      "qNo": 133,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In which of the following movements did Mahatma Gandhi make the first use of the hunger strike as a weapon?",
+      "questionEn": "In which of the following movements did Mahatma Gandhi make the first use of the hunger strike as a weapon?",
+      "options": {
+        "A": "Non-Cooperation Movement",
+        "B": "Bardoli Satyagraha",
+        "C": "Ahmedabad Strike",
+        "D": "Rowlatt Satyagraha"
+      },
+      "optionsEn": {
+        "A": "Non-Cooperation Movement",
+        "B": "Bardoli Satyagraha",
+        "C": "Ahmedabad Strike",
+        "D": "Rowlatt Satyagraha"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Gandhi took recourse to a hunger strike for the first time during the Ahmadabad Mill Strike for mediation between mill-owners and striking employees.",
+      "explanationEn": "Gandhi took recourse to a hunger strike for the first time during the Ahmadabad Mill Strike for mediation between mill-owners and striking employees."
+    },
+    {
+      "id": "bpsc-2023-sep-q134",
+      "qNo": 134,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "The Quit India Movement in 1942 witnessed significant contributions from leaders of Bihar. Which prominent Bihar leader was known as the ‘Bihar Kesari’ and actively participated in the Quit India Movement?",
+      "questionEn": "The Quit India Movement in 1942 witnessed significant contributions from leaders of Bihar. Which prominent Bihar leader was known as the ‘Bihar Kesari’ and actively participated in the Quit India Movement?",
+      "options": {
+        "A": "Dr. Rajendra Prasad",
+        "B": "Shri Krishna Singh",
+        "C": "Anugrah Narayan Sinha",
+        "D": "Ram Manohar Lohia"
+      },
+      "optionsEn": {
+        "A": "Dr. Rajendra Prasad",
+        "B": "Shri Krishna Singh",
+        "C": "Anugrah Narayan Sinha",
+        "D": "Ram Manohar Lohia"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Shri Krishna Singh, also known as Bihar Kesari, actively participated in the Quit India Movement (1942).",
+      "explanationEn": "Shri Krishna Singh, also known as Bihar Kesari, actively participated in the Quit India Movement (1942)."
+    },
+    {
+      "id": "bpsc-2023-sep-q135",
+      "qNo": 135,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In response to the mass agitation of the Champaran Movement, the British Government took which step to address the issue?",
+      "questionEn": "In response to the mass agitation of the Champaran Movement, the British Government took which step to address the issue?",
+      "options": {
+        "A": "Appointed Mahatma Gandhi as the Governor of Champaran",
+        "B": "Enforced strict curfew and imposed Martial Law in the region",
+        "C": "Instituted the Champaran Agrarian Committee",
+        "D": "Declared Champaran as an independent State 54"
+      },
+      "optionsEn": {
+        "A": "Appointed Mahatma Gandhi as the Governor of Champaran",
+        "B": "Enforced strict curfew and imposed Martial Law in the region",
+        "C": "Instituted the Champaran Agrarian Committee",
+        "D": "Declared Champaran as an independent State 54"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "During the Champaran movement, the British Govt. set up the Champaran Agrarian Committee to look into the grievances of the peasants.",
+      "explanationEn": "During the Champaran movement, the British Govt. set up the Champaran Agrarian Committee to look into the grievances of the peasants."
+    },
+    {
+      "id": "bpsc-2023-sep-q136",
+      "qNo": 136,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Match List–I with List–II : List—I List—II a. Servants of 1. Debendranath India Society Tagore b. Tattwabodhini 2. Gopal Krishna Sabha Gokhale c. Atmiya Sabha 3. Ram Mohan Roy 4. Keshab Chandra Sen Select the correct answer using the codes given below.",
+      "questionEn": "Match List–I with List–II : List—I List—II a. Servants of 1. Debendranath India Society Tagore b. Tattwabodhini 2. Gopal Krishna Sabha Gokhale c. Atmiya Sabha 3. Ram Mohan Roy 4. Keshab Chandra Sen Select the correct answer using the codes given below.",
+      "options": {
+        "A": "a b c 2 1 3",
+        "B": "a b c 2 4 3",
+        "C": "a b c 1 2 3",
+        "D": "a b c 1 4 3"
+      },
+      "optionsEn": {
+        "A": "a b c 2 1 3",
+        "B": "a b c 2 4 3",
+        "C": "a b c 1 2 3",
+        "D": "a b c 1 4 3"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "The correct match is a-2, b-1, c-3.",
+      "explanationEn": "The correct match is a-2, b-1, c-3."
+    },
+    {
+      "id": "bpsc-2023-sep-q137",
+      "qNo": 137,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Ambabai, a woman freedom fighter, belonged to which of the following States of India?",
+      "questionEn": "Ambabai, a woman freedom fighter, belonged to which of the following States of India?",
+      "options": {
+        "A": "Kerala",
+        "B": "Andhra Pradesh",
+        "C": "Karnataka",
+        "D": "Madhya Pradesh"
+      },
+      "optionsEn": {
+        "A": "Kerala",
+        "B": "Andhra Pradesh",
+        "C": "Karnataka",
+        "D": "Madhya Pradesh"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Ambabai, the woman freedom fighter belonged to Karnataka.",
+      "explanationEn": "Ambabai, the woman freedom fighter belonged to Karnataka."
+    },
+    {
+      "id": "bpsc-2023-sep-q138",
+      "qNo": 138,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Who among the following was not the member of the Cabinet Mission?",
+      "questionEn": "Who among the following was not the member of the Cabinet Mission?",
+      "options": {
+        "A": "P. Lawrence",
+        "B": "A. V. Alexander",
+        "C": "J. Andrew",
+        "D": "None of them"
+      },
+      "optionsEn": {
+        "A": "P. Lawrence",
+        "B": "A. V. Alexander",
+        "C": "J. Andrew",
+        "D": "None of them"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "J. Andrew was not a member of the Cabinet Mission.",
+      "explanationEn": "J. Andrew was not a member of the Cabinet Mission."
+    },
+    {
+      "id": "bpsc-2023-sep-q139",
+      "qNo": 139,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "“The Indian National Congress was founded on the basis of safety valve theory, to protect the British Government from threats.” Which leader said that?",
+      "questionEn": "“The Indian National Congress was founded on the basis of safety valve theory, to protect the British Government from threats.” Which leader said that?",
+      "options": {
+        "A": "C. Rajagopalachari",
+        "B": "Lala Lajpat Rai",
+        "C": "Bipin Chandra Pal",
+        "D": "None of them"
+      },
+      "optionsEn": {
+        "A": "C. Rajagopalachari",
+        "B": "Lala Lajpat Rai",
+        "C": "Bipin Chandra Pal",
+        "D": "None of them"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "This was originally said by A.O hume, But it was reiterated by Lala Lajpat Rai.",
+      "explanationEn": "This was originally said by A.O hume, But it was reiterated by Lala Lajpat Rai."
+    },
+    {
+      "id": "bpsc-2023-sep-q140",
+      "qNo": 140,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In which of the following Indian National Congress Sessions, the resolutions related to the Fundamental Rights were passed for the first time?",
+      "questionEn": "In which of the following Indian National Congress Sessions, the resolutions related to the Fundamental Rights were passed for the first time?",
+      "options": {
+        "A": "Surat Session—1907",
+        "B": "Gaya Session—1922",
+        "C": "Karachi Session—1931",
+        "D": "None of the above 56"
+      },
+      "optionsEn": {
+        "A": "Surat Session—1907",
+        "B": "Gaya Session—1922",
+        "C": "Karachi Session—1931",
+        "D": "None of the above 56"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "The resolution on Fundamental Rights was passed for the first time at the Karachi session (1931) of the Indian National Congress.",
+      "explanationEn": "The resolution on Fundamental Rights was passed for the first time at the Karachi session (1931) of the Indian National Congress."
+    },
+    {
+      "id": "bpsc-2023-sep-q141",
+      "qNo": 141,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In a certain code language, ‘GAME’ is written as ‘ $ ¸ * % ’ and ‘BEAD’ is written as ‘# % ¸ ´ ’. How will the word ‘MADE’ be written in that code language?",
+      "questionEn": "In a certain code language, ‘GAME’ is written as ‘ $ ¸ * % ’ and ‘BEAD’ is written as ‘# % ¸ ´ ’. How will the word ‘MADE’ be written in that code language?",
+      "options": {
+        "A": "$ ¸ ´ %",
+        "B": "* ¸ $ %",
+        "C": "* ¸ ´ %",
+        "D": "# ¸ ´ %"
+      },
+      "optionsEn": {
+        "A": "$ ¸ ´ %",
+        "B": "* ¸ $ %",
+        "C": "* ¸ ´ %",
+        "D": "# ¸ ´ %"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option C."
+    },
+    {
+      "id": "bpsc-2023-sep-q142",
+      "qNo": 142,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Q travels towards East. M travels towards North. S and T travel in opposite directions. T travels towards right of Q . Which of the following is definitely true?",
+      "questionEn": "Q travels towards East. M travels towards North. S and T travel in opposite directions. T travels towards right of Q . Which of the following is definitely true?",
+      "options": {
+        "A": "M and S travel in the opposite directions",
+        "B": "S travels towards West",
+        "C": "T travels towards North",
+        "D": "M and S travel in the same direction"
+      },
+      "optionsEn": {
+        "A": "M and S travel in the opposite directions",
+        "B": "S travels towards West",
+        "C": "T travels towards North",
+        "D": "M and S travel in the same direction"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option D."
+    },
+    {
+      "id": "bpsc-2023-sep-q143",
+      "qNo": 143,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "A man ‘Ramesh’, who owns a plot of land of 100 square yards, increases his plot of land by acquiring 10% more from his neighbour ‘Suresh’, who also owns 100 square yards land. After 2 years, he sells back 10% of the total plot to the neighbour. Which of the following is correct?",
+      "questionEn": "A man ‘Ramesh’, who owns a plot of land of 100 square yards, increases his plot of land by acquiring 10% more from his neighbour ‘Suresh’, who also owns 100 square yards land. After 2 years, he sells back 10% of the total plot to the neighbour. Which of the following is correct?",
+      "options": {
+        "A": "Ramesh’s land is more than Suresh",
+        "B": "Suresh’s land is more than Ramesh",
+        "C": "Both are equal",
+        "D": "None of the above"
+      },
+      "optionsEn": {
+        "A": "Ramesh’s land is more than Suresh",
+        "B": "Suresh’s land is more than Ramesh",
+        "C": "Both are equal",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option B."
+    },
+    {
+      "id": "bpsc-2023-sep-q144",
+      "qNo": 144,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Find the odd pair among the following options.",
+      "questionEn": "Find the odd pair among the following options.",
+      "options": {
+        "A": "Millinery : Hats",
+        "B": "Brewery : Alcohol",
+        "C": "Stationery : Paper",
+        "D": "Snobbery : Shoes"
+      },
+      "optionsEn": {
+        "A": "Millinery : Hats",
+        "B": "Brewery : Alcohol",
+        "C": "Stationery : Paper",
+        "D": "Snobbery : Shoes"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Snoberry is a fruit. Snoberry means Pride.",
+      "explanationEn": "Snoberry is a fruit. Snoberry means Pride."
+    },
+    {
+      "id": "bpsc-2023-sep-q145",
+      "qNo": 145,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "What should come in place of question mark (?) in the following number series? 132 156 ? 210 240 272",
+      "questionEn": "What should come in place of question mark (?) in the following number series? 132 156 ? 210 240 272",
+      "options": {
+        "A": "196",
+        "B": "182",
+        "C": "199",
+        "D": "204 58"
+      },
+      "optionsEn": {
+        "A": "196",
+        "B": "182",
+        "C": "199",
+        "D": "204 58"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option B.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option B."
+    },
+    {
+      "id": "bpsc-2023-sep-q146",
+      "qNo": 146,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Select the missing number from the given alternatives : 44 49 37 52 ? 41 58 35 53",
+      "questionEn": "Select the missing number from the given alternatives : 44 49 37 52 ? 41 58 35 53",
+      "options": {
+        "A": "56",
+        "B": "77",
+        "C": "66",
+        "D": "63"
+      },
+      "optionsEn": {
+        "A": "56",
+        "B": "77",
+        "C": "66",
+        "D": "63"
+      },
+      "correctAnswer": "B",
+      "hindiExplanation": "Correct Answer is 77 since middle column is 7 times the difference between left & right column.",
+      "explanationEn": "Correct Answer is 77 since middle column is 7 times the difference between left & right column."
+    },
+    {
+      "id": "bpsc-2023-sep-q147",
+      "qNo": 147,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Read the given statement and conclusions carefully. Decide which of the given conclusions logically follow(s) from the statement. Statement : In a one-day cricket match, the total runs made by a team were 200, of which 160 runs were made by spinners. Conclusions : 1. 80% of the team consisted of spinners. 2. The opening batsmen were spinners. Select the correct answer.",
+      "questionEn": "Read the given statement and conclusions carefully. Decide which of the given conclusions logically follow(s) from the statement. Statement : In a one-day cricket match, the total runs made by a team were 200, of which 160 runs were made by spinners. Conclusions : 1. 80% of the team consisted of spinners. 2. The opening batsmen were spinners. Select the correct answer.",
+      "options": {
+        "A": "Only 1 follows the statement",
+        "B": "Only 2 follows the statement",
+        "C": "Both 1 and 2 follow the statement",
+        "D": "Neither 1 nor 2 follows the statement"
+      },
+      "optionsEn": {
+        "A": "Only 1 follows the statement",
+        "B": "Only 2 follows the statement",
+        "C": "Both 1 and 2 follow the statement",
+        "D": "Neither 1 nor 2 follows the statement"
+      },
+      "correctAnswer": "D",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option D.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option D."
+    },
+    {
+      "id": "bpsc-2023-sep-q148",
+      "qNo": 148,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "In a code language, if GREAT is written as 718222620 and MONK is written as 13121411, then how will VIGOROUS be written in the same language?",
+      "questionEn": "In a code language, if GREAT is written as 718222620 and MONK is written as 13121411, then how will VIGOROUS be written in the same language?",
+      "options": {
+        "A": "22187121812619",
+        "B": "21177121811619",
+        "C": "22187131813620",
+        "D": "21187111711620"
+      },
+      "optionsEn": {
+        "A": "22187121812619",
+        "B": "21177121811619",
+        "C": "22187131813620",
+        "D": "21187111711620"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "As per code language used in the question VIGOROUS will be written as 22187121812619 since alphabets are numbered serially either in forward sequence or in reverse sequence. Alternatively, one can quickly solve it by the process of elimination. Since “O” comes twice in VIGOROUS and its value is 12 from the code for MONK, so the answer is “A” since only in this option 12 comes twice.",
+      "explanationEn": "As per code language used in the question VIGOROUS will be written as 22187121812619 since alphabets are numbered serially either in forward sequence or in reverse sequence. Alternatively, one can quickly solve it by the process of elimination. Since “O” comes twice in VIGOROUS and its value is 12 from the code for MONK, so the answer is “A” since only in this option 12 comes twice."
+    },
+    {
+      "id": "bpsc-2023-sep-q149",
+      "qNo": 149,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Find the odd one in the following groups : Q,W,Z,B B,H,K,M W,C,G,J M,S,V,X",
+      "questionEn": "Find the odd one in the following groups : Q,W,Z,B B,H,K,M W,C,G,J M,S,V,X",
+      "options": {
+        "A": "Q,W,Z,B",
+        "B": "M,S,V,X",
+        "C": "W,C,G,J",
+        "D": "B,H,K,M"
+      },
+      "optionsEn": {
+        "A": "Q,W,Z,B",
+        "B": "M,S,V,X",
+        "C": "W,C,G,J",
+        "D": "B,H,K,M"
+      },
+      "correctAnswer": "C",
+      "hindiExplanation": "Official BPSC Final Answer Key (30 Sep 2023): Option C.",
+      "explanationEn": "Official BPSC Final Answer Key (30 Sep 2023): Option C."
+    },
+    {
+      "id": "bpsc-2023-sep-q150",
+      "qNo": 150,
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "question": "Four branches of a company are located at M , N , O and P . M is in the North of N at a distance of 4 km; P is in the South of O at a distance of 2 km; N is in the Southeast of O by 1 km. What is the distance between M and P in km?",
+      "questionEn": "Four branches of a company are located at M , N , O and P . M is in the North of N at a distance of 4 km; P is in the South of O at a distance of 2 km; N is in the Southeast of O by 1 km. What is the distance between M and P in km?",
+      "options": {
+        "A": "5·34",
+        "B": "6·74",
+        "C": "28·5",
+        "D": "None of the above 60 SPACE FOR ROUGH WORK / aμ\\$ H$m`© Ho$ {bE ÒWmZ 62"
+      },
+      "optionsEn": {
+        "A": "5·34",
+        "B": "6·74",
+        "C": "28·5",
+        "D": "None of the above 60 SPACE FOR ROUGH WORK / aμ\\$ H$m`© Ho$ {bE ÒWmZ 62"
+      },
+      "correctAnswer": "A",
+      "hindiExplanation": "If 1/sqrt(2) is x, then N is x km East and x km south of O while P is 2km south of O. So, P is x km west & 2-x km south of N. Since N is 4 km south of M, so P is x km west & 4+2-x km south of M. So, the distance between P & M is hypotenuse of right-angle triangle with sides x and 6-x. So the correct answer is “A”. Even intuitively, this has to be less than x+(6-x) as sum of two sides of a triangle is always larger than the third side.",
+      "explanationEn": "If 1/sqrt(2) is x, then N is x km East and x km south of O while P is 2km south of O. So, P is x km west & 2-x km south of N. Since N is 4 km south of M, so P is x km west & 4+2-x km south of M. So, the distance between P & M is hypotenuse of right-angle triangle with sides x and 6-x. So the correct answer is “A”. Even intuitively, this has to be less than x+(6-x) as sum of two sides of a triangle is always larger than the third side."
+    }
+  ]
+}

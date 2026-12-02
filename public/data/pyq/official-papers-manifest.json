@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-12-02T11:03:50.860Z",
+  "papers": [
+    {
+      "id": "bpsc-2025-jan-reexam-official",
+      "exam": "bpsc",
+      "year": 2025,
+      "shift": "04 Jan 2025 Re-Exam Sitting (Series A)",
+      "title": "BPSC Prelims 2025 (04 Jan 2025 — Re-Exam) — Official GS Paper",
+      "officialCount": 150,
+      "questionCount": 132,
+      "path": "data/pyq/bpsc-2025-jan-reexam.json",
+      "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/GENERAL-STUDIES-04-01-25.pdf",
+      "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-01-17-03.pdf"
+    },
+    {
+      "id": "bpsc-2025-sep-official",
+      "exam": "bpsc",
+      "year": 2025,
+      "shift": "13 Sep 2025 Sitting (Set E)",
+      "title": "BPSC Prelims 2025 (13 Sep 2025) — Official GS Paper",
+      "officialCount": 150,
+      "questionCount": 112,
+      "path": "data/pyq/bpsc-2025-sep.json",
+      "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/General-Studies-4.pdf",
+      "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/31-10-25-3-Final-Answer-Key-71st-CCE-Pre_BPSC-20251031-bmkwic.pdf"
+    },
+    {
+      "id": "bpsc-2024-dec-official",
+      "exam": "bpsc",
+      "year": 2024,
+      "shift": "13 Dec 2024 Main Sitting (Series A)",
+      "title": "BPSC Prelims 2024 (13 Dec 2024 — Main) — Official GS Paper",
+      "officialCount": 150,
+      "questionCount": 136,
+      "path": "data/pyq/bpsc-2024-dec.json",
+      "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/GENERAL-STUDIES-13-12-24.pdf",
+      "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-01-17-02.pdf"
+    },
+    {
+      "id": "bpsc-2023-sep-official",
+      "exam": "bpsc",
+      "year": 2023,
+      "shift": "30 Sep 2023 Sitting (Series A)",
+      "title": "BPSC Prelims 2023 (30 Sep 2023) — Official GS Paper",
+      "officialCount": 150,
+      "questionCount": 146,
+      "path": "data/pyq/bpsc-2023-sep.json",
+      "sourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/QuestionBooklets/NB-2023-09-30-01-1-1.pdf",
+      "answerKeyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Archive/2023/NB-2023-10-28-03.pdf"
+    }
+  ]
+}

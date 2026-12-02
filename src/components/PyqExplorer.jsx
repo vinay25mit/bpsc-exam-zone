@@ -1,9 +1,10 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   BookOpen,
   Calendar,
   CheckCircle2,
+  ExternalLink,
   Filter,
   Languages,
   Layers,
@@ -49,14 +50,24 @@ export default function PyqExplorer({ manifest, initialExam = 'all', onBack, onS
   const [selectedExam, setSelectedExam] = useState(initialExam || 'all');
   const [selectedYear, setSelectedYear] = useState('all');
   const [selectedSubject, setSelectedSubject] = useState('all');
-  const [viewMode, setViewMode] = useState('questions'); // 'questions' | 'papers' | 'subject'
+  const [viewMode, setViewMode] = useState('papers'); // 'papers' | 'questions' | 'subject'
   const [searchQuery, setSearchQuery] = useState('');
   const [lang, setLang] = useState('en'); // 'hi' | 'en'
   const [customPyqs, setCustomPyqs] = useState(loadCustomPyqQuestions);
+  const [bundledPapers, setBundledPapers] = useState([]);
   const [officialPapers, setOfficialPapers] = useState(loadImportedOfficialPapers);
   const [importNotice, setImportNotice] = useState('');
   const [launchingId, setLaunchingId] = useState('');
   const fileRef = useRef(null);
+
+  useEffect(() => {
+    fetch('/data/pyq/official-papers-manifest.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (Array.isArray(data?.papers)) setBundledPapers(data.papers);
+      })
+      .catch(() => {});
+  }, []);
 
   const selectedExamMeta = useMemo(
     () => PYQ_EXAMS.find((e) => e.id === selectedExam) || PYQ_EXAMS[0],
@@ -88,10 +99,11 @@ export default function PyqExplorer({ manifest, initialExam = 'all', onBack, onS
     });
   }, [allVerifiedPyqs, selectedExam, selectedYear, selectedSubject, searchQuery]);
 
-  // Filter ONLY real imported official shift papers (zero fake/assumed 30-Q papers)
+  // Filter ONLY real bundled official papers + imported official shift papers (zero fake/assumed papers)
   const filteredOfficialPapers = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    return officialPapers.filter((p) => {
+    const combined = [...bundledPapers, ...officialPapers];
+    return combined.filter((p) => {
       if (selectedExam !== 'all' && p.exam !== selectedExam) return false;
       if (selectedYear !== 'all' && Number(p.year) !== Number(selectedYear)) return false;
       if (q) {
@@ -100,7 +112,34 @@ export default function PyqExplorer({ manifest, initialExam = 'all', onBack, onS
       }
       return true;
     });
-  }, [officialPapers, selectedExam, selectedYear, searchQuery]);
+  }, [bundledPapers, officialPapers, selectedExam, selectedYear, searchQuery]);
+
+  const launchOfficialPaper = async (paper) => {
+    setLaunchingId(paper.id);
+    try {
+      let fullPaper = paper;
+      if (!Array.isArray(paper.questions) && paper.path) {
+        const res = await fetch(`/${String(paper.path).replace(/^\/+/, '')}`);
+        if (!res.ok) throw new Error(`Could not load official paper (HTTP ${res.status})`);
+        fullPaper = await res.json();
+      }
+      const questions = (fullPaper.questions || []).map((q, i) => ({
+        ...q,
+        _uid: q.id || `${paper.id}-q${i + 1}`,
+        correctAnswer: String(q.correctAnswer || q.correctOption || q.answer || '').trim().toUpperCase(),
+      }));
+      onStartCustomDataset?.({
+        id: paper.id,
+        title: paper.title,
+        meta: { id: paper.id, title: paper.title, questionCount: questions.length },
+        questions,
+      });
+    } catch (err) {
+      setImportNotice(err?.message || 'Could not load official paper.');
+    } finally {
+      setLaunchingId('');
+    }
+  };
 
   // Subject-wise curated practice sets from existing verified sets (no question count displayed per subject)
   const subjectCards = useMemo(() => {
@@ -453,20 +492,31 @@ export default function PyqExplorer({ manifest, initialExam = 'all', onBack, onS
                   </div>
                   <strong style={{ fontSize: '0.94rem' }}>{paper.title}</strong>
                   <div className="ez-sub-meta">
-                    <span><BookOpen size={12} /> {paper.questionCount} Original Qs</span>
-                    <span>हिन्दी / EN</span>
+                    <span><BookOpen size={12} /> {paper.questionCount}{paper.officialCount ? ` / ${paper.officialCount}` : ''} Original Qs</span>
+                    <span>Official Final Key</span>
                   </div>
+                  {(paper.sourceUrl || paper.answerKeyUrl) && (
+                    <div style={{ display: 'flex', gap: 10, fontSize: '0.75rem', flexWrap: 'wrap' }}>
+                      {paper.sourceUrl && (
+                        <a href={paper.sourceUrl} target="_blank" rel="noreferrer" style={{ color: 'var(--emerald)', display: 'inline-flex', alignItems: 'center', gap: 3 }}>
+                          Booklet PDF <ExternalLink size={11} />
+                        </a>
+                      )}
+                      {paper.answerKeyUrl && (
+                        <a href={paper.answerKeyUrl} target="_blank" rel="noreferrer" style={{ color: 'var(--emerald)', display: 'inline-flex', alignItems: 'center', gap: 3 }}>
+                          Official Key PDF <ExternalLink size={11} />
+                        </a>
+                      )}
+                    </div>
+                  )}
                   <button
                     type="button"
                     className="ez-btn ez-btn-primary ez-btn-sm"
-                    onClick={() => onStartCustomDataset?.({
-                      id: paper.id,
-                      title: paper.title,
-                      meta: { id: paper.id, title: paper.title, questionCount: paper.questionCount },
-                      questions: paper.questions.map((q, i) => ({ ...q, _uid: q.id || `${paper.id}-q${i + 1}` })),
-                    })}
+                    disabled={launchingId === paper.id}
+                    onClick={() => launchOfficialPaper(paper)}
                   >
-                    <Play size={13} /> Start Official Paper
+                    {launchingId === paper.id ? <Loader2 size={13} className="ez-spin" /> : <Play size={13} />}
+                    {launchingId === paper.id ? 'Loading Official Paper…' : 'Start Official Paper'}
                   </button>
                 </div>
               ))}
