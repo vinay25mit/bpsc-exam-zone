@@ -28,7 +28,7 @@ import { getCachedEnglishQuestion, translateQuestionToEnglish } from '../utils/t
 import { DIFFICULTY_LEVELS, getAnswerGreeting, inferQuestionDifficulty } from '../data/gameContent';
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'];
-const SLICE_OPTIONS = [10, 20, 25, 50];
+const SLICE_OPTIONS = [10, 20, 25, 50, 100];
 
 function formatDuration(sec) {
   const s = Math.max(0, Math.floor(sec));
@@ -65,7 +65,7 @@ export default function MockTestEngine({
   const [enTranslations, setEnTranslations] = useState({});
   const [translatingIdx, setTranslatingIdx] = useState(false);
   const [negativeMarking, setNegativeMarking] = useState(true);
-  const [sliceCount, setSliceCount] = useState(() => (totalAvailable > 50 ? 25 : totalAvailable));
+  const [sliceCount, setSliceCount] = useState('all');
   const [difficultyFilter, setDifficultyFilter] = useState('all'); // 'all' | 'easy' | 'medium' | 'hard'
   const [autoAdvance, setAutoAdvance] = useState(true);
   const [shuffleOn, setShuffleOn] = useState(Boolean(dataset?.isDailyChallenge));
@@ -87,8 +87,7 @@ export default function MockTestEngine({
   const [reviewFilter, setReviewFilter] = useState('all');
 
   useEffect(() => {
-    const count = (dataset?.questions || []).length;
-    setSliceCount(count > 50 ? 25 : count);
+    setSliceCount('all');
     setShuffleOn(Boolean(dataset?.isDailyChallenge));
     setAnswers({});
     setVisited({ 0: true });
