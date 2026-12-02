@@ -48,7 +48,14 @@ export default function MockTestEngine({
   onDiscussQuestion,
   autoStartMode = null,
 }) {
-  const allQuestions = dataset?.questions || [];
+  const allQuestions = useMemo(
+    () =>
+      (dataset?.questions || []).map((q) => ({
+        ...q,
+        correctAnswer: String(q?.correctAnswer || q?.correctOption || q?.answer || '').trim().toUpperCase(),
+      })),
+    [dataset],
+  );
   const totalAvailable = allQuestions.length;
 
   // 'setup' | 'active' | 'result'
