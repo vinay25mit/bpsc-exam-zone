@@ -206,7 +206,7 @@ export default function App() {
   useEffect(() => {
     let nextTitle = `${SITE_CONFIG.name} — Free Chapter-Wise Hindi/English Mock Tests & Live Chat`;
     let nextDesc = 'Prepare for 71st/72nd BPSC, Bihar Daroga (SI), BSSC, SSC CGL/CHSL & Railway exams with official-pattern bilingual Hindi/English CBT mock tests across all 12 subjects.';
-    if ((route.view === 'test' || route.view === 'daily') && activeDataset) {
+    if ((route.view === 'test' || route.view === 'daily' || route.view === 'pyq-test') && activeDataset) {
       nextTitle = `${activeDataset.title} | ${SITE_CONFIG.name}`;
       nextDesc = `Attempt ${activeDataset.title} free online CBT mock test in Hindi & English with detailed explanations and instant accuracy scorecard.`;
     } else if (route.view === 'live') {
@@ -256,9 +256,10 @@ export default function App() {
   const startCustomPyqDataset = (ds) => {
     if (!ds) return;
     trackToolOpen(ds.id || 'pyq-custom', ds.title || 'PYQ Practice');
-    setActiveDataset(ds);
+    setActiveDataset({ ...ds, isCustomPyq: true });
+    setLoadingSet(false);
     setLoadError('');
-    setRoute({ view: 'daily', id: ds.id || 'pyq-custom' });
+    setRoute({ view: 'pyq-test', id: ds.id || 'pyq-custom' });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -436,7 +437,7 @@ export default function App() {
           />
         ) : route.view === 'page' && route.id !== 'analytics' ? (
           <LegalPage page={route.id} onBack={openHome} />
-        ) : route.view === 'test' || route.view === 'daily' ? (
+        ) : route.view === 'test' || route.view === 'daily' || route.view === 'pyq-test' ? (
           loadingSet ? (
             <div className="ez-card ez-loading-box">
               <Loader2 size={28} className="ez-spin" />
@@ -451,7 +452,7 @@ export default function App() {
             <MockTestEngine
               dataset={activeDataset}
               previousRecord={progress.completedSets?.[activeDataset?.meta?.id || activeDataset?.id] || null}
-              onBack={openHome}
+              onBack={route.view === 'pyq-test' ? () => openPyqExplorer(pyqInitialExam) : openHome}
               onComplete={(stats) => setProgress(recordTestCompletion(stats))}
               onNewRandomChallenge={() => launchDailyChallenge(false)}
               onDiscussQuestion={handleDiscussQuestion}
