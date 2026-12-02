@@ -139,18 +139,10 @@ export default function App() {
 
   const syllabus = useMemo(() => (manifest ? buildOrganizedSyllabus(manifest) : null), [manifest]);
 
-  // Expand all chapters of the active section by default
+  // Keep all chapter dropdowns collapsed by default; user clicks a chapter dropdown to reveal its tests
   useEffect(() => {
     if (!syllabus) return;
-    const sec = syllabus.sections.find((s) => s.id === selectedSectionId) || syllabus.sections[0];
-    if (!sec) return;
-    setExpandedChapters((prev) => {
-      const next = { ...prev };
-      sec.chapters.forEach((ch) => {
-        if (next[ch.id] === undefined) next[ch.id] = true;
-      });
-      return next;
-    });
+    setExpandedChapters({});
   }, [syllabus, selectedSectionId]);
 
   // Load dataset when route points to #test/<id> or #daily
@@ -625,7 +617,7 @@ export default function App() {
                           const visibleTests = filterTestsByStatus(chapter.tests);
                           const chDone = chapter.tests.filter((t) => progress.completedSets?.[t.id]).length;
                           const chPct = chapter.tests.length > 0 ? Math.round((chDone / chapter.tests.length) * 100) : 0;
-                          const isExpanded = expandedChapters[chapter.id] !== false;
+                          const isExpanded = Boolean(expandedChapters[chapter.id]);
 
                           return (
                             <div key={chapter.id} className="ez-card ez-chapter-card">

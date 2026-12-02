@@ -46,8 +46,8 @@ import {
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D'];
 const Q_COUNT_OPTIONS = [5, 10, 15, 20];
-const QUESTION_TIME_SEC = 60; // Fixed 1-minute (60s) timer per question for every player
-const LEADERBOARD_PAUSE_SEC = 7;
+const QUESTION_TIME_SEC = 15; // Fixed 15-second timer per question for every player
+const LEADERBOARD_PAUSE_SEC = 5;
 const BASE_CORRECT_PTS = 10;
 const MAX_SPEED_BONUS = 10;
 const FIRST_ANSWER_BONUS = 5;
@@ -803,7 +803,7 @@ export default function LiveGroupBattle({
     if (skipped) {
       setGreetingBanner({ type: 'skip', text: getAnswerGreeting({ type: 'skip', lang: questionLang, seed: currentIdx }) });
     } else if (choice === q.correctAnswer) {
-      const fast = responseMs < 15000;
+      const fast = responseMs < 5000;
       setGreetingBanner({
         type: 'correct',
         text: `${getAnswerGreeting({ type: 'correct', fast, lang: questionLang, seed: currentIdx })} (Speed Bonus Locked ⚡)`,
@@ -875,7 +875,7 @@ export default function LiveGroupBattle({
           <button type="button" className="ez-btn ez-btn-outline" onClick={onBack}>
             <ArrowLeft size={15} /> Back to Home
           </button>
-          <span className="ez-aqi-pill good"><ShieldCheck size={13} /> Host-Only Start · 1-Min/Q · Speed Bonus · Local History</span>
+          <span className="ez-aqi-pill good"><ShieldCheck size={13} /> Host-Only Start · 15s/Q · Speed Bonus · Live Leaderboard</span>
         </div>
 
         <div className="ez-mp-entry-grid">
@@ -884,7 +884,7 @@ export default function LiveGroupBattle({
             <span className="ez-aqi-pill info"><Users size={13} /> Live Multiplayer Arena</span>
             <h1 style={{ margin: '10px 0 6px', fontSize: '1.5rem' }}>Host or Join a Live Group Quiz</h1>
             <p className="ez-muted-copy" style={{ marginBottom: 14 }}>
-              <strong>Rules:</strong> Only the <strong>Host</strong> can start · Fixed <strong>1 minute (60s)</strong> per question · <strong>+10 Base + up to +10 Speed + +5 First-Answer Bonus</strong> · <strong>Skip = 0 pts</strong> · <strong>Wrong = −3 pts</strong> · Live Leaderboard after every question!
+              <strong>Rules:</strong> Only the <strong>Host</strong> can start · Fixed <strong>15 seconds</strong> per question · <strong>+10 Base + up to +10 Speed + +5 First-Answer Bonus</strong> · <strong>Skip = 0 pts</strong> · <strong>Wrong = −3 pts</strong> · Live Leaderboard always visible!
             </p>
 
             <div className="ez-mp-tabs">
@@ -929,7 +929,7 @@ export default function LiveGroupBattle({
                   <label className="ez-field">
                     <span>Questions</span>
                     <select value={questionCount} onChange={(e) => setQuestionCount(Number(e.target.value))}>
-                      {Q_COUNT_OPTIONS.map((n) => <option key={n} value={n}>{n} Questions ({n} mins)</option>)}
+                      {Q_COUNT_OPTIONS.map((n) => <option key={n} value={n}>{n} Questions (15s each)</option>)}
                     </select>
                   </label>
                   <label className="ez-field">
@@ -1033,7 +1033,7 @@ export default function LiveGroupBattle({
               <span className="ez-aqi-pill info">{isHost ? '👑 You are the Host' : '🎯 Participant Lobby'}</span>
               <h2 style={{ margin: '8px 0 4px' }}>{roomMeta?.topicLabel || 'Live Group Quiz'}</h2>
               <p className="ez-muted-copy" style={{ margin: 0 }}>
-                {roomMeta?.questionCount || questionCount} Questions · Fixed <strong>60s / question</strong> · Speed Bonus (+5 First!) · Skip = 0 · Wrong = −3
+                {roomMeta?.questionCount || questionCount} Questions · Fixed <strong>15s / question</strong> · Speed Bonus (+5 First!) · Skip = 0 · Wrong = −3
               </p>
             </div>
             <div className="ez-room-code-box">
@@ -1095,7 +1095,7 @@ export default function LiveGroupBattle({
     return (
       <div className="ez-mp-wrap" style={{ textAlign: 'center', padding: '60px 16px' }}>
         <div className="ez-card ez-animate-pop" style={{ maxWidth: 420, margin: '0 auto', padding: 36 }}>
-          <span className="ez-aqi-pill warn">Get Ready! Fixed 60s / Question</span>
+          <span className="ez-aqi-pill warn">Get Ready! Fixed 15s / Question</span>
           <div style={{ fontSize: '4.5rem', fontWeight: 800, margin: '12px 0', color: 'var(--primary)' }}>{countdownVal}</div>
           <p className="ez-muted-copy">Fastest correct answer wins <strong>+5 First-Answer Bonus ⚡</strong>!</p>
         </div>
@@ -1197,6 +1197,37 @@ export default function LiveGroupBattle({
                 Show Leaderboard Now <ArrowRight size={14} />
               </button>
             )}
+          </div>
+        </div>
+
+        {/* Live Leaderboard Always Visible by Default During Battle */}
+        <div className="ez-card" style={{ padding: '14px 16px' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
+            <strong style={{ fontSize: '0.88rem', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+              <Trophy size={15} color="#b45309" /> Live Leaderboard ({leaderboard.length})
+            </strong>
+            <span className="ez-aqi-pill good">Live Sync</span>
+          </div>
+          <div className="ez-mp-lb-table">
+            {leaderboard.slice(0, 6).map((p, idx) => (
+              <div key={p.id} className={`ez-mp-lb-row${p.id === identity.id ? ' me' : ''}`} style={{ padding: '8px 10px' }}>
+                <div className="ez-mp-lb-left">
+                  <span className={`ez-rank-badge r${idx + 1}`}>
+                    {idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `#${idx + 1}`}
+                  </span>
+                  <span className="ez-avatar-dot" style={{ background: p.color, width: 22, height: 22, fontSize: '0.7rem' }}>
+                    {p.name[0]?.toUpperCase()}
+                  </span>
+                  <strong style={{ fontSize: '0.84rem' }}>{p.name}{p.id === identity.id ? ' (You)' : ''}</strong>
+                </div>
+                <div className="ez-mp-lb-right">
+                  {qAnswersMap[p.id]?.byQuestion?.[currentIdx] && (
+                    <span className="ez-aqi-pill info" style={{ fontSize: '0.7rem', padding: '2px 7px' }}>Answered</span>
+                  )}
+                  <strong className="ez-mp-score" style={{ fontSize: '0.9rem' }}>{p.score} pts</strong>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>
