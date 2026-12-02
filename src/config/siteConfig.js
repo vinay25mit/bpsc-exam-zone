@@ -21,7 +21,7 @@ export const SITE_CONFIG = {
   },
   analytics: {
     counterNamespace: 'bpsc-exam-zone-global-v1',
-    googleAnalyticsId: 'G-9DDEY4XX5B',
+    googleAnalyticsId: 'G-M5X5L9NL1B',
     goatCounterCode: '',
   },
   chat: {
