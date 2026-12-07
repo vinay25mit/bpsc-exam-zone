@@ -1,6 +1,19 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Compass, Crown, MapPin, Pause, Play, RotateCcw } from 'lucide-react';
 import {
+  Compass,
+  Crown,
+  Filter,
+  List,
+  MapPin,
+  Pause,
+  Play,
+  RotateCcw,
+  Search,
+  Sparkles,
+  X,
+} from 'lucide-react';
+import {
+  EMPIRE_META_BY_ID,
   EMPIRES_DATA,
   HISTORICAL_CITIES,
   HISTORICAL_RIVERS,
@@ -14,6 +27,14 @@ import {
   REGION_POLYGONS,
   SRI_LANKA_OUTLINE,
 } from '../../data/empireMapData';
+
+const ERA_FILTERS = [
+  { id: 'all', en: 'All Historical Eras (350 BCE–1857)', hi: 'सभी कालखंड (350 ई.पू.–1857)' },
+  { id: 'ancient', en: 'Ancient India (Nanda, Maurya, Gupta...)', hi: 'प्राचीन भारत (नंद, मौर्य, गुप्त)' },
+  { id: 'classical', en: 'Classical & Regional (Harsha, Pala, Chola...)', hi: 'पूर्व-मध्यकाल (हर्ष, पाल, चोल)' },
+  { id: 'medieval', en: 'Sultanate & Vijayanagara', hi: 'दिल्ली सल्तनत व विजयनगर' },
+  { id: 'modern', en: 'Sur (Sher Shah), Mughal, Maratha & Sikh', hi: 'सूर, मुगल, मराठा व सिख' },
+];
 
 function formatHistoricalYear(year, isHi) {
   if (year < 0) return isHi ? `${Math.abs(year)} ई.पू.` : `${Math.abs(year)} BCE`;
@@ -30,34 +51,56 @@ function getLatestStage(empire, year) {
 
 export default function EmpireMapExplorer({ lang = 'en' }) {
   const isHi = lang === 'hi';
-  const [year, setYear] = useState(-261); // Start right at Ashoka's Magadha-Maurya zenith!
+  const [year, setYear] = useState(-261);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
   const [selectedEmpireId, setSelectedEmpireId] = useState(null);
   const [hoveredEmpire, setHoveredEmpire] = useState(null);
 
+  // Search & Filters
+  const [search, setSearch] = useState('');
+  const [eraFilter, setEraFilter] = useState('all');
+  const [biharOnly, setBiharOnly] = useState(false);
+  const [inspectorTab, setInspectorTab] = useState('active'); // 'active' | 'directory'
+
   useEffect(() => {
     if (!playing) return undefined;
     const id = window.setInterval(() => {
       setYear((prev) => {
-        const step = Math.round(12 * speed);
-        const next = prev + step;
+        const next = prev + Math.round(12 * speed);
         return next > 1857 ? -345 : next;
       });
-    }, 320);
+    }, 300);
     return () => window.clearInterval(id);
   }, [playing, speed]);
 
-  // All empires flourishing at current year
-  const activeEmpires = useMemo(() => {
-    return EMPIRES_DATA.filter((emp) => year >= emp.from && year <= emp.to).map((emp) => {
-      const stage = getLatestStage(emp, year);
-      const currentRuler = emp.rulers.find((r) => year >= r.from && year <= r.to) || emp.rulers[emp.rulers.length - 1];
-      return { ...emp, activeStage: stage, currentRuler };
+  // Filter directory of all 17 empires cleanly
+  const matchingCatalogEmpires = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    return EMPIRES_DATA.filter((emp) => {
+      const meta = EMPIRE_META_BY_ID[emp.id] || {};
+      if (eraFilter !== 'all' && meta.era !== eraFilter) return false;
+      if (biharOnly && !meta.biharFocus) return false;
+      if (q) {
+        const hay = `${emp.name} ${emp.nameHi} ${emp.capital.name} ${emp.summary} ${emp.summaryHi} ${emp.rulers.map((r) => `${r.name} ${r.fact}`).join(' ')} ${emp.stages.map((s) => `${s.caption} ${s.captured}`).join(' ')}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
     });
-  }, [year]);
+  }, [search, eraFilter, biharOnly]);
 
-  // Choose inspector focus intelligently
+  const allowedIds = useMemo(() => new Set(matchingCatalogEmpires.map((e) => e.id)), [matchingCatalogEmpires]);
+
+  const activeEmpires = useMemo(() => {
+    return EMPIRES_DATA
+      .filter((emp) => year >= emp.from && year <= emp.to && allowedIds.has(emp.id))
+      .map((emp) => {
+        const stage = getLatestStage(emp, year);
+        const currentRuler = emp.rulers.find((r) => year >= r.from && year <= r.to) || emp.rulers[emp.rulers.length - 1];
+        return { ...emp, activeStage: stage, currentRuler };
+      });
+  }, [year, allowedIds]);
+
   const inspectedEmpire = useMemo(() => {
     if (selectedEmpireId) {
       const hit = activeEmpires.find((e) => e.id === selectedEmpireId);
@@ -68,96 +111,150 @@ export default function EmpireMapExplorer({ lang = 'en' }) {
 
   const coastPath = useMemo(() => polygonToPath(INDIA_COAST_OUTLINE), []);
   const slPath = useMemo(() => polygonToPath(SRI_LANKA_OUTLINE), []);
+  const tropicY = useMemo(() => projectLatLng(23.5, 78)[1], []);
+  const gridLats = useMemo(() => [10, 15, 20, 25, 30, 35].map((lat) => ({ lat, y: projectLatLng(lat, 78)[1] })), []);
+  const gridLngs = useMemo(() => [65, 70, 75, 80, 85, 90, 95].map((lng) => ({ lng, x: projectLatLng(20, lng)[0] })), []);
+
+  const jumpToEmpire = (emp) => {
+    setPlaying(false);
+    const meta = EMPIRE_META_BY_ID[emp.id];
+    setYear(meta?.peakYear ?? emp.from);
+    setSelectedEmpireId(emp.id);
+    setInspectorTab('active');
+  };
 
   return (
-    <div className="ezl-map-wrap">
-      {/* Timeline Control Deck */}
-      <section className="ezl-paper-hero">
-        <div className="ezl-hero-top">
+    <div className="ezl-section-stack">
+      {/* Control Header & Filter Toolbar */}
+      <section className="ez-card ezl-filter-hero">
+        <div className="ez-pyq-hero-head">
           <div>
-            <span className="ezl-eyebrow">
-              <Compass size={13} /> {isHi ? 'भारत का ऐतिहासिक मानचित्र · 400 ई.पू. – 1857 ई.' : 'Empires of India Timeline · 400 BCE – 1857 CE'}
+            <span className="ez-aqi-pill good">
+              <Compass size={13} /> {isHi ? 'ऐतिहासिक मानचित्र · 400 ई.पू. से 1857 ई.' : 'Interactive Cartography · 400 BCE – 1857 CE'}
             </span>
-            <h2>{isHi ? 'समयरेखा के साथ भारतीय साम्राज्यों का विस्तार' : 'Watch 17 Indian Empires Rise & Expand'}</h2>
-            <p className="ezl-subcopy">
+            <h1 className="ez-pyq-title">
+              {isHi ? 'भारत का ऐतिहासिक साम्राज्य मानचित्र' : 'Empires of India Timeline Map'}
+            </h1>
+            <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.86rem' }}>
               {isHi
-                ? 'प्ले दबाएँ या स्लाइडर खींचें — हर वर्ष सक्रिय साम्राज्य, राजधानी, शासक और विजित क्षेत्र देखें।'
-                : 'Press Play or scrub across 2,200+ years. Click any colored region to inspect the ruler of that era and what he conquered.'}
+                ? 'समयरेखा स्लाइडर चलाएँ, राजधानी व विजित क्षेत्र क्लिक करें या किसी भी साम्राज्य/शासक को खोजें।'
+                : 'Play the historical timeline, filter by era or Bihar heritage, and click any region to inspect rulers & conquests.'}
             </p>
           </div>
-          <div className="ezl-year-clock">
-            <span className="ezl-year-lbl">{isHi ? 'चयनित वर्ष' : 'Timeline Year'}</span>
-            <strong>{formatHistoricalYear(year, isHi)}</strong>
-            <div className="ezl-play-controls">
-              <button
-                type="button"
-                className="ez-btn ez-btn-emerald ez-btn-sm"
-                onClick={() => setPlaying((p) => !p)}
-              >
-                {playing ? <Pause size={14} /> : <Play size={14} />}
+
+          <div className="ezl-clock-box">
+            <span className="ez-muted-copy" style={{ fontSize: '0.72rem', fontWeight: 700, textTransform: 'uppercase' }}>
+              {isHi ? 'चयनित वर्ष' : 'Timeline Year'}
+            </span>
+            <strong className="ezl-clock-year">{formatHistoricalYear(year, isHi)}</strong>
+            <div style={{ display: 'flex', gap: 6 }}>
+              <button type="button" className="ez-btn ez-btn-emerald ez-btn-sm" onClick={() => setPlaying((p) => !p)}>
+                {playing ? <Pause size={13} /> : <Play size={13} />}
                 {playing ? (isHi ? 'रोकें' : 'Pause') : (isHi ? 'चलाएँ' : 'Play')}
               </button>
-              <button
-                type="button"
-                className="ez-btn ez-btn-outline ez-btn-sm"
-                onClick={() => setSpeed((s) => (s === 1 ? 2 : s === 2 ? 4 : 1))}
-                title="Playback Speed"
-              >
+              <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => setSpeed((s) => (s === 1 ? 2 : s === 2 ? 4 : 1))}>
                 {speed}x
               </button>
               <button
                 type="button"
-                className="ez-btn ez-btn-outline ez-btn-sm"
+                className="ez-icon-btn"
+                style={{ width: 32, height: 32 }}
                 onClick={() => { setPlaying(false); setYear(-345); setSelectedEmpireId(null); }}
-                aria-label="Reset timeline"
+                aria-label="Reset Year"
               >
-                <RotateCcw size={14} />
+                <RotateCcw size={13} />
               </button>
             </div>
           </div>
         </div>
 
-        {/* Scrubber Slider */}
-        <div className="ezl-scrubber-box">
+        {/* Search & Filter Row */}
+        <div className="ezl-facet-filters" style={{ gridTemplateColumns: '1.5fr 1.2fr auto' }}>
+          <div className="ez-search-box">
+            <Search size={15} />
+            <input
+              value={search}
+              onChange={(e) => {
+                setSearch(e.target.value);
+                if (e.target.value.trim()) setInspectorTab('directory');
+              }}
+              placeholder={isHi ? 'साम्राज्य, शासक, राजधानी (जैसे सासाराम, पाटलिपुत्र, चोल) खोजें…' : 'Search empire, king, capital, or war (e.g. Sasaram, Pataliputra, Akbar)…'}
+            />
+            {search && (
+              <button type="button" className="ez-icon-btn" style={{ width: 26, height: 26 }} onClick={() => setSearch('')} aria-label="Clear">
+                <X size={13} />
+              </button>
+            )}
+          </div>
+
+          <select
+            className="ez-pyq-select"
+            value={eraFilter}
+            onChange={(e) => {
+              setEraFilter(e.target.value);
+              const first = EMPIRES_DATA.find((emp) => e.target.value === 'all' || EMPIRE_META_BY_ID[emp.id]?.era === e.target.value);
+              if (first && (year < first.from || year > first.to)) {
+                setYear(EMPIRE_META_BY_ID[first.id]?.peakYear ?? first.from);
+              }
+            }}
+            aria-label="Filter Empires by Era"
+          >
+            {ERA_FILTERS.map((ef) => (
+              <option key={ef.id} value={ef.id}>{isHi ? ef.hi : ef.en}</option>
+            ))}
+          </select>
+
+          <label className="ezl-checkbox-chip">
+            <input type="checkbox" checked={biharOnly} onChange={(e) => setBiharOnly(e.target.checked)} />
+            <span>{isHi ? 'बिहार केंद्रित साम्राज्य' : 'Bihar / Magadha Focus'}</span>
+          </label>
+        </div>
+
+        {/* Scrubber + Era Milestones */}
+        <div className="ezl-scrubber-panel">
           <input
             type="range"
             min={-350}
             max={1857}
             value={year}
             onChange={(e) => { setPlaying(false); setYear(Number(e.target.value)); }}
-            aria-label="Historical Year Timeline"
+            aria-label="Historical Year Scrubber"
           />
-          <div className="ezl-era-jumps">
-            {MAP_ERAS.map((era) => (
-              <button
-                key={era.year}
-                type="button"
-                className={`ezl-era-chip${Math.abs(year - era.year) <= 15 ? ' active' : ''}`}
-                onClick={() => { setPlaying(false); setYear(era.year); setSelectedEmpireId(null); }}
-              >
-                {isHi ? era.labelHi : era.label}
-              </button>
-            ))}
+          <div className="ez-pyq-exam-strip">
+            {MAP_ERAS.map((era) => {
+              const active = Math.abs(year - era.year) <= 15;
+              return (
+                <button
+                  key={era.year}
+                  type="button"
+                  className={`ez-pyq-exam-pill${active ? ' active' : ''}`}
+                  style={{ padding: '5px 11px', fontSize: '0.75rem' }}
+                  onClick={() => { setPlaying(false); setYear(era.year); setSelectedEmpireId(null); setInspectorTab('active'); }}
+                >
+                  {isHi ? era.labelHi : era.label}
+                </button>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* Main Split View: Vector Map + Empire Inspector */}
-      <div className="ezl-map-grid">
-        <div className="ezl-svg-card">
+      {/* Split Cartographic Canvas + Inspector */}
+      <div className="ezl-map-workspace">
+        <section className="ez-card ezl-map-stage-card">
           <div className="ezl-map-badges-bar">
             {activeEmpires.length === 0 ? (
-              <span className="ezl-map-empty-pill">
-                {isHi ? `${formatHistoricalYear(year, true)}: क्षेत्रीय शक्तियों का संक्रमण काल` : `${formatHistoricalYear(year, false)}: Fragmented regional kingdoms interval`}
+              <span className="ez-aqi-pill info">
+                {formatHistoricalYear(year, isHi)} · {isHi ? 'कोई मेल खाता साम्राज्य सक्रिय नहीं — मानचित्र या डायरेक्टरी से वर्ष चुनें' : 'No matching empire active in this year — click Directory tab or scrub timeline'}
               </span>
             ) : (
               activeEmpires.map((emp) => (
                 <button
                   key={emp.id}
                   type="button"
-                  className={`ezl-emp-legend-pill${inspectedEmpire?.id === emp.id ? ' active' : ''}`}
-                  style={{ '--emp-c': emp.color }}
-                  onClick={() => setSelectedEmpireId(emp.id)}
+                  className={`ezl-emp-pill${inspectedEmpire?.id === emp.id ? ' active' : ''}`}
+                  style={{ borderColor: inspectedEmpire?.id === emp.id ? emp.color : 'var(--border)' }}
+                  onClick={() => { setSelectedEmpireId(emp.id); setInspectorTab('active'); }}
                 >
                   <span className="ezl-emp-swatch" style={{ background: emp.color }} />
                   <span>{isHi ? emp.nameHi : emp.name}</span>
@@ -166,97 +263,125 @@ export default function EmpireMapExplorer({ lang = 'en' }) {
             )}
           </div>
 
-          <div className="ezl-svg-viewport">
-            <svg viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`} className="ezl-india-svg" role="img" aria-label="Historical Map of India">
+          <div className="ezl-svg-wrap">
+            <svg viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`} className="ezl-atlas-svg" role="img" aria-label="Historical Atlas of India">
               <defs>
-                <radialGradient id="oceanGlow" cx="50%" cy="65%" r="60%">
-                  <stop offset="0%" stopColor="rgba(14, 124, 58, 0.04)" />
-                  <stop offset="100%" stopColor="rgba(37, 99, 235, 0.08)" />
+                <radialGradient id="atlasSea" cx="50%" cy="62%" r="65%">
+                  <stop offset="0%" stopColor="rgba(59, 130, 246, 0.05)" />
+                  <stop offset="100%" stopColor="rgba(30, 64, 175, 0.11)" />
                 </radialGradient>
+                <clipPath id="india-subcontinent-clip">
+                  <path d={coastPath} />
+                </clipPath>
               </defs>
-              <rect width={MAP_WIDTH} height={MAP_HEIGHT} fill="url(#oceanGlow)" rx="16" />
 
-              {/* Sea Labels */}
-              <text x="85" y="470" className="ezl-sea-lbl">ARABIAN SEA</text>
-              <text x="415" y="455" className="ezl-sea-lbl">BAY OF BENGAL</text>
+              {/* Sea Backplate */}
+              <rect width={MAP_WIDTH} height={MAP_HEIGHT} fill="url(#atlasSea)" rx="14" />
 
-              {/* Base Subcontinent Mass & Sri Lanka */}
-              <path d={coastPath} className="ezl-land-base" />
-              <path d={slPath} className="ezl-land-base" />
-
-              {/* Empire Territory Layers */}
-              {activeEmpires.map((emp) => {
-                const isSelected = inspectedEmpire?.id === emp.id;
-                const fillOpacity = isSelected ? 0.52 : 0.34;
-                return (
-                  <g
-                    key={emp.id}
-                    style={{ cursor: 'pointer' }}
-                    onClick={() => setSelectedEmpireId(emp.id)}
-                    onMouseEnter={() => setHoveredEmpire(emp)}
-                    onMouseLeave={() => setHoveredEmpire(null)}
-                  >
-                    {emp.activeStage.regions.map((regKey) => {
-                      const pts = REGION_POLYGONS[regKey];
-                      if (!pts) return null;
-                      return (
-                        <path
-                          key={`${emp.id}_${regKey}`}
-                          d={polygonToPath(pts)}
-                          fill={emp.color}
-                          fillOpacity={fillOpacity}
-                          stroke={emp.color}
-                          strokeOpacity={isSelected ? 0.85 : 0.4}
-                          strokeWidth={isSelected ? 1.5 : 0.8}
-                        />
-                      );
-                    })}
-                  </g>
-                );
-              })}
-
-              {/* Rivers */}
-              {HISTORICAL_RIVERS.map((riv) => (
-                <path key={riv.id} d={polylineToPath(riv.pts)} className="ezl-river-line" />
+              {/* Subtle Cartographic Graticule Grid */}
+              {gridLats.map((g) => (
+                <g key={`lat_${g.lat}`}>
+                  <line x1="0" y1={g.y} x2={MAP_WIDTH} y2={g.y} className="ezl-graticule" />
+                  <text x="10" y={g.y - 3} className="ezl-grat-lbl">{g.lat}°N</text>
+                </g>
+              ))}
+              {gridLngs.map((g) => (
+                <g key={`lng_${g.lng}`}>
+                  <line x1={g.x} y1="0" x2={g.x} y2={MAP_HEIGHT} className="ezl-graticule" />
+                  <text x={g.x + 3} y="14" className="ezl-grat-lbl">{g.lng}°E</text>
+                </g>
               ))}
 
-              {/* Historical Cities */}
+              {/* Tropic of Cancer Dashed Line */}
+              <line x1="20" y1={tropicY} x2={MAP_WIDTH - 20} y2={tropicY} className="ezl-tropic-line" />
+              <text x="26" y={tropicY - 5} className="ezl-tropic-lbl">23.5°N Tropic of Cancer</text>
+
+              {/* Sea Legends */}
+              <text x="72" y="476" className="ezl-sea-title">ARABIAN SEA</text>
+              <text x="415" y="458" className="ezl-sea-title">BAY OF BENGAL</text>
+
+              {/* Land Base */}
+              <path d={coastPath} className="ezl-land-fill" />
+              <path d={slPath} className="ezl-land-fill" />
+
+              {/* Empire Territories Clipped Cleanly Inside Coastline */}
+              <g clipPath="url(#india-subcontinent-clip)">
+                {activeEmpires.map((emp) => {
+                  const isSelected = inspectedEmpire?.id === emp.id;
+                  return (
+                    <g
+                      key={emp.id}
+                      style={{ cursor: 'pointer' }}
+                      onClick={() => { setSelectedEmpireId(emp.id); setInspectorTab('active'); }}
+                      onMouseEnter={() => setHoveredEmpire(emp)}
+                      onMouseLeave={() => setHoveredEmpire(null)}
+                    >
+                      {emp.activeStage.regions.map((regKey) => {
+                        const pts = REGION_POLYGONS[regKey];
+                        if (!pts) return null;
+                        return (
+                          <path
+                            key={`${emp.id}_${regKey}`}
+                            d={polygonToPath(pts)}
+                            fill={emp.color}
+                            fillOpacity={isSelected ? 0.52 : 0.32}
+                            stroke={emp.color}
+                            strokeOpacity={isSelected ? 0.45 : 0.16}
+                            strokeWidth="0.7"
+                          />
+                        );
+                      })}
+                    </g>
+                  );
+                })}
+
+                {/* Crisp Rivers inside landmass */}
+                {HISTORICAL_RIVERS.map((riv) => (
+                  <path key={riv.id} d={polylineToPath(riv.pts)} className="ezl-river-stroke" />
+                ))}
+              </g>
+
+              {/* Crisp Outer Coastline Ink Contour Drawn On Top */}
+              <path d={coastPath} fill="none" className="ezl-coast-stroke" />
+              <path d={slPath} fill="none" className="ezl-coast-stroke" />
+
+              {/* Major Cities */}
               {HISTORICAL_CITIES.map((c) => {
                 const [cx, cy] = projectLatLng(c.lat, c.lng);
                 return (
-                  <g key={c.name} className="ezl-city-marker">
-                    <circle cx={cx} cy={cy} r="3" />
+                  <g key={c.name} className="ezl-city-pin">
+                    <circle cx={cx} cy={cy} r="2.8" />
                     <text x={cx + 5} y={cy + 3}>{isHi ? c.nameHi.split(' ')[0] : c.name.split(' ')[0]}</text>
                   </g>
                 );
               })}
 
-              {/* Active Empire Capitals & Event Pins */}
+              {/* Capital Halo Pins + Event Markers */}
               {activeEmpires.map((emp) => {
                 const [capX, capY] = projectLatLng(emp.capital.at[0], emp.capital.at[1]);
                 const evt = emp.activeStage?.event;
                 const evtPos = evt ? projectLatLng(evt.at[0], evt.at[1]) : null;
                 return (
                   <g key={`cap_${emp.id}`} onClick={() => setSelectedEmpireId(emp.id)} style={{ cursor: 'pointer' }}>
-                    <circle cx={capX} cy={capY} r="7" fill={emp.color} stroke="#fff" strokeWidth="2" />
-                    <circle cx={capX} cy={capY} r="12" fill="none" stroke={emp.color} strokeWidth="1.2" strokeOpacity="0.6" />
+                    <circle cx={capX} cy={capY} r="11" fill="none" stroke={emp.color} strokeWidth="1.4" strokeOpacity="0.6" />
+                    <circle cx={capX} cy={capY} r="5.5" fill={emp.color} stroke="#ffffff" strokeWidth="1.8" />
                     {evtPos && (
                       <g>
-                        <circle cx={evtPos[0]} cy={evtPos[1]} r="5" fill="#f59e0b" stroke="#1c1917" strokeWidth="1.5" />
+                        <circle cx={evtPos[0]} cy={evtPos[1]} r="4.5" fill="#f59e0b" stroke="#1a1714" strokeWidth="1.4" />
                         <rect
-                          x={Math.min(MAP_WIDTH - 155, Math.max(8, evtPos[0] + 8))}
-                          y={evtPos[1] - 13}
-                          width={145}
+                          x={Math.min(MAP_WIDTH - 156, Math.max(8, evtPos[0] + 8))}
+                          y={evtPos[1] - 12}
+                          width={148}
                           height={20}
                           rx="6"
-                          className="ezl-event-tag-bg"
+                          className="ezl-evt-badge-bg"
                         />
                         <text
-                          x={Math.min(MAP_WIDTH - 148, Math.max(15, evtPos[0] + 15))}
-                          y={evtPos[1] + 1}
-                          className="ezl-event-tag-txt"
+                          x={Math.min(MAP_WIDTH - 149, Math.max(14, evtPos[0] + 14))}
+                          y={evtPos[1] + 2}
+                          className="ezl-evt-badge-txt"
                         >
-                          {evt.label.slice(0, 22)}
+                          {evt.label.slice(0, 23)}
                         </text>
                       </g>
                     )}
@@ -264,65 +389,100 @@ export default function EmpireMapExplorer({ lang = 'en' }) {
                 );
               })}
             </svg>
+
             {hoveredEmpire && (
-              <div className="ezl-map-hover-tip">
+              <div className="ezl-map-tooltip">
                 <strong style={{ color: hoveredEmpire.color }}>{isHi ? hoveredEmpire.nameHi : hoveredEmpire.name}</strong>
                 <span> · {isHi ? hoveredEmpire.activeStage.captionHi : hoveredEmpire.activeStage.caption}</span>
               </div>
             )}
           </div>
-        </div>
+        </section>
 
-        {/* Right Column Inspector */}
-        <aside className="ezl-map-inspector">
-          {inspectedEmpire ? (
-            <div className="ezl-inspector-card" style={{ '--emp-c': inspectedEmpire.color }}>
+        {/* Right Column Inspector with Active Year + All 17 Empires Directory Tabs */}
+        <aside className="ez-card ezl-inspector-panel">
+          <div className="ez-pyq-tabs" style={{ gridTemplateColumns: '1fr 1fr', marginBottom: 12 }}>
+            <button type="button" className={inspectorTab === 'active' ? 'active' : ''} onClick={() => setInspectorTab('active')}>
+              <Sparkles size={13} /> {isHi ? 'चयनित काल' : `Active (${activeEmpires.length})`}
+            </button>
+            <button type="button" className={inspectorTab === 'directory' ? 'active' : ''} onClick={() => setInspectorTab('directory')}>
+              <List size={13} /> {isHi ? 'सूची' : `Directory (${matchingCatalogEmpires.length})`}
+            </button>
+          </div>
+
+          {inspectorTab === 'directory' ? (
+            <div className="ezl-dir-list">
+              <div className="ez-muted-copy" style={{ fontSize: '0.78rem', marginBottom: 6 }}>
+                <Filter size={12} style={{ verticalAlign: 'middle' }} /> Click any empire to jump straight to its peak year:
+              </div>
+              {matchingCatalogEmpires.map((emp) => {
+                const isSelected = inspectedEmpire?.id === emp.id;
+                return (
+                  <button
+                    key={emp.id}
+                    type="button"
+                    className={`ezl-emp-dir-row${isSelected ? ' active' : ''}`}
+                    style={{ borderLeft: `4px solid ${emp.color}` }}
+                    onClick={() => jumpToEmpire(emp)}
+                  >
+                    <div className="ezl-edr-top">
+                      <strong>{isHi ? emp.nameHi : emp.name}</strong>
+                      <span>{formatHistoricalYear(emp.from, isHi)} – {formatHistoricalYear(emp.to, isHi)}</span>
+                    </div>
+                    <small>{isHi ? emp.capital.nameHi : emp.capital.name} · {(isHi ? emp.summaryHi : emp.summary).slice(0, 76)}…</small>
+                  </button>
+                );
+              })}
+            </div>
+          ) : inspectedEmpire ? (
+            <div className="ezl-insp-content">
               <div className="ezl-insp-head">
-                <span className="ezl-part-pill" style={{ background: inspectedEmpire.color }}>
+                <span className="ez-pyq-exam-tag" style={{ background: `${inspectedEmpire.color}1e`, color: inspectedEmpire.color }}>
                   {formatHistoricalYear(inspectedEmpire.from, isHi)} – {formatHistoricalYear(inspectedEmpire.to, isHi)}
                 </span>
-                <h3>{isHi ? inspectedEmpire.nameHi : inspectedEmpire.name}</h3>
-                <div className="ezl-insp-cap">
+                <h3 style={{ margin: '6px 0 4px', fontSize: '1.16rem' }}>{isHi ? inspectedEmpire.nameHi : inspectedEmpire.name}</h3>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 5, fontSize: '0.84rem' }}>
                   <MapPin size={14} color={inspectedEmpire.color} />
-                  <strong>{isHi ? 'राजधानी:' : 'Capital:'}</strong>{' '}
+                  <strong>{isHi ? 'राजधानी:' : 'Capital:'}</strong>
                   <span>{isHi ? inspectedEmpire.capital.nameHi : inspectedEmpire.capital.name}</span>
                 </div>
               </div>
 
-              <p className="ezl-insp-summary">{isHi ? inspectedEmpire.summaryHi : inspectedEmpire.summary}</p>
+              <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.85rem', lineHeight: 1.5 }}>
+                {isHi ? inspectedEmpire.summaryHi : inspectedEmpire.summary}
+              </p>
 
-              {/* Stage Captured Box */}
-              <div className="ezl-stage-capture-box">
-                <div className="ezl-cap-label">
-                  ⚔️ {isHi ? inspectedEmpire.activeStage.captionHi : inspectedEmpire.activeStage.caption}
-                </div>
-                <p>{isHi ? inspectedEmpire.activeStage.capturedHi : inspectedEmpire.activeStage.captured}</p>
+              <div className="ezl-stage-box" style={{ borderLeft: `3px solid ${inspectedEmpire.color}` }}>
+                <strong style={{ display: 'block', fontSize: '0.85rem', marginBottom: 3 }}>
+                  {isHi ? inspectedEmpire.activeStage.captionHi : inspectedEmpire.activeStage.caption}
+                </strong>
+                <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.82rem' }}>
+                  {isHi ? inspectedEmpire.activeStage.capturedHi : inspectedEmpire.activeStage.captured}
+                </p>
               </div>
 
-              {/* Active Ruler Box */}
               {inspectedEmpire.currentRuler && (
-                <div className="ezl-ruler-spotlight">
-                  <div className="ezl-rs-head">
-                    <Crown size={15} color={inspectedEmpire.color} />
-                    <strong>
-                      {isHi ? 'इस काल के शासक:' : 'Reigning Ruler:'}{' '}
+                <div className="ezl-reader-trick">
+                  <div className="ezl-rt-head">
+                    <Crown size={14} color={inspectedEmpire.color} />
+                    <span>
+                      {isHi ? 'इस समय के शासक:' : 'Reigning Monarch:'}{' '}
                       {isHi ? inspectedEmpire.currentRuler.nameHi : inspectedEmpire.currentRuler.name}
-                    </strong>
+                    </span>
                   </div>
-                  <small>
+                  <small className="ez-muted-copy" style={{ display: 'block', margin: '2px 0 4px' }}>
                     {formatHistoricalYear(inspectedEmpire.currentRuler.from, isHi)} – {formatHistoricalYear(inspectedEmpire.currentRuler.to, isHi)}
                   </small>
-                  <p>{isHi ? inspectedEmpire.currentRuler.factHi : inspectedEmpire.currentRuler.fact}</p>
+                  <p style={{ margin: 0, fontSize: '0.82rem' }}>{isHi ? inspectedEmpire.currentRuler.factHi : inspectedEmpire.currentRuler.fact}</p>
                 </div>
               )}
 
-              {/* All Notable Rulers of This Empire */}
-              <div className="ezl-emp-rulers-list">
-                <strong>{isHi ? 'प्रमुख शासक एवं मुख्य तथ्य' : 'Key Dynasty Rulers'}</strong>
+              <div className="ezl-rulers-index">
+                <strong style={{ fontSize: '0.82rem' }}>{isHi ? 'वंश के प्रमुख शासक' : 'Key Rulers in This Empire'}</strong>
                 {inspectedEmpire.rulers.map((r) => {
-                  const isCurrent = year >= r.from && year <= r.to;
+                  const current = year >= r.from && year <= r.to;
                   return (
-                    <div key={r.name} className={`ezl-emp-ruler-row${isCurrent ? ' current' : ''}`}>
+                    <div key={r.name} className={`ezl-ruler-chip-row${current ? ' active' : ''}`}>
                       <div>
                         <strong>{isHi ? r.nameHi : r.name}</strong>
                         <span> ({formatHistoricalYear(r.from, isHi)}–{formatHistoricalYear(r.to, isHi)})</span>
@@ -334,13 +494,15 @@ export default function EmpireMapExplorer({ lang = 'en' }) {
               </div>
             </div>
           ) : (
-            <div className="ezl-inspector-card">
-              <h3>{formatHistoricalYear(year, isHi)}</h3>
-              <p>
-                {isHi
-                  ? 'इस वर्ष कोई बड़ा एकीकृत साम्राज्य मानचित्र पर प्रमुख नहीं था — आगे या पीछे के कालखंड पर क्लिक करें।'
-                  : 'Use the timeline bar or era buttons (e.g. 261 BCE Maurya, 400 CE Gupta, 1545 Suri, 1605 Akbar) to explore active Indian empires.'}
+            <div className="ez-pyq-empty" style={{ padding: '18px 10px' }}>
+              <Compass size={26} color="var(--muted)" />
+              <strong>{formatHistoricalYear(year, isHi)}</strong>
+              <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.82rem' }}>
+                {isHi ? 'डायरेक्टरी टैब से कोई भी साम्राज्य चुनें या स्लाइडर खिसकाएँ।' : 'Open the Directory tab or click an era pill above to focus on a dynasty.'}
               </p>
+              <button type="button" className="ez-btn ez-btn-outline ez-btn-sm" onClick={() => setInspectorTab('directory')}>
+                Browse All {matchingCatalogEmpires.length} Empires
+              </button>
             </div>
           )}
         </aside>

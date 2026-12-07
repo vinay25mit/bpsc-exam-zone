@@ -28,16 +28,43 @@ export function polylineToPath(latLngList) {
   }).join(' ');
 }
 
-// Crisp modern + ancient South Asia coastline silhouette (backplate base)
+// High-detail geo silhouette of Indian Subcontinent & historical northwest/Indus core
 export const INDIA_COAST_OUTLINE = [
-  // Indus delta / Makran -> Gujarat -> West Coast -> Kanyakumari -> East Coast -> Bengal -> Assam -> Himalayas -> Kashmir -> Hindukush -> Makran
-  [25.2, 62.0], [25.0, 66.8], [24.0, 68.5], [22.8, 69.0], [21.6, 69.5], [20.7, 70.9], [21.7, 72.1], [21.0, 72.7],
-  [19.1, 72.8], [17.0, 73.3], [15.4, 73.8], [13.0, 74.8], [10.0, 76.2], [8.1, 77.5],
-  [9.2, 79.3], [10.8, 79.8], [13.1, 80.3], [15.8, 80.4], [17.7, 83.3], [19.8, 85.9], [21.5, 87.3],
-  [22.0, 89.2], [22.2, 91.8], [21.2, 92.2], [24.0, 92.4], [24.2, 94.3], [27.5, 96.8], [28.4, 95.8],
-  [27.8, 92.0], [27.0, 88.8], [27.8, 85.0], [29.8, 81.0], [31.2, 79.0], [33.2, 79.0], [35.5, 77.5],
-  [37.0, 74.5], [35.8, 71.0], [34.5, 69.2], [32.5, 66.0], [30.0, 62.5], [26.8, 62.0],
+  // Makran -> Indus delta -> Kutch -> Saurashtra -> Khambhat -> Konkan -> Malabar -> Kanyakumari
+  [25.2, 62.0], [25.1, 64.5], [24.8, 66.9], [23.9, 67.6], [23.7, 68.7], [22.9, 69.0], [22.4, 69.0],
+  [21.6, 69.6], [20.7, 70.9], [21.6, 72.1], [22.2, 72.6], [21.5, 72.7], [20.4, 72.8], [19.0, 72.8],
+  [17.8, 73.0], [16.5, 73.3], [15.4, 73.8], [14.0, 74.4], [12.8, 74.8], [11.2, 75.8], [9.9, 76.2],
+  [8.9, 76.6], [8.1, 77.5],
+  // East Coast -> Coromandel -> Krishna/Godavari delta -> Odisha/Chilika -> Sundarbans -> Chittagong
+  [8.7, 78.2], [9.3, 79.3], [10.3, 79.8], [11.9, 79.8], [13.1, 80.3], [14.8, 80.1], [15.9, 80.5],
+  [16.3, 81.2], [17.0, 82.3], [18.0, 83.6], [19.5, 85.1], [20.2, 86.5], [21.5, 87.3], [21.8, 88.2],
+  [22.0, 89.2], [22.3, 90.8], [22.2, 91.8], [20.8, 92.3],
+  // Northeast Myanmar border -> Arunachal -> Sikkim/Nepal -> Uttarakhand -> Ladakh -> Kashmir -> Hindukush
+  [22.8, 92.5], [23.8, 93.3], [24.2, 94.3], [25.8, 95.2], [27.5, 97.1], [28.4, 96.2], [28.1, 93.2],
+  [27.6, 91.8], [26.8, 89.8], [27.1, 88.7], [27.7, 88.0], [27.8, 85.0], [28.9, 81.2], [30.1, 80.2],
+  [31.3, 78.8], [32.7, 79.2], [34.2, 78.5], [35.6, 77.6], [37.0, 74.6], [36.2, 72.0], [34.6, 70.0],
+  [33.8, 68.5], [32.2, 65.5], [30.0, 62.6], [26.8, 62.0],
 ];
+
+export const EMPIRE_META_BY_ID = {
+  nanda: { era: 'ancient', peakYear: -345, biharFocus: true },
+  maurya: { era: 'ancient', peakYear: -261, biharFocus: true },
+  satavahana: { era: 'ancient', peakYear: 106, biharFocus: false },
+  kushan: { era: 'ancient', peakYear: 78, biharFocus: true },
+  gupta: { era: 'ancient', peakYear: 400, biharFocus: true },
+  harsha: { era: 'classical', peakYear: 606, biharFocus: true },
+  chalukya: { era: 'classical', peakYear: 618, biharFocus: false },
+  pallava: { era: 'classical', peakYear: 642, biharFocus: false },
+  rashtrakuta: { era: 'classical', peakYear: 800, biharFocus: false },
+  pala: { era: 'classical', peakYear: 810, biharFocus: true },
+  chola: { era: 'classical', peakYear: 1025, biharFocus: false },
+  delhi: { era: 'medieval', peakYear: 1320, biharFocus: true },
+  vijayanagara: { era: 'medieval', peakYear: 1520, biharFocus: false },
+  sur: { era: 'modern', peakYear: 1545, biharFocus: true },
+  mughal: { era: 'modern', peakYear: 1605, biharFocus: true },
+  maratha: { era: 'modern', peakYear: 1760, biharFocus: false },
+  sikh: { era: 'modern', peakYear: 1820, biharFocus: false },
+};
 
 export const SRI_LANKA_OUTLINE = [
   [9.8, 80.1], [8.7, 81.2], [7.2, 81.8], [6.0, 80.5], [7.0, 79.8], [8.6, 79.9],
