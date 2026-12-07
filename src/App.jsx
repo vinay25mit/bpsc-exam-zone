@@ -8,6 +8,7 @@ import {
   ChevronDown,
   ChevronRight,
   Clock,
+  Compass,
   Flame,
   FlaskConical,
   Gamepad2,
@@ -62,6 +63,7 @@ import MockTestEngine from './components/MockTestEngine';
 import LiveAspirantChat from './components/LiveAspirantChat';
 import LiveGroupBattle from './components/LiveGroupBattle';
 import LearningGamesArcade from './components/LearningGamesArcade';
+import LearnHub from './components/learn/LearnHub';
 import PyqExplorer from './components/PyqExplorer';
 import InstallAppBanner from './components/InstallAppBanner';
 import {
@@ -95,6 +97,9 @@ function parseHashRoute() {
   if (hash.startsWith('#test/')) return { view: 'test', id: decodeURIComponent(hash.slice('#test/'.length)) };
   if (hash === '#daily') return { view: 'daily', id: 'daily-20-challenge' };
   if (hash === '#games') return { view: 'games', id: 'games-arcade' };
+  if (hash === '#learn' || hash.startsWith('#learn/')) {
+    return { view: 'learn', id: hash.slice('#learn'.length).replace(/^\/+/, '') };
+  }
   if (hash === '#pyq') return { view: 'pyq', id: 'pyq-explorer' };
   if (hash === '#chat') return { view: 'chat', id: 'live-chat' };
   if (hash.startsWith('#page/')) return { view: 'page', id: hash.slice('#page/'.length) };
@@ -243,6 +248,13 @@ export default function App() {
     setRoute({ view: 'games', id: 'games-arcade' });
   };
 
+  const openLearnHub = (subPath = '') => {
+    const cleanSub = String(subPath || '').replace(/^\/+/, '');
+    trackToolOpen('learn-hub', `Learn Hub ${cleanSub || 'overview'}`);
+    window.location.hash = cleanSub ? `#learn/${cleanSub}` : '#learn';
+    setRoute({ view: 'learn', id: cleanSub });
+  };
+
   const [pyqInitialExam, setPyqInitialExam] = useState('all');
 
   const openPyqExplorer = (examId = 'all') => {
@@ -366,6 +378,10 @@ export default function App() {
               <GraduationCap size={14} color="#2563eb" />
               PYQ Bank
             </button>
+            <button type="button" className={`ez-nav-link${route.view === 'learn' ? ' active' : ''}`} onClick={() => openLearnHub('')}>
+              <Compass size={14} color="#b45309" />
+              Learn Hub
+            </button>
             <button type="button" className={`ez-nav-link${route.view === 'games' ? ' active' : ''}`} onClick={openGamesArcade}>
               <Gamepad2 size={14} color="#0e7c3a" />
               Games Arcade
@@ -417,6 +433,12 @@ export default function App() {
             initialExam={pyqInitialExam}
             onBack={openHome}
             onStartCustomDataset={startCustomPyqDataset}
+          />
+        ) : route.view === 'learn' ? (
+          <LearnHub
+            routeId={route.id}
+            onNavigateLearn={openLearnHub}
+            onBackHome={openHome}
           />
         ) : route.view === 'games' ? (
           <LearningGamesArcade manifest={manifest} onBack={openHome} onStatsUpdated={(st) => setGameStats(st)} />
@@ -486,6 +508,9 @@ export default function App() {
                   </button>
                   <button type="button" className="ez-btn ez-btn-emerald ez-btn-lg" onClick={openLiveGroup}>
                     <Users size={17} /> Live Group Test
+                  </button>
+                  <button type="button" className="ez-btn ez-btn-outline ez-btn-lg" onClick={() => openLearnHub('')}>
+                    <Compass size={17} /> Articles, Trees &amp; Empire Map
                   </button>
                   <button type="button" className="ez-btn ez-btn-outline ez-btn-lg" onClick={() => launchDailyChallenge(true)}>
                     <Zap size={17} color="#d97706" /> Today&apos;s 20-MCQ
@@ -886,6 +911,10 @@ export default function App() {
         <button type="button" className={route.view === 'pyq' ? 'active' : ''} onClick={() => openPyqExplorer('all')}>
           <GraduationCap size={18} />
           <span>PYQs</span>
+        </button>
+        <button type="button" className={route.view === 'learn' ? 'active' : ''} onClick={() => openLearnHub('')}>
+          <Compass size={18} />
+          <span>Learn</span>
         </button>
         <button type="button" className={route.view === 'games' ? 'active' : ''} onClick={openGamesArcade}>
           <Gamepad2 size={18} />

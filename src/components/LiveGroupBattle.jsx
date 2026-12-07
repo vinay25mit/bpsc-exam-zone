@@ -249,6 +249,7 @@ export default function LiveGroupBattle({
   const questionsRef = useRef(questions);
   const currentIdxRef = useRef(currentIdx);
   const recordedRoundRef = useRef('');
+  const usedSetIdsRef = useRef(new Set());
 
   phaseRef.current = phase;
   roomMetaRef.current = roomMeta;
@@ -282,17 +283,27 @@ export default function LiveGroupBattle({
       const found = syllabus?.tests?.find((t) => t.id === specificTestId);
       if (found) return { setIds: [found.id], label: found.title };
     }
+    const usedIds = usedSetIdsRef.current;
+    const pickUnseenSets = (allIds, limit) => {
+      let fresh = allIds.filter((id) => !usedIds.has(id));
+      if (fresh.length < limit) {
+        usedIds.clear();
+        fresh = [...allIds];
+      }
+      const rng = createRng(`${Date.now()}_${Math.random()}`);
+      const picked = shuffleWithRng(fresh, rng).slice(0, limit);
+      picked.forEach((id) => usedIds.add(id));
+      return picked;
+    };
     if (topicScope !== 'all' && syllabus) {
       const sec = syllabus.sections.find((s) => s.id === topicScope);
       if (sec) {
         const allSecTestIds = sec.chapters.flatMap((ch) => ch.tests.map((t) => t.id));
-        const rng = createRng(`${Date.now()}_${Math.random()}`);
-        const picked = shuffleWithRng(allSecTestIds, rng).slice(0, 6);
+        const picked = pickUnseenSets(allSecTestIds, 6);
         return { setIds: picked, label: `${sec.name} Live Group Quiz` };
       }
     }
-    const rng = createRng(`${Date.now()}_${Math.random()}`);
-    const picked = shuffleWithRng(manifest.sets.map((s) => s.id), rng).slice(0, 8);
+    const picked = pickUnseenSets(manifest.sets.map((s) => s.id), 8);
     return { setIds: picked, label: 'All-Subject BPSC & SSC Live Contest' };
   };
 
@@ -600,7 +611,7 @@ export default function LiveGroupBattle({
   // HOST-ONLY start button
   const handleHostStartTest = () => {
     if (!isHost || !clientRef.current?.connected || !roomCode || !hostSecret) return;
-    const topicInfo = roomMeta?.setIds?.length
+    const topicInfo = specificTestId && roomMeta?.setIds?.length
       ? { setIds: roomMeta.setIds, label: roomMeta.topicLabel }
       : computeTopicInfo();
     const roundId = `r_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 5)}`;

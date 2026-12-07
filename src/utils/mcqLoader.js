@@ -93,7 +93,15 @@ export async function buildDeterministicGroupSet(manifest, { setIds = [], seed =
   }
 
   const loaded = await Promise.all(selectedMetas.map((meta) => loadQuestionSet(meta)));
-  const pool = loaded.flatMap((d) => d.questions || []);
+  const rawPool = loaded.flatMap((d) => d.questions || []);
+  const seenStems = new Set();
+  const pool = [];
+  for (const q of rawPool) {
+    const key = String(q?.question || '').trim().toLowerCase().slice(0, 120);
+    if (!key || seenStems.has(key)) continue;
+    seenStems.add(key);
+    pool.push(q);
+  }
   const safeCount = Math.max(5, Math.min(Number(count) || 15, pool.length));
   const questions = shuffleWithRng(pool, rng).slice(0, safeCount);
 

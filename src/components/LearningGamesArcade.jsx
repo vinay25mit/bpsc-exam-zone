@@ -24,18 +24,20 @@ import {
   Zap,
 } from 'lucide-react';
 import {
-  ASSERTION_REASON_BANK,
-  CHRONOLOGY_SETS,
   DIFFICULTY_LEVELS,
   getAnswerGreeting,
   inferQuestionDifficulty,
-  MATCH_PAIR_DECKS,
-  TRUE_FALSE_BANK,
 } from '../data/gameContent';
 import {
-  buildCrosswordLevel,
-  buildMemoryFlipLevel,
-  buildWordleLevel,
+  buildNonRepeatingCrosswordLevel,
+  buildNonRepeatingMemoryFlipLevel,
+  buildNonRepeatingWordleLevel,
+  pickNonRepeatingAssertionReason,
+  pickNonRepeatingChronology,
+  pickNonRepeatingMatchDeck,
+  pickNonRepeatingTrueFalse,
+} from '../data/expandedGameBanks';
+import {
   GAME_LEVEL_COUNTS,
   GAME_TOPICS,
   getLevelDifficulty,
@@ -43,7 +45,7 @@ import {
   LEVEL_TIERS,
   LEVELS_PER_TOPIC,
 } from '../data/gameLevels';
-import { buildDailyChallengeSet } from '../utils/mcqLoader';
+import { loadNonRepeatingTopicQuestions } from '../utils/nonRepeatingPicker';
 import {
   getGameHighestUnlockedLevel,
   isGameLevelUnlocked,
@@ -222,6 +224,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
   const [chronoChecked, setChronoChecked] = useState(false);
 
   const qStartRef = useRef(Date.now());
+  const sessionSeenMcqRef = useRef(new Set());
   const progressKey = selectedGameId ? getProgressGameKey(selectedGameId, selectedTopicId) : '';
   const activeTopicMeta = useMemo(
     () => GAME_TOPICS.find((t) => t.id === selectedTopicId) || GAME_TOPICS[0],
@@ -284,7 +287,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     setActiveLevel(lvNum);
 
     if (gameId === 'crossword') {
-      const data = buildCrosswordLevel(lvNum, topicOverride);
+      const data = buildNonRepeatingCrosswordLevel(lvNum, topicOverride, `cw_${topicOverride}`);
       setCwData(data);
       const anchor = data.clues[0];
       setCwInputs(anchor ? { [`${anchor.row}-${anchor.col}`]: anchor.word[0] } : {});
@@ -293,7 +296,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     }
 
     if (gameId === 'word-builder') {
-      const data = buildWordleLevel(lvNum, topicOverride);
+      const data = buildNonRepeatingWordleLevel(lvNum, topicOverride, `wb_${topicOverride}`);
       setWbData(data);
       const allChars = [...data.word.split(''), ...(data.decoys || [])];
       const letters = allChars.map((ch, idx) => ({ id: idx, ch }));
@@ -304,7 +307,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     }
 
     if (gameId === 'memory-flip') {
-      const data = buildMemoryFlipLevel(lvNum, topicOverride);
+      const data = buildNonRepeatingMemoryFlipLevel(lvNum, topicOverride, `mf_${topicOverride}`);
       setMfData(data);
       setMfFlipped([]);
       setMfMatched([]);
@@ -315,12 +318,16 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     if (gameId === 'rapid-fire' || gameId === 'survival-mode') {
       setLoading(true);
       try {
-        const ds = await buildDailyChallengeSet(manifest, { useDailySeed: false, count: 40 });
-        const all = ds?.questions || [];
         const lvDiff = getLevelDifficulty(lvNum, GAME_LEVEL_COUNTS[gameId]);
-        const byDiff = all.filter((q) => inferQuestionDifficulty(q) === lvDiff);
-        const pool = (byDiff.length >= 8 ? byDiff : all).slice(0, 8);
-        setMcqPool(shuffleArr(pool));
+        const res = await loadNonRepeatingTopicQuestions(manifest, {
+          topicId: topicOverride,
+          difficulty: lvDiff,
+          count: 8,
+          poolKey: `arcade_${gameId}_${topicOverride}`,
+          sessionExclude: sessionSeenMcqRef.current,
+          inferDifficulty: inferQuestionDifficulty,
+        });
+        setMcqPool(shuffleArr(res.questions || []));
       } catch {
         setMcqPool([]);
       } finally {
@@ -330,7 +337,7 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     }
 
     if (gameId === 'match-pairs') {
-      const deck = MATCH_PAIR_DECKS[(lvNum - 1) % MATCH_PAIR_DECKS.length];
+      const { deck } = pickNonRepeatingMatchDeck(topicOverride, `mp_${topicOverride}`);
       setLeftItems(shuffleArr(deck.pairs));
       setRightItems(shuffleArr(deck.pairs));
       setSelectedLeft(null);
@@ -340,19 +347,19 @@ export default function LearningGamesArcade({ manifest, onBack, onStatsUpdated }
     }
 
     if (gameId === 'true-false') {
-      const rotated = [...TRUE_FALSE_BANK.slice((lvNum - 1) % TRUE_FALSE_BANK.length), ...TRUE_FALSE_BANK].slice(0, 6);
-      setTfItems(rotated);
+      const { items } = pickNonRepeatingTrueFalse(topicOverride, `tf_${topicOverride}`, 6);
+      setTfItems(items);
       return;
     }
 
     if (gameId === 'assertion-reason') {
-      const rotated = [...ASSERTION_REASON_BANK.slice((lvNum - 1) % ASSERTION_REASON_BANK.length), ...ASSERTION_REASON_BANK].slice(0, 4);
-      setArItems(rotated);
+      const { items } = pickNonRepeatingAssertionReason(topicOverride, `ar_${topicOverride}`, 4);
+      setArItems(items);
       return;
     }
 
     if (gameId === 'chronology-game') {
-      const set = CHRONOLOGY_SETS[(lvNum - 1) % CHRONOLOGY_SETS.length];
+      const { set } = pickNonRepeatingChronology(topicOverride, `ch_${topicOverride}`);
       setChronoSet(set);
       setChronoChoices(shuffleArr(set.events));
       setChronoPicked([]);
