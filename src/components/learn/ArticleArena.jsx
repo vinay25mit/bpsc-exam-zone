@@ -26,6 +26,38 @@ import {
 } from '../../data/constitutionArticles';
 import { ARENA_RANKS, getArenaRank } from '../../utils/learnStorage';
 import { pickUnseenBankItems } from '../../utils/nonRepeatingPicker';
+import {
+  flattenSubjectItems,
+  getSubjectMeta,
+  loadSubjectModule,
+  SUBJECT_CATALOG,
+} from '../../data/subjects/subjectCatalog';
+
+function buildSubjectHouses(subjectMod) {
+  if (!subjectMod?.subSections) return [];
+  const palette = ['#0369a1', '#0f766e', '#b45309', '#7c3aed', '#be185d'];
+  return [
+    {
+      id: `mix_${subjectMod.id}`,
+      name: `All Sub-Sections (${subjectMod.title})`,
+      nameHi: `सभी उप-खंड (${subjectMod.titleHi})`,
+      rooms: subjectMod.subSections.flatMap((sub, sIdx) =>
+        (sub.clusters || []).map((cl) => ({
+          id: cl.id,
+          title: cl.title,
+          titleHi: cl.titleHi,
+          rangeLabel: cl.rangeLabel,
+          color: sub.color || palette[sIdx % palette.length],
+          articles: (cl.items || []).map((it) => ({
+            ...it,
+            no: String(it.no || it.id),
+            displayNo: it.displayNo || String(it.no || it.id),
+          })),
+        })),
+      ),
+    },
+  ];
+}
 
 function shuffleList(arr) {
   const copy = [...arr];
@@ -99,14 +131,58 @@ export default function ArticleArena({
   lang = 'en',
   arenaProgress,
   knownSet = new Set(),
+  initialSubjectId = 'polity',
   onSaveStars,
   onMarkKnown,
 }) {
   const isHi = lang === 'hi';
-  const [activeMode, setActiveMode] = useState('sorter');
+  const [subjectId, setSubjectId] = useState(() => (getSubjectMeta(initialSubjectId) ? initialSubjectId : 'polity'));
+  const [subjectPayload, setSubjectPayload] = useState(null);
+  const [activeMode, setActiveMode] = useState('flash');
   const [partFilter, setPartFilter] = useState('all');
   const [hotOnly, setHotOnly] = useState(false);
   const [showHowTo, setShowHowTo] = useState(false);
+
+  React.useEffect(() => {
+    if (initialSubjectId && getSubjectMeta(initialSubjectId)) {
+      setSubjectId(initialSubjectId);
+    }
+  }, [initialSubjectId]);
+
+  React.useEffect(() => {
+    setPartFilter('all');
+    if (subjectId === 'polity') {
+      setSubjectPayload(null);
+      return;
+    }
+    let cancelled = false;
+    loadSubjectModule(subjectId).then((mod) => {
+      if (!cancelled) setSubjectPayload(mod);
+    });
+    return () => { cancelled = true; };
+  }, [subjectId]);
+
+  const subjectMeta = useMemo(() => getSubjectMeta(subjectId) || SUBJECT_CATALOG[0], [subjectId]);
+  const arenaScopeFilters = useMemo(() => {
+    if (subjectId === 'polity') return ARENA_PART_FILTERS;
+    return [
+      { id: 'all', en: `All ${subjectMeta.title}`, hi: `सभी ${subjectMeta.titleHi}` },
+      ...subjectMeta.subSections.map((s) => ({
+        id: s.id,
+        en: `${s.roman}: ${s.title}`,
+        hi: `${s.roman}: ${s.titleHi}`,
+      })),
+    ];
+  }, [subjectId, subjectMeta]);
+
+  const subjectFlatItems = useMemo(
+    () => (subjectId === 'polity' ? ALL_ARTICLES.map((a) => ({ ...a, displayNo: `Art. ${a.no}` })) : flattenSubjectItems(subjectPayload)),
+    [subjectId, subjectPayload],
+  );
+  const subjectHouses = useMemo(
+    () => (subjectId === 'polity' ? buildSorterHouses() : buildSubjectHouses(subjectPayload)),
+    [subjectId, subjectPayload],
+  );
 
   const totalStars = Object.values(arenaProgress.stars || {}).reduce((s, n) => s + (Number(n) || 0), 0);
   const rank = getArenaRank(totalStars);
@@ -171,19 +247,31 @@ export default function ArticleArena({
           })}
         </div>
 
-        {/* Global Arena Scope Filters */}
+        {/* Subject Selector + Scope Filters */}
         <div className="ezl-arena-filter-row">
           <div className="ezl-af-label">
-            <Filter size={14} /> <strong>{isHi ? 'ड्रिल स्कोप फ़िल्टर:' : 'Drill Scope:'}</strong>
+            <Filter size={14} /> <strong>{isHi ? 'विषय व उप-खंड चुनें:' : 'Subject & Scope:'}</strong>
           </div>
           <select
             className="ez-pyq-select"
-            style={{ maxWidth: 320 }}
+            style={{ maxWidth: 260 }}
+            value={subjectId}
+            onChange={(e) => setSubjectId(e.target.value)}
+            aria-label="Select Subject for Arena"
+          >
+            {SUBJECT_CATALOG.map((s) => (
+              <option key={s.id} value={s.id}>{isHi ? s.titleHi : s.title}</option>
+            ))}
+          </select>
+
+          <select
+            className="ez-pyq-select"
+            style={{ maxWidth: 300 }}
             value={partFilter}
             onChange={(e) => setPartFilter(e.target.value)}
-            aria-label="Filter Arena drills by Part"
+            aria-label="Filter Arena drills by Part or Sub-Section"
           >
-            {ARENA_PART_FILTERS.map((opt) => (
+            {arenaScopeFilters.map((opt) => (
               <option key={opt.id} value={opt.id}>{isHi ? opt.hi : opt.en}</option>
             ))}
           </select>
@@ -221,28 +309,50 @@ export default function ArticleArena({
 
         {activeMode === 'sorter' && (
           <RoomSorterGame
+            key={subjectId}
             isHi={isHi}
+            subjectId={subjectId}
+            customHouses={subjectHouses}
             partFilter={partFilter}
             hotOnly={hotOnly}
             onFinish={(st) => onSaveStars('sorter', st)}
           />
         )}
         {activeMode === 'repair' && (
-          <RoadRepairGame
-            isHi={isHi}
-            onFinish={(st) => onSaveStars('repair', st)}
-          />
+          <>
+            {subjectId !== 'polity' && (
+              <div className="ez-greeting-banner" style={{ marginBottom: 12 }}>
+                <Lightbulb size={15} />
+                <span>{isHi ? 'नोट: रोड रिपेयर विशेष रूप से संविधान अनुच्छेदों हेतु है (सीधे खेलें या ऊपर Polity चुनें)।' : 'Note: Road Repair tests numerical Constitution Article sequences (Polity deck loaded below).'}</span>
+              </div>
+            )}
+            <RoadRepairGame
+              isHi={isHi}
+              onFinish={(st) => onSaveStars('repair', st)}
+            />
+          </>
         )}
         {activeMode === 'decode' && (
-          <PictureDecodeGame
-            isHi={isHi}
-            partFilter={partFilter}
-            onFinish={(st) => onSaveStars('decode', st)}
-          />
+          <>
+            {subjectId !== 'polity' && (
+              <div className="ez-greeting-banner" style={{ marginBottom: 12 }}>
+                <Lightbulb size={15} />
+                <span>{isHi ? 'नोट: चित्र डिकोड संविधान अनुच्छेद संख्या पहचानने हेतु है (अन्य विषयों के लिए Flash Cards व Room Sorter चुनें)।' : 'Note: Picture Decode quizzes numerical Constitution Articles (choose Flash Cards or Room Sorter to drill any Subject!).'}</span>
+              </div>
+            )}
+            <PictureDecodeGame
+              isHi={isHi}
+              partFilter={subjectId === 'polity' ? partFilter : 'all'}
+              onFinish={(st) => onSaveStars('decode', st)}
+            />
+          </>
         )}
         {activeMode === 'flash' && (
           <FlashCardsGame
+            key={subjectId}
             isHi={isHi}
+            subjectId={subjectId}
+            customPool={subjectFlatItems}
             partFilter={partFilter}
             hotOnly={hotOnly}
             knownSet={knownSet}
@@ -279,19 +389,22 @@ function HowToPlayCard({ mode, isHi }) {
   );
 }
 
-function RoomSorterGame({ isHi, partFilter, hotOnly, onFinish }) {
-  const houses = useMemo(() => buildSorterHouses(), []);
-  const initialHouse = houses.some((h) => h.id === partFilter) ? partFilter : 'mixed';
+function RoomSorterGame({ isHi, subjectId = 'polity', customHouses, partFilter, hotOnly, onFinish }) {
+  const houses = useMemo(
+    () => (customHouses && customHouses.length ? customHouses : buildSorterHouses()),
+    [customHouses],
+  );
+  const initialHouse = houses.some((h) => h.id === partFilter) ? partFilter : (houses[0]?.id || 'mixed');
   const [houseId, setHouseId] = useState(initialHouse);
   const [hardMode, setHardMode] = useState(false);
   const [roundNonce, setRoundNonce] = useState(1);
 
   React.useEffect(() => {
-    if (partFilter === 'all') setHouseId('mixed');
+    if (partFilter === 'all') setHouseId(houses[0]?.id || 'mixed');
     else if (houses.some((h) => h.id === partFilter)) setHouseId(partFilter);
   }, [partFilter, houses]);
 
-  const activeHouse = useMemo(() => houses.find((h) => h.id === houseId) || houses[0], [houses, houseId]);
+  const activeHouse = useMemo(() => houses.find((h) => h.id === houseId) || houses[0] || { rooms: [] }, [houses, houseId]);
 
   const roundSetup = useMemo(() => {
     const roomsPicked = shuffleList(activeHouse.rooms).slice(0, 4);
@@ -347,7 +460,7 @@ function RoomSorterGame({ isHi, partFilter, hotOnly, onFinish }) {
     if (card.targetRoomId === roomId) {
       setPlaced((prev) => ({ ...prev, [roomId]: [...(prev[roomId] || []), card] }));
       setSelectedCardNo(null);
-      setFeedback({ ok: true, text: `Art. ${card.no}: ${isHi ? card.trickHi : card.trick}` });
+      setFeedback({ ok: true, text: `${card.displayNo || `Art. ${card.no}`}: ${isHi ? card.trickHi : card.trick}` });
     } else {
       setMistakes((m) => m + 1);
       setShakingRoom(roomId);
@@ -355,8 +468,8 @@ function RoomSorterGame({ isHi, partFilter, hotOnly, onFinish }) {
       setFeedback({
         ok: false,
         text: isHi
-          ? `गलत कक्ष! अनुच्छेद ${card.no} ट्रिक: ${card.trickHi}`
-          : `Wrong group for Art. ${card.no} — Trick: ${card.trick}`,
+          ? `गलत कक्ष! ${card.displayNo || `अनुच्छेद ${card.no}`} ट्रिक: ${card.trickHi}`
+          : `Wrong group for ${card.displayNo || `Art. ${card.no}`} — Trick: ${card.trick}`,
       });
     }
   };
@@ -414,7 +527,7 @@ function RoomSorterGame({ isHi, partFilter, hotOnly, onFinish }) {
                 ) : (
                   cardsInRoom.map((c) => (
                     <span key={c.no} className="ez-aqi-pill good">
-                      Art. {c.no} {!hardMode && `· ${(isHi ? c.titleHi : c.title).slice(0, 22)}`}
+                      {c.displayNo || `Art. ${c.no}`} {!hardMode && `· ${(isHi ? c.titleHi : c.title).slice(0, 22)}`}
                     </span>
                   ))
                 )}
@@ -459,7 +572,7 @@ function RoomSorterGame({ isHi, partFilter, hotOnly, onFinish }) {
                   onClick={() => setSelectedCardNo(sel ? null : card.no)}
                   className={`ezl-tray-item${sel ? ' selected' : ''}`}
                 >
-                  <strong>Art. {card.no}</strong>
+                  <strong>{card.displayNo || `Art. ${card.no}`}</strong>
                   {!hardMode && <span>{isHi ? card.titleHi : card.title}</span>}
                 </button>
               );
@@ -794,25 +907,27 @@ function PictureDecodeGame({ isHi, partFilter, onFinish }) {
   );
 }
 
-function FlashCardsGame({ isHi, partFilter, hotOnly, knownSet, onMarkKnown, onFinish }) {
+function FlashCardsGame({ isHi, subjectId = 'polity', customPool, partFilter, hotOnly, knownSet, onMarkKnown, onFinish }) {
   const [nonce, setNonce] = useState(1);
   const [excludeKnown, setExcludeKnown] = useState(false);
 
   const initialDeck = useMemo(() => {
-    let source = hotOnly ? MOST_ASKED_ARTICLES : ALL_ARTICLES;
+    const base = customPool && customPool.length ? customPool : ALL_ARTICLES.map((a) => ({ ...a, displayNo: `Art. ${a.no}` }));
+    let source = hotOnly ? base.filter((a) => a.hot) : base;
+    if (source.length === 0) source = base;
     if (excludeKnown) {
       const unlearned = source.filter((a) => !knownSet.has(a.no));
-      if (unlearned.length >= 4) source = unlearned;
+      if (unlearned.length >= 2) source = unlearned;
     }
     const { items } = pickUnseenBankItems(
       source,
-      8,
-      `arena_flash_${partFilter}_${hotOnly}`,
+      Math.min(8, source.length),
+      `arena_flash_${subjectId}_${partFilter}_${hotOnly}`,
       (a) => a.no,
       partFilter !== 'all' ? (a) => a.partId === partFilter : null,
     );
     return items;
-  }, [nonce, partFilter, hotOnly, excludeKnown, knownSet]);
+  }, [nonce, subjectId, customPool, partFilter, hotOnly, excludeKnown, knownSet]);
 
   const [queue, setQueue] = useState(initialDeck);
   const [flipped, setFlipped] = useState(false);
@@ -839,7 +954,7 @@ function FlashCardsGame({ isHi, partFilter, hotOnly, knownSet, onMarkKnown, onFi
       <div className="ezl-win-panel">
         <StarRow stars={stars} size={22} />
         <h3>{isHi ? 'डेक पूर्ण हुआ!' : 'Flashcard Session Complete!'}</h3>
-        <p className="ez-muted-copy">{cleared} Articles reviewed cleanly ({requeued} repeated).</p>
+        <p className="ez-muted-copy">{cleared} {isHi ? 'कार्ड पूर्ण हुए' : 'cards reviewed cleanly'} ({requeued} repeated).</p>
         <button type="button" className="ez-btn ez-btn-emerald ez-btn-sm" onClick={() => setNonce((n) => n + 1)}>
           <RefreshCw size={14} /> {isHi ? 'नए 8 कार्ड खोलें' : 'Load Fresh 8 Cards'}
         </button>
@@ -869,18 +984,18 @@ function FlashCardsGame({ isHi, partFilter, hotOnly, knownSet, onMarkKnown, onFi
       >
         {!flipped ? (
           <div className="ezl-fc-front">
-            <span className="ez-pyq-exam-tag" style={{ background: `${card.partColor}1c`, color: card.partColor }}>
-              Part {card.partRoman} · {isHi ? card.partTitleHi : card.partTitle}
+            <span className="ez-pyq-exam-tag" style={{ background: `${card.partColor || '#1d4ed8'}1c`, color: card.partColor || '#1d4ed8' }}>
+              {card.partRoman || ''} · {isHi ? card.partTitleHi : card.partTitle}
             </span>
-            <div className="ezl-fc-number">Art. {card.no}</div>
+            <div className="ezl-fc-number">{card.displayNo || `Art. ${card.no}`}</div>
             <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.88rem' }}>
-              {isHi ? 'नियम दोहराएँ, फिर उत्तर देखने के लिए कार्ड पर क्लिक करें।' : 'Recall the constitutional provision, then click to reveal the answer.'}
+              {isHi ? 'नियम व मुख्य तथ्य याद करें, फिर उत्तर देखने के लिए कार्ड पर क्लिक करें।' : 'Recall the key fact & memory rule, then click to flip the answer.'}
             </p>
           </div>
         ) : (
           <div className="ezl-fc-back">
-            <span className="ezl-art-badge" style={{ color: card.partColor, borderColor: `${card.partColor}55` }}>
-              Article {card.no}
+            <span className="ezl-art-badge" style={{ color: card.partColor || '#1d4ed8', borderColor: `${card.partColor || '#1d4ed8'}55` }}>
+              {card.displayNo || `Article ${card.no}`}
             </span>
             <h4 style={{ margin: '6px 0 4px', fontSize: '1.08rem' }}>{isHi ? card.titleHi : card.title}</h4>
             <p className="ez-muted-copy" style={{ margin: '0 0 10px', fontSize: '0.88rem', lineHeight: 1.5 }}>

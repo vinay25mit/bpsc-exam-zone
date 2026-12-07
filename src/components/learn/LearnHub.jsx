@@ -38,7 +38,8 @@ import {
   setKnownArticle,
   toggleKnownArticle,
 } from '../../utils/learnStorage';
-import ConstitutionDirectory from './ConstitutionDirectory';
+import SubjectEncyclopedia from './SubjectEncyclopedia';
+import { SUBJECT_CATALOG } from '../../data/subjects/subjectCatalog';
 import ArticleArena from './ArticleArena';
 import DynastyFamilyTrees from './DynastyFamilyTrees';
 import EmpireMapExplorer from './EmpireMapExplorer';
@@ -59,8 +60,12 @@ export default function LearnHub({
     if (!clean) return { tab: 'overview', param: '' };
     const [tabRaw, ...rest] = clean.split('/');
     const param = rest.join('/');
-    if (tabRaw === 'articles') return { tab: 'articles', param };
-    if (tabRaw === 'arena' || tabRaw === 'game') return { tab: 'arena', param };
+    if (tabRaw === 'subjects') {
+      const [subjectId = null, subSectionId = null] = rest;
+      return { tab: 'subjects', param, subjectId, subSectionId };
+    }
+    if (tabRaw === 'articles') return { tab: 'articles', param, subjectId: 'polity', subSectionId: 'articles' };
+    if (tabRaw === 'arena' || tabRaw === 'game') return { tab: 'arena', param, subjectId: param || 'polity' };
     if (tabRaw === 'trees') return { tab: 'trees', param };
     if (tabRaw === 'map') return { tab: 'map', param };
     return { tab: 'overview', param: '' };
@@ -144,7 +149,7 @@ export default function LearnHub({
 
   const navItems = [
     { id: 'overview', label: 'Overview', labelHi: 'मुख्य पृष्ठ', icon: Compass },
-    { id: 'articles', label: 'Articles Directory', labelHi: 'अनुच्छेद निर्देशिका', icon: BookMarked },
+    { id: 'subjects', label: 'Subjects Hub', labelHi: 'सभी विषय एवं खंड', icon: BookMarked },
     { id: 'arena', label: 'Practice Arena', labelHi: 'अभ्यास अखाड़ा', icon: Gamepad2 },
     { id: 'trees', label: 'Family Trees', labelHi: 'वंश वृक्ष', icon: GitFork },
     { id: 'map', label: 'Empire Map', labelHi: 'साम्राज्य मानचित्र', icon: MapIcon },
@@ -172,7 +177,7 @@ export default function LearnHub({
       <nav className="ez-pyq-tabs ezl-main-tabs" aria-label="Learn Modules">
         {navItems.map((item) => {
           const Icon = item.icon;
-          const active = parsed.tab === item.id;
+          const active = parsed.tab === item.id || (item.id === 'subjects' && parsed.tab === 'articles');
           return (
             <button
               key={item.id}
@@ -188,14 +193,20 @@ export default function LearnHub({
       </nav>
 
       {/* ACTIVE SUB-VIEW */}
-      {parsed.tab === 'articles' && (
-        <ConstitutionDirectory
+      {(parsed.tab === 'subjects' || parsed.tab === 'articles') && (
+        <SubjectEncyclopedia
           lang={lang}
           knownSet={knownSet}
           onToggleKnown={handleToggleKnown}
-          initialArticleNo={parsed.param || null}
-          onClearInitialArticle={() => goTab('articles')}
-          onOpenArena={() => goTab('arena')}
+          initialSubjectId={parsed.tab === 'articles' ? 'polity' : (parsed.subjectId || null)}
+          initialSubSectionId={parsed.tab === 'articles' ? 'articles' : (parsed.subSectionId || null)}
+          initialItemNo={parsed.tab === 'articles' ? (parsed.param || null) : null}
+          onNavigateSubject={(subjId, subId) => {
+            if (!subjId) goTab('subjects');
+            else if (subId) goTab('subjects', `${subjId}/${subId}`);
+            else goTab('subjects', subjId);
+          }}
+          onOpenArena={(subjId) => goTab('arena', subjId || '')}
         />
       )}
 
@@ -204,6 +215,7 @@ export default function LearnHub({
           lang={lang}
           arenaProgress={arenaProgress}
           knownSet={knownSet}
+          initialSubjectId={parsed.subjectId || 'polity'}
           onSaveStars={handleSaveArenaStars}
           onMarkKnown={handleMarkKnown}
         />
@@ -289,12 +301,12 @@ export default function LearnHub({
 
               <div className="ezl-kpi-grid-2x2">
                 <div className="ez-pyq-stat">
-                  <strong>{ALL_ARTICLES.length}</strong>
-                  <span>{isHi ? 'अनुच्छेद' : 'Articles'}</span>
+                  <strong>{SUBJECT_CATALOG.length}</strong>
+                  <span>{isHi ? 'संपूर्ण विषय' : 'Subjects'}</span>
                 </div>
                 <div className="ez-pyq-stat">
-                  <strong>{CONSTITUTION_PARTS.length}</strong>
-                  <span>{isHi ? 'पड़ाव' : 'Stations'}</span>
+                  <strong>{ALL_ARTICLES.length}+</strong>
+                  <span>{isHi ? 'अनुच्छेद व तथ्य' : 'Articles & Notes'}</span>
                 </div>
                 <div className="ez-pyq-stat">
                   <strong>{DYNASTY_TREES.length}</strong>
@@ -307,8 +319,8 @@ export default function LearnHub({
               </div>
 
               <div className="ezl-stat-actions">
-                <button type="button" className="ez-btn ez-btn-primary ez-btn-sm" onClick={() => goTab('articles')}>
-                  <BookOpen size={14} /> {isHi ? 'रोडमैप खोलें' : 'Open Roadmap'}
+                <button type="button" className="ez-btn ez-btn-primary ez-btn-sm" onClick={() => goTab('subjects')}>
+                  <BookOpen size={14} /> {isHi ? 'विषय चुनें' : 'Pick Subject'}
                 </button>
                 <button type="button" className="ez-btn ez-btn-emerald ez-btn-sm" onClick={() => goTab('arena')}>
                   <Gamepad2 size={14} /> {isHi ? `अखाड़ा (${totalArenaStars}/12 ★)` : `Arena (${totalArenaStars}/12 ★)`}
@@ -367,18 +379,69 @@ export default function LearnHub({
             </section>
           )}
 
+          {/* Clean 8-Subject Selector Card Shelf (select a subject -> focus only on it!) */}
+          <section className="ez-card">
+            <div className="ez-pyq-hero-head" style={{ marginBottom: 12 }}>
+              <div>
+                <h2 style={{ margin: '0 0 2px', fontSize: '1.12rem', display: 'flex', alignItems: 'center', gap: 7 }}>
+                  <BookMarked size={17} color="#1d4ed8" />{' '}
+                  {isHi ? 'विषयवार स्मार्ट विश्वकोश (केवल 1 विषय चुनें)' : 'Focused Subject Hubs (Click Any Subject or Sub-Section)'}
+                </h2>
+                <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.82rem' }}>
+                  {isHi
+                    ? 'सरल व स्पष्ट अध्ययन हेतु एक समय में केवल चयनित विषय और उसका उप-खंड खुलता है।'
+                    : 'Choose a dedicated Subject or Sub-Section — Constitution, Amendments, Wars, Rulers, Rivers, Passes, Grasslands, Parks, Bihar 38 Districts & Plans.'}
+                </p>
+              </div>
+              <button type="button" className="ez-btn ez-btn-primary ez-btn-sm" onClick={() => goTab('subjects')}>
+                {isHi ? 'सभी विषय देखें' : 'Browse All Subjects'} <ArrowRight size={13} />
+              </button>
+            </div>
+
+            <div className="ezl-stations-index-grid">
+              {SUBJECT_CATALOG.map((subj) => (
+                <div
+                  key={subj.id}
+                  className="ezl-station-mini-card"
+                  style={{ borderLeft: `4px solid ${subj.color}`, alignItems: 'flex-start' }}
+                >
+                  <div className="ezl-smc-top" style={{ width: '100%' }}>
+                    <span className="ez-pyq-exam-tag" style={{ background: `${subj.color}18`, color: subj.color }}>{subj.examWeight}</span>
+                    <button type="button" className="ezl-jump-chip" onClick={() => goTab('subjects', `${subj.id}/${subj.subSections[0]?.id}`)}>
+                      {isHi ? 'खोलें →' : 'Open →'}
+                    </button>
+                  </div>
+                  <strong style={{ marginTop: 4 }}>{isHi ? subj.titleHi : subj.title}</strong>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginTop: 6 }}>
+                    {subj.subSections.slice(0, 3).map((sub) => (
+                      <button
+                        key={sub.id}
+                        type="button"
+                        className="ezl-jump-chip"
+                        style={{ fontSize: '0.68rem', padding: '2px 7px' }}
+                        onClick={() => goTab('subjects', `${subj.id}/${sub.id}`)}
+                      >
+                        {sub.roman}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
           {/* Four Interactive Modules Grid using .ez-card with clean left border accent */}
           <div className="ezl-modules-grid">
-            <button type="button" className="ez-card ez-pyq-paper-card ezl-module-tile" style={{ '--pyq-accent': '#1d4ed8' }} onClick={() => goTab('articles')}>
+            <button type="button" className="ez-card ez-pyq-paper-card ezl-module-tile" style={{ '--pyq-accent': '#1d4ed8' }} onClick={() => goTab('subjects', 'polity/articles')}>
               <div className="ez-pyq-card-top">
                 <span className="ezl-icon-badge" style={{ background: 'rgba(29,78,216,0.12)', color: '#1d4ed8' }}><BookMarked size={18} /></span>
-                <span className="ez-aqi-pill info">{CONSTITUTION_PARTS.length} Stations</span>
+                <span className="ez-aqi-pill info">{CONSTITUTION_PARTS.length} Stations · {SUBJECT_CATALOG.length} Subjs</span>
               </div>
-              <h3 className="ez-pyq-card-title">{isHi ? 'संविधान अनुच्छेद रोडमैप' : 'Constitution Article Directory'}</h3>
+              <h3 className="ez-pyq-card-title">{isHi ? 'सभी विषय एवं संविधान रोडमैप' : 'Subject Hubs & Constitution'}</h3>
               <p className="ez-muted-copy" style={{ margin: 0, fontSize: '0.82rem' }}>
-                {isHi ? '16 भाग, ग्रुप ट्रिक, तालिका व खोज फ़िल्टर के साथ।' : 'Searchable roadmap + Exam Table across all 16 Parts with memory tricks.'}
+                {isHi ? 'संविधान के 16 भाग, संशोधन, इतिहास (युद्ध/राजा), भूगोल, विज्ञान व बिहार।' : 'Open one Subject & Sub-Section at a time across Polity, History, Geo, Bihar & Science.'}
               </p>
-              <span className="ezl-tile-link">{isHi ? 'रोडमैप खोलें' : 'Explore Directory'} <ArrowRight size={13} /></span>
+              <span className="ezl-tile-link">{isHi ? 'विषय खोलें' : 'Explore Encyclopedia'} <ArrowRight size={13} /></span>
             </button>
 
             <button type="button" className="ez-card ez-pyq-paper-card ezl-module-tile" style={{ '--pyq-accent': '#0e7c3a' }} onClick={() => goTab('arena')}>
