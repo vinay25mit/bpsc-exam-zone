@@ -1,5 +1,11 @@
 // Art, Culture, 44 UNESCO Sites & Master Revision Databases (Books, Travellers, Inscriptions, Treaties)
-// Prefix keys: CULT-
+// Prefix keys: CULT-, CULT2-
+import { EXPORT_CULTURE_EXTRA_BY_SUBSECTION } from './modules/culture200';
+
+function withExtraClusters(sub) {
+  const extra = EXPORT_CULTURE_EXTRA_BY_SUBSECTION[sub.id];
+  return extra && extra.length ? { ...sub, clusters: [...sub.clusters, ...extra] } : sub;
+}
 
 const UNESCO_SITES_SUBSECTION = {
   id: 'unesco-sites',
@@ -162,5 +168,5 @@ export default {
     TEMPLES_ARTS_SUBSECTION,
     BOOKS_TRAVELLERS_SUBSECTION,
     INSCRIPTIONS_TREATIES_SUBSECTION,
-  ],
+  ].map(withExtraClusters),
 };

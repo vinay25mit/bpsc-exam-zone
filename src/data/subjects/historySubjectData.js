@@ -1,7 +1,25 @@
 // Indian History Complete Zero-Omission Dataset
 // Sub-Sections: 1. Wars & Battles, 2. Rulers & Personalities, 3. Treaties & Acts,
 // 4. All Dates & Chronology, 5. Capitals & Key Sites, 6. Ancient Systems, 7. Medieval Systems, 8. Modern Reforms/INC/Press
-// Prefix keys: WAR-, KING-, TR-, DATE-, SITE-, ANC-, MED-, MOD-
+// Prefix keys: WAR-, KING-, TR-, DATE-, SITE-, ANC-, MED-, MOD-, HISA-, ANC2-, MED2-, MED2B-, MOD4-, MOD4B-
+import { EXPORT_HISTORY_ATLAS_CLUSTERS } from './modules/historyAtlases250';
+import { ANCIENT_CLUSTERS } from './modules/ancientHistory200';
+import { MEDIEVAL_CLUSTERS } from './modules/medievalHistory200';
+import { MEDIEVAL_TAIL_CLUSTERS } from './modules/medievalHistoryTail';
+import { MODERN_CLUSTERS } from './modules/modernIndia400';
+import { MODERN_TAIL_CLUSTERS } from './modules/modernIndiaTail';
+
+const HISTORY_EXTRA_MAP = {
+  ...EXPORT_HISTORY_ATLAS_CLUSTERS,
+  ancient: ANCIENT_CLUSTERS,
+  medieval: [...MEDIEVAL_CLUSTERS, ...MEDIEVAL_TAIL_CLUSTERS],
+  modern: [...MODERN_CLUSTERS, ...MODERN_TAIL_CLUSTERS],
+};
+
+function withExtraClusters(sub) {
+  const extra = HISTORY_EXTRA_MAP[sub.id];
+  return extra && extra.length ? { ...sub, clusters: [...sub.clusters, ...extra] } : sub;
+}
 
 const WARS_SUBSECTION = {
   id: 'wars',
@@ -389,5 +407,5 @@ export default {
     ANCIENT_SUBSECTION,
     MEDIEVAL_SUBSECTION,
     MODERN_SUBSECTION,
-  ],
+  ].map(withExtraClusters),
 };

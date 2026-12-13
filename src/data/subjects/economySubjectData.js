@@ -1,6 +1,13 @@
 // Indian & Bihar Economy Subject Dataset — Individual Plans & Granular Cards
 // Prefix keys: ECO-
 
+import { EXPORT_ECONOMY_EXTRA_BY_SUBSECTION } from './modules/economy200';
+
+function withExtraClusters(sub) {
+  const extra = EXPORT_ECONOMY_EXTRA_BY_SUBSECTION[sub.id];
+  return extra && extra.length ? { ...sub, clusters: [...sub.clusters, ...extra] } : sub;
+}
+
 const FIVE_YEAR_PLANS_SUBSECTION = {
   id: 'five-year-plans',
   roman: 'PLANS',
@@ -161,5 +168,5 @@ export default {
     BANKING_RBI_SUBSECTION,
     FISCAL_CURVES_SUBSECTION,
     POVERTY_BIHAR_BUDGET_SUBSECTION,
-  ],
+  ].map(withExtraClusters),
 };

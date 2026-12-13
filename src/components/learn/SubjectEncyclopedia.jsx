@@ -79,6 +79,7 @@ export default function SubjectEncyclopedia({
   const [sortBy, setSortBy] = useState('order'); // 'order' | 'hot' | 'pending'
   const [viewLayout, setViewLayout] = useState('cards'); // 'cards' | 'table'
   const [collapsedClusters, setCollapsedClusters] = useState(() => new Set());
+  const [tablePage, setTablePage] = useState(1);
   const [readerKey, setReaderKey] = useState(initialItemNo || null);
 
   // Sync URL prop changes cleanly
@@ -209,6 +210,29 @@ export default function SubjectEncyclopedia({
 
   const hasActiveFilters = Boolean(search.trim() || clusterFilter !== 'all' || onlyHot || statusFilter !== 'all' || sortBy !== 'order');
 
+  // Auto-collapse trailing clusters on large sub-sections (>48 cards) unless searching/filtering
+  useEffect(() => {
+    setTablePage(1);
+    if (!subjectData?.subSections) return;
+    const scope = selectedSubId && selectedSubId !== 'all'
+      ? subjectData.subSections.filter((s) => s.id === selectedSubId)
+      : subjectData.subSections;
+    const total = scope.reduce((n, s) => n + (s.clusters || []).reduce((cn, c) => cn + (c.items?.length || 0), 0), 0);
+    if (total > 48) {
+      const allIds = scope.flatMap((s) => (s.clusters || []).map((c) => c.id));
+      setCollapsedClusters(new Set(allIds.slice(1)));
+    } else {
+      setCollapsedClusters(new Set());
+    }
+  }, [subjectData, selectedSubId]);
+
+  useEffect(() => {
+    setTablePage(1);
+    if (hasActiveFilters) {
+      setCollapsedClusters(new Set());
+    }
+  }, [search, clusterFilter, onlyHot, statusFilter, sortBy, hasActiveFilters]);
+
   const clearFilters = () => {
     setSearch('');
     setClusterFilter('all');
@@ -225,6 +249,20 @@ export default function SubjectEncyclopedia({
       return next;
     });
   };
+
+  const allClusterIds = useMemo(
+    () => filteredGroups.flatMap((s) => (s.clusters || []).map((c) => c.id)),
+    [filteredGroups],
+  );
+  const expandAllClusters = () => setCollapsedClusters(new Set());
+  const collapseAllClusters = () => setCollapsedClusters(new Set(allClusterIds));
+  const TABLE_PAGE_SIZE = 60;
+  const totalTablePages = Math.max(1, Math.ceil(filteredFlat.length / TABLE_PAGE_SIZE));
+  const pagedTableItems = useMemo(() => {
+    const safePage = Math.min(tablePage, totalTablePages);
+    const start = (safePage - 1) * TABLE_PAGE_SIZE;
+    return filteredFlat.slice(start, start + TABLE_PAGE_SIZE);
+  }, [filteredFlat, tablePage, totalTablePages]);
 
   const selectSubject = (subjectId, subId = null) => {
     if (onNavigateSubject) onNavigateSubject(subjectId, subId);
@@ -507,6 +545,17 @@ export default function SubjectEncyclopedia({
                 </div>
 
                 <div className="ezl-layout-switch">
+                  {viewLayout === 'cards' && allClusterIds.length > 1 && (
+                    <button
+                      type="button"
+                      className="ezl-toggle-pill"
+                      onClick={collapsedClusters.size >= allClusterIds.length / 2 ? expandAllClusters : collapseAllClusters}
+                    >
+                      {collapsedClusters.size >= allClusterIds.length / 2
+                        ? (isHi ? 'सभी खोलें' : 'Expand All Chapters')
+                        : (isHi ? 'सभी समेटें' : 'Collapse All')}
+                    </button>
+                  )}
                   <button
                     type="button"
                     className={`ezl-toggle-pill${viewLayout === 'cards' ? ' active' : ''}`}
@@ -547,7 +596,7 @@ export default function SubjectEncyclopedia({
                     </tr>
                   </thead>
                   <tbody>
-                    {filteredFlat.map((item) => {
+                    {pagedTableItems.map((item) => {
                       const isKnown = knownSet.has(item.no);
                       return (
                         <tr key={item.no} onClick={() => setReaderKey(item.no)} className="ezl-table-row">
@@ -585,6 +634,29 @@ export default function SubjectEncyclopedia({
                   </tbody>
                 </table>
               </div>
+              {totalTablePages > 1 && (
+                <div className="ezl-table-pager">
+                  <button
+                    type="button"
+                    className="ez-btn ez-btn-outline ez-btn-sm"
+                    disabled={tablePage <= 1}
+                    onClick={() => setTablePage((p) => Math.max(1, p - 1))}
+                  >
+                    <ChevronLeft size={14} /> {isHi ? 'पिछला' : 'Prev'}
+                  </button>
+                  <span className="ez-muted-copy" style={{ fontSize: '0.82rem', fontWeight: 600 }}>
+                    {isHi ? `पृष्ठ ${tablePage} / ${totalTablePages}` : `Page ${tablePage} of ${totalTablePages} (${filteredFlat.length} topics)`}
+                  </span>
+                  <button
+                    type="button"
+                    className="ez-btn ez-btn-outline ez-btn-sm"
+                    disabled={tablePage >= totalTablePages}
+                    onClick={() => setTablePage((p) => Math.min(totalTablePages, p + 1))}
+                  >
+                    {isHi ? 'अगला' : 'Next'} <ChevronRight size={14} />
+                  </button>
+                </div>
+              )}
             </div>
           ) : (
             <div className="ezl-stations-stack">
@@ -630,9 +702,9 @@ export default function SubjectEncyclopedia({
                               onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') toggleCluster(cluster.id); }}
                             >
                               <div className="ezl-cs-title">
-                                <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                                <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                                   <strong>{isHi ? cluster.titleHi : cluster.title}</strong>
-                                  <span>{cluster.rangeLabel}</span>
+                                  <span>{cluster.rangeLabel} · {cluster.items.length} {isHi ? 'टॉपिक' : 'topics'}</span>
                                 </div>
                                 {isCollapsed ? <ChevronDown size={16} /> : <ChevronUp size={16} />}
                               </div>

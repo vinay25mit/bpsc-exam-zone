@@ -2,6 +2,22 @@
 // Complete 38 Individual District Cards Across All 9 Divisions!
 // Prefix keys: BIH-
 
+import { EXPORT_BIHAR_EXTRA_BY_SUBSECTION } from './modules/bihar400';
+import { BIHAR_CULTURE_ECON_TAIL_CLUSTERS } from './modules/biharCultureEconTail';
+
+const BIHAR_EXTRA_MAP = {
+  ...EXPORT_BIHAR_EXTRA_BY_SUBSECTION,
+  'bihar-culture-econ': [
+    ...(EXPORT_BIHAR_EXTRA_BY_SUBSECTION['bihar-culture-econ'] || []),
+    ...BIHAR_CULTURE_ECON_TAIL_CLUSTERS,
+  ],
+};
+
+function withExtraClusters(sub) {
+  const extra = BIHAR_EXTRA_MAP[sub.id];
+  return extra && extra.length ? { ...sub, clusters: [...sub.clusters, ...extra] } : sub;
+}
+
 const BIHAR_DISTRICTS_SUBSECTION = {
   id: 'bihar-districts',
   roman: '38 DIST',
@@ -246,5 +262,5 @@ export default {
     BIHAR_GEO_RIVERS_SUBSECTION,
     BIHAR_HISTORY_REVOLT_SUBSECTION,
     BIHAR_CULTURE_ECON_SUBSECTION,
-  ],
+  ].map(withExtraClusters),
 };

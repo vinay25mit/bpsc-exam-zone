@@ -1,5 +1,20 @@
 // General Science & Space/Tech Subject Dataset (Physics, Chemistry, Biology, ISRO/DRDO)
-// Prefix keys: PHY-, CHEM-, BIO-, TECH-
+// Prefix keys: PHY-, CHEM-, BIO-, SCIBIO-, TECH-, SCI4-, SCI4B-
+import { EXPORT_SCIENCE_EXTRA_BY_SUBSECTION } from './modules/science400';
+import { SPACE_DEFENCE_TAIL_CLUSTERS } from './modules/scienceSpaceDefenceTail';
+
+const SCIENCE_EXTRA_MAP = {
+  ...EXPORT_SCIENCE_EXTRA_BY_SUBSECTION,
+  'space-defence': [
+    ...(EXPORT_SCIENCE_EXTRA_BY_SUBSECTION['space-defence'] || []),
+    ...SPACE_DEFENCE_TAIL_CLUSTERS,
+  ],
+};
+
+function withExtraClusters(sub) {
+  const extra = SCIENCE_EXTRA_MAP[sub.id];
+  return extra && extra.length ? { ...sub, clusters: [...sub.clusters, ...extra] } : sub;
+}
 
 const PHYSICS_SUBSECTION = {
   id: 'physics',
@@ -167,5 +182,5 @@ export default {
     CHEMISTRY_SUBSECTION,
     BIOLOGY_SUBSECTION,
     SPACE_DEFENCE_SUBSECTION,
-  ],
+  ].map(withExtraClusters),
 };

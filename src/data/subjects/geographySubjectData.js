@@ -1,5 +1,11 @@
 // World, Indian & Bihar Geography Subject Dataset — Granular Exam Cards
-// Prefix keys: RIV-, MTN-, PASS-, GRASS-, DAM-, GEO- to guarantee zero ID collisions.
+// Prefix keys: RIV-, MTN-, PASS-, GRASS-, DAM-, GEO-, OCE-, GEO4- to guarantee zero ID collisions.
+import { EXPORT_GEO_EXTRA_BY_SUBSECTION } from './modules/geography400';
+
+function withExtraClusters(sub) {
+  const extra = EXPORT_GEO_EXTRA_BY_SUBSECTION[sub.id];
+  return extra && extra.length ? { ...sub, clusters: [...sub.clusters, ...extra] } : sub;
+}
 
 const RIVERS_SUBSECTION = {
   id: 'rivers',
@@ -307,5 +313,5 @@ export default {
     DAMS_LAKES_SUBSECTION,
     UNIVERSE_OCEAN_SUBSECTION,
     FRONTIERS_MINERALS_SUBSECTION,
-  ],
+  ].map(withExtraClusters),
 };

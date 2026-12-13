@@ -1,5 +1,11 @@
 // Environment, National Parks, Biosphere Reserves & Ramsar Wetlands Dataset — Granular Cards
-// Prefix keys: PARK-, BIO-, ENV-
+// Prefix keys: PARK-, BIO-, ENV-, ENV2-
+import { EXPORT_ENVIRONMENT_EXTRA_BY_SUBSECTION } from './modules/environment200';
+
+function withExtraClusters(sub) {
+  const extra = EXPORT_ENVIRONMENT_EXTRA_BY_SUBSECTION[sub.id];
+  return extra && extra.length ? { ...sub, clusters: [...sub.clusters, ...extra] } : sub;
+}
 
 const PARKS_TIGERS_SUBSECTION = {
   id: 'parks-tigers',
@@ -133,5 +139,5 @@ export default {
     PARKS_TIGERS_SUBSECTION,
     BIOSPHERE_RAMSAR_SUBSECTION,
     TREATIES_ECOLOGY_SUBSECTION,
-  ],
+  ].map(withExtraClusters),
 };

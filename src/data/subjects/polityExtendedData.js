@@ -1,4 +1,9 @@
 import { CONSTITUTION_PARTS } from '../constitutionArticles';
+import {
+  POLITY_HISTORICAL_ASSEMBLY_CLUSTERS,
+  POLITY_EXTRA_AMENDMENTS_ITEMS,
+  POLITY_EXECUTIVE_PARLIAMENT_JUDICIARY_CLUSTERS,
+} from './modules/polityExpanded400';
 
 // Wrap existing 16-station Constitution Articles directly as Sub-Section 1 ('articles')
 // (preserves raw article numbers like '1', '21A', '356' cleanly with existing Learn Hub links & progress),
@@ -454,6 +459,15 @@ const AMENDMENTS_SUBSECTION = {
         },
       ],
     },
+    {
+      id: 'amend-extra-complete-bank',
+      title: 'Comprehensive Historical, Statehood & Structural Amendments (2nd to 98th Deep Bank)',
+      titleHi: 'सभी महत्वपूर्ण अतिरिक्त संविधान संशोधन (2nd से 98th तक — एक-एक संशोधन अलग कार्ड)',
+      rangeLabel: '59 Individual Amendments',
+      hook: 'Every statehood Act (13th Nagaland, 22nd Meghalaya, 53rd Mizoram, 55th Arunachal), 78th Bihar Land Laws, 94th Bihar Tribal Exemption & 98th Art 371J!',
+      hookHi: 'प्रत्येक विशेष राज्य (13वां नागालैंड से 98वां कर्नाटक), 78वां बिहार भूमि कानून व 94वां बिहार अनु. 164 अपवाद!',
+      items: POLITY_EXTRA_AMENDMENTS_ITEMS,
+    },
   ],
 };
 
@@ -506,6 +520,7 @@ const SCHEDULES_SOURCES_SUBSECTION = {
         { no: 'SRC-OTHERS', displayNo: '5 Nations', hot: true, metaTag: 'USSR/FR/DE/SA/JP', title: 'USSR (Duties/Justice), France (Republic), Germany (Emergency), SA (Art 368), Japan', titleHi: 'रूस (मूल कर्तव्य), फ्रांस (गणतंत्र/बंधुत्व), जर्मनी (आपातकाल), दक्षिण अफ्रीका (368), जापान', summary: 'USSR: Fundamental Duties (51A) + Social/Econ/Pol Justice; France: Republic + Liberty-Equality-Fraternity; Weimar Germany: FR Suspension in Emergency; South Africa: Art 368 Amendment + RS election; Japan: Procedure Established by Law (Art 21).', summaryHi: 'सोवियत रूस: कर्तव्य व न्याय; फ्रांस: गणतंत्र, स्वतंत्रता-समानता-बंधुत्व; जर्मनी: आपातकाल में FR निलंबन; द. अफ्रीका: संशोधन (368) व RS चुनाव; जापान: विधि द्वारा स्थापित प्रक्रिया।', trick: 'RUssian Duty | FRench Fraternity | GErmany Emergency | SA 368 Amend | Japan Law!', trickHi: 'रूस=कर्तव्य; फ्रांस=गणतंत्र-बंधुत्व; जर्मनी=आपातकाल; द.अफ्रीका=संशोधन 368!' },
       ],
     },
+    ...POLITY_HISTORICAL_ASSEMBLY_CLUSTERS,
   ],
 };
 
@@ -576,6 +591,7 @@ const BODIES_CASES_SUBSECTION = {
         { no: 'BODY-PARL-MOTIONS', displayNo: 'Zero Hour & Motions', hot: true, metaTag: 'Parliamentary Rules', title: 'Question Hour, Zero Hour (1962 Indian Innovation!), Adjournment, Censure & No-Confidence', titleHi: 'प्रश्नकाल, शून्यकाल (1962 भारतीय देन), स्थगन, निंदा व अविश्वास प्रस्ताव (अनु. 75)', summary: 'Question Hour (11 AM–12 PM): Starred (oral + supplementaries!), Unstarred (written), Short Notice. ZERO HOUR (12–1 PM immediately after QH): INFORMAL & strictly INDIAN parliamentary innovation since 1962 (NOT mentioned in Rules)! NO-CONFIDENCE MOTION: LS ONLY! Needs 50 members support; needs NO reasons stated; removes entire Council of Ministers (Art 75)! CENSURE MOTION: needs specific reason; against 1 Minister/Policy! CUT MOTIONS (Money/Demands): Policy Cut (reduce to ₹1!), Economy Cut, Token Cut (reduce by ₹100!).', summaryHi: 'प्रश्नकाल (11 बजे: तारांकित=मौखिक व पूरक प्रश्न!); शून्यकाल (12 बजे: 1962 से पूर्णतः भारतीय नवाचार, नियमों में दर्ज नहीं!); अविश्वास प्रस्ताव (केवल लोकसभा में 50 समर्थन, कारण आवश्यक नहीं); कटौती प्रस्ताव: नीति कटौती (₹1), टोकन कटौती (₹100)!', trick: 'Zero Hour = Indian Innovation (Not in Rules)! No-Confidence = LS Only + 50 MPs + Zero Reason! Policy Cut = ₹1, Token = ₹100!', trickHi: 'शून्यकाल=भारतीय देन; अविश्वास=केवल LS में 50 सांसद; नीति कटौती=₹1, सांकेतिक कटौती=₹100!' },
       ],
     },
+    ...POLITY_EXECUTIVE_PARLIAMENT_JUDICIARY_CLUSTERS,
   ],
 };
 
