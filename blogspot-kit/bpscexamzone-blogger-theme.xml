@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' expr:dir='data:blog.languageDirection' lang='en' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='UTF-8'/>
+  <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
+  <title><data:view.title.escaped/></title>
+  <b:include data='blog' name='all-head-content'/>
+  <link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;display=swap' rel='stylesheet'/>
+
+  <!-- PASTE GOOGLE ADSENSE AUTO-ADS SCRIPT TAG HERE AFTER APPROVAL -->
+
+  <b:skin><![CDATA[
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --brand: #1d4ed8; --accent: #059669; --border: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .site-header { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #ffffff; padding: 18px 20px; border-bottom: 3px solid #10b981; }
+    .header-inner { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .site-brand { font-size: 24px; font-weight: 800; color: #ffffff; margin: 0; }
+    .site-tagline { font-size: 13px; color: #cbd5e1; margin: 2px 0 0; }
+    .app-cta-btn { display: inline-block; padding: 10px 18px; border-radius: 8px; background: #10b981; color: #0f172a !important; font-weight: 800; font-size: 14px; text-decoration: none !important; }
+    .nav-bar { background: #ffffff; border-bottom: 1px solid var(--border); padding: 10px 20px; }
+    .nav-inner { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; font-weight: 600; }
+    .nav-inner a { color: #1e293b; }
+    .ad-slot { max-width: 1120px; margin: 16px auto 0; padding: 10px; text-align: center; min-height: 20px; }
+    .page-wrap { max-width: 1120px; margin: 22px auto 40px; padding: 0 18px; display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 24px; align-items: start; }
+    .post-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
+    .post-title { margin: 0 0 8px; font-size: 22px; line-height: 1.3; color: #0f172a; }
+    .post-meta { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+    .sidebar-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin-bottom: 18px; }
+    .sidebar-box h3 { margin: 0 0 10px; font-size: 15px; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+    .site-footer { background: #0f172a; color: #cbd5e1; padding: 26px 20px; text-align: center; font-size: 13px; }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin-bottom: 10px; }
+    .footer-links a { color: #93c5fd; font-weight: 600; }
+    @media (max-width: 860px) { .page-wrap { grid-template-columns: 1fr; } }
+  ]]></b:skin>
+</head>
+<body>
+  <header class='site-header'>
+    <div class='header-inner'>
+      <div>
+        <h1 class='site-brand'><a expr:href='data:blog.homepageUrl' style='color:#ffffff;text-decoration:none;'><data:blog.title/></a></h1>
+        <p class='site-tagline'>Free Bilingual BPSC, UPSC, Bihar SI &amp; SSC Exam Notes, PYQs &amp; Interactive Practice</p>
+      </div>
+      <a class='app-cta-btn' href='https://vinay25mit.github.io/bpsc-exam-zone/' rel='noopener' target='_blank'>🚀 Open Interactive Practice App</a>
+    </div>
+  </header>
+
+  <nav class='nav-bar'>
+    <div class='nav-inner'>
+      <a expr:href='data:blog.homepageUrl'>Home</a>
+      <a href='https://vinay25mit.github.io/bpsc-exam-zone/' rel='noopener' target='_blank'>Interactive App (3,821 Topics)</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Bihar%20Special"'>Bihar Special</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Indian%20History"'>History</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Polity"'>Polity</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Geography"'>Geography</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/General%20Science"'>Science</a>
+      <a expr:href='data:blog.homepageUrl + "search/label/Economy"'>Economy</a>
+    </div>
+  </nav>
+
+  <!-- HEADER ADSENSE SLOT -->
+  <div class='ad-slot'>
+    <!-- PASTE HEADER RESPONSIVE ADSENSE AD CODE HERE -->
+  </div>
+
+  <div class='page-wrap'>
+    <main>
+      <b:section id='main-content' showaddelement='yes'>
+        <b:widget id='Blog1' locked='false' title='Blog Posts' type='Blog' version='2'>
+          <b:includable id='main'>
+            <b:loop values='data:posts' var='post'>
+              <article class='post-card'>
+                <h2 class='post-title'>
+                  <a expr:href='data:post.url'><data:post.title/></a>
+                </h2>
+                <div class='post-meta'>
+                  Published on <data:post.date/>
+                  <b:if cond='data:post.labels'>
+                    &#160;&#183;&#160;
+                    <b:loop values='data:post.labels' var='label'>
+                      <a expr:href='data:label.url' style='background:#eff6ff;color:#1d4ed8;padding:2px 8px;border-radius:999px;font-weight:600;margin-right:4px;'><data:label.name/></a>
+                    </b:loop>
+                  </b:if>
+                </div>
+                <div class='post-body'>
+                  <b:if cond='data:view.isMultipleItems'>
+                    <p><data:post.snippets.long/></p>
+                    <a expr:href='data:post.url' style='font-weight:700;'>Read Full Notes &amp; Table →</a>
+                  <b:else/>
+                    <data:post.body/>
+                  </b:if>
+                </div>
+              </article>
+            </b:loop>
+            <div style='display:flex;justify-content:space-between;margin-top:14px;font-weight:700;'>
+              <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>← Newer Notes</a></b:if>
+              <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>Older Notes →</a></b:if>
+            </div>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </main>
+
+    <aside>
+      <div class='sidebar-box' style='background:linear-gradient(145deg,#0f172a,#1e293b);color:#ffffff;'>
+        <h3 style='color:#38bdf8;border-color:#334155;'>Interactive BPSC Exam Zone</h3>
+        <p style='font-size:13px;color:#cbd5e1;margin:0 0 12px;'>Practice 3,821+ bilingual mini-topics, Dynasty Family Trees, Empire Maps, and Mock Arena completely free.</p>
+        <a class='app-cta-btn' href='https://vinay25mit.github.io/bpsc-exam-zone/' rel='noopener' style='width:100%;text-align:center;' target='_blank'>Start Free Practice →</a>
+      </div>
+
+      <!-- SIDEBAR ADSENSE SLOT -->
+      <div class='sidebar-box'>
+        <h3>Advertisement</h3>
+        <!-- PASTE SIDEBAR 300x250 / RESPONSIVE ADSENSE CODE HERE -->
+      </div>
+
+      <b:section id='sidebar-widgets' showaddelement='yes'>
+        <b:widget id='Label1' locked='false' title='BPSC Subjects' type='Label' version='2'/>
+      </b:section>
+    </aside>
+  </div>
+
+  <footer class='site-footer'>
+    <div class='footer-links'>
+      <a href='/p/about-us.html'>About Us</a>
+      <a href='/p/privacy-policy.html'>Privacy Policy</a>
+      <a href='/p/disclaimer.html'>Disclaimer</a>
+      <a href='/p/contact-us.html'>Contact Us</a>
+      <a href='/p/interactive-practice-app.html'>Interactive App</a>
+    </div>
+    <div>© 2026 BPSC Exam Zone · Independent Educational Resource for Government Exam Aspirants</div>
+  </footer>
+</body>
+</html>
