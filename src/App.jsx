@@ -358,7 +358,7 @@ export default function App() {
         <div className="ez-nav-inner">
           <button type="button" className="ez-brand" onClick={openHome}>
             <img
-              src="/icons/adhikariprep-192.png"
+              src="./icons/adhikariprep-192.png"
               alt="AdhikariPrep"
               width={36}
               height={36}
@@ -956,11 +956,11 @@ export default function App() {
             </p>
           </div>
           <div className="ez-footer-links">
-            <a href="/bpsc-syllabus-guide.html">BPSC Syllabus Guide</a>
-            <a href="/about.html">About Us</a>
-            <a href="/privacy-policy.html">Privacy Policy</a>
-            <a href="/terms.html">Terms &amp; Disclaimer</a>
-            <a href="/contact.html">Contact</a>
+            <a href="./bpsc-syllabus-guide.html">BPSC Syllabus Guide</a>
+            <a href="./about.html">About Us</a>
+            <a href="./privacy-policy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms &amp; Disclaimer</a>
+            <a href="./contact.html">Contact</a>
           </div>
         </div>
       </footer>

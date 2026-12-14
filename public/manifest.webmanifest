@@ -1,10 +1,10 @@
 {
-  "id": "/",
+  "id": "./",
   "name": "AdhikariPrep — BPSC, SSC & Bihar Govt Exam Zone",
   "short_name": "AdhikariPrep",
   "description": "Free bilingual Hindi & English CBT Mock Tests for 71st/72nd BPSC, Bihar Daroga (SI), BSSC, SSC CGL/CHSL & Railway with Live Group Contests & Aspirant Study Chat.",
-  "start_url": "/?source=pwa",
-  "scope": "/",
+  "start_url": "./?source=pwa",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#0f172a",
@@ -13,19 +13,19 @@
   "categories": ["education", "books"],
   "icons": [
     {
-      "src": "/icons/adhikariprep-192.png",
+      "src": "./icons/adhikariprep-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/adhikariprep-512.png",
+      "src": "./icons/adhikariprep-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/adhikariprep-512.png",
+      "src": "./icons/adhikariprep-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -35,20 +35,20 @@
     {
       "name": "Today's 20-MCQ Challenge",
       "short_name": "Daily Quiz",
-      "url": "/#daily",
-      "icons": [{ "src": "/icons/adhikariprep-192.png", "sizes": "192x192" }]
+      "url": "./#daily",
+      "icons": [{ "src": "./icons/adhikariprep-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Live Group Mock Test",
       "short_name": "Group Test",
-      "url": "/#live",
-      "icons": [{ "src": "/icons/adhikariprep-192.png", "sizes": "192x192" }]
+      "url": "./#live",
+      "icons": [{ "src": "./icons/adhikariprep-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Live Aspirant Chat",
       "short_name": "Study Chat",
-      "url": "/#chat",
-      "icons": [{ "src": "/icons/adhikariprep-192.png", "sizes": "192x192" }]
+      "url": "./#chat",
+      "icons": [{ "src": "./icons/adhikariprep-192.png", "sizes": "192x192" }]
     }
   ]
 }

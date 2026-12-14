@@ -49,7 +49,9 @@ export default function PyqExplorer({ manifest, initialExam = 'all', onBack, onS
   const [errorMsg, setErrorMsg] = useState('');
 
   useEffect(() => {
-    fetch('/data/pyq/official-papers-manifest.json')
+    const base = import.meta.env.BASE_URL || './';
+    const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+    fetch(`${normalizedBase}data/pyq/official-papers-manifest.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (Array.isArray(data?.papers)) setBundledPapers(data.papers);
@@ -124,7 +126,9 @@ export default function PyqExplorer({ manifest, initialExam = 'all', onBack, onS
     setLaunchingId(paper.id);
     setErrorMsg('');
     try {
-      const res = await fetch(`/${String(paper.path).replace(/^\/+/, '')}`);
+      const base = import.meta.env.BASE_URL || './';
+      const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+      const res = await fetch(`${normalizedBase}${String(paper.path).replace(/^\/+/, '')}`);
       if (!res.ok) throw new Error(`Could not load official paper (HTTP ${res.status})`);
       const fullPaper = await res.json();
       const questions = (fullPaper.questions || []).map((q, i) => ({

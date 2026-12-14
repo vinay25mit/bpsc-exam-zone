@@ -8,7 +8,7 @@ export const SITE_CONFIG = {
     packageId: 'com.adhikariprep.exams',
     version: '1.0.0',
     apkDownloadUrl: 'https://bpsc-exam-zone.pages.dev/AdhikariPrep-release.apk',
-    privacyPolicyUrl: '/privacy-policy.html',
+    privacyPolicyUrl: './privacy-policy.html',
   },
   youtube: {
     handle: '@BPSC_SSC_Govt_Exam_Zone',

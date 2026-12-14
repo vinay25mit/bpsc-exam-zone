@@ -63,7 +63,7 @@ export default function InstallAppBanner() {
     >
       <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flex: '1 1 260px' }}>
         <img
-          src="/icons/adhikariprep-192.png"
+          src="./icons/adhikariprep-192.png"
           alt="AdhikariPrep Android App Icon"
           width={48}
           height={48}
